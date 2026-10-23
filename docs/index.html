@@ -17,7 +17,13 @@
 </head>
 <body>
 <header>
-  <div class="title">三角洲行动 · 全面战场载具可视化</div>
+  <div class="title-row">
+    <div class="title" id="pageTitle">三角洲行动 · 全面战场载具可视化</div>
+    <div class="mode-switch" id="modeSwitch">
+      <button class="mode-btn active" data-mode="mp">全面战场</button>
+      <button class="mode-btn" data-mode="sol">烽火地带</button>
+    </div>
+  </div>
   <div class="subtitle">基于 1.101.37117.36 版本 · 作者 SZU丶b0外骨骼｜深圳大学战队、Bilibili 的
   <a href="https://space.bilibili.com/670174785" target="_blank" rel="noopener">Minecraforever</a></div>
   <div class="controls">
@@ -146,11 +152,14 @@
 
 <footer>
   <nav>
-    <button class="tab active" data-tab="weapons">载具武器伤害</button>
-    <button class="tab" data-tab="gadgets">步兵技能伤害</button>
-    <button class="tab" data-tab="sim">命中模拟</button>
-    <button class="tab" data-tab="collision">碰撞规则</button>
-    <button class="tab" data-tab="repair">修复规则</button>
+    <button class="tab active" data-tab="weapons" data-mode="mp">载具武器伤害</button>
+    <button class="tab" data-tab="gadgets" data-mode="mp">步兵技能伤害</button>
+    <button class="tab" data-tab="sim" data-mode="mp">命中模拟</button>
+    <button class="tab" data-tab="collision" data-mode="mp">碰撞规则</button>
+    <button class="tab" data-tab="repair" data-mode="mp">修复规则</button>
+    <button class="tab" data-tab="solOverview" data-mode="sol" hidden>载具总览</button>
+    <button class="tab" data-tab="solSim" data-mode="sol" hidden>命中模拟</button>
+    <button class="tab" data-tab="solTable" data-mode="sol" hidden>数据总览</button>
   </nav>
   <div id="tableArea"></div>
 </footer>

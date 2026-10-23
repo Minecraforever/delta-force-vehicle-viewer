@@ -3,6 +3,9 @@
 Interactive 3D reference for **Delta Force** (三角洲行动) vehicles — hitboxes, collision
 volumes and per-weapon damage — exported from the game client (build `1.101.37117.36`).
 
+Includes Warfare vehicles and a separate Operations mode with vehicle durability, armor,
+firearms, ammunition, range, magazine capacity, reload time, BTK and TTK comparisons.
+
 Static site. No build step, no network access, three.js vendored locally. The interface is in Chinese.
 
 **Live: <https://minecraforever.github.io/delta-force-vehicle-viewer/>**
@@ -27,8 +30,8 @@ docs/               the site, and the GitHub Pages source
   index.html        page
   app.js style.css  front end
   vendor/           three.js r160 + loaders and controls
-  data/             vehicle data: hitboxes, parts, collision volumes, damage tables
-  models.*.mfpk    20 vehicles and textures in three data packages
+  data/             Warfare and Operations vehicle and damage data
+  models.*.mfpk    vehicle models and textures in four data packages
   models.manifest.json  package index
 start-mac.command   macOS launcher
 start-windows.cmd   Windows launcher

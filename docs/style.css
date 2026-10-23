@@ -27,6 +27,74 @@ body {
   overflow: hidden;
 }
 
+/* 模式切换：全面战场 / 烽火地带 */
+.title-row { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.mode-switch {
+  display: inline-flex;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 2px;
+  gap: 2px;
+}
+.mode-btn {
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  border-radius: 999px;
+  padding: 4px 14px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.mode-btn:hover { color: var(--text); }
+.mode-btn.active { background: #1d2a3a; color: var(--text); box-shadow: inset 0 0 0 1px var(--accent); }
+.tab[hidden] { display: none; }
+
+/* 烽火地带面板 */
+.sol-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.sol-card {
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.sol-card.on { border-color: var(--accent); }
+.sol-card h3 { margin: 0 0 8px; font-size: 14px; }
+.sol-card .kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: 11.5px; }
+.sol-card .kv span:nth-child(odd) { color: var(--muted); }
+.sol-badge { display: inline-block; padding: 1px 7px; border-radius: 999px; background: #24313f; color: var(--muted); font-size: 10.5px; margin-left: 6px; }
+.sol-badge.warn { background: #3a2a1d; color: #ffc53d; }
+.sol-formula { font-family: ui-monospace, Consolas, monospace; font-size: 11.5px; color: var(--muted); }
+.bigres { font-size: 30px; font-weight: 700; color: var(--accent); line-height: 1.2; }
+.bigres span { font-size: 12px; color: var(--muted); font-weight: 400; }
+.sol2 { display: grid; grid-template-columns: minmax(320px, 1fr) minmax(380px, 1.1fr); gap: 16px; }
+@media (max-width: 1100px) { .sol2 { grid-template-columns: 1fr; } }
+.ammo-table, .gun-table { max-height: 520px; overflow: auto; }
+.ammo-table table, .gun-table table { font-size: 11px; }
+.sol-select {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  min-width: 240px;
+}
+.sol-select:focus { outline: none; border-color: var(--accent); }
+.hpbar {
+  height: 10px;
+  background: #2a3542;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 10px 0 6px;
+}
+.hpbar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #2f9e6f, #4ade80);
+  transition: width 0.15s ease-out;
+}
+
 header {
   padding: 10px 16px;
   background: var(--panel);
@@ -430,13 +498,19 @@ table.damagetable tr.clickable { cursor: pointer; }
 table.damagetable tr.clickable:hover td { background: #1f2a36; }
 
 /* ------------------------- 命中模拟 ------------------------- */
+.simblock { border-top: 1px solid var(--line); padding: 14px 0 4px; }
+.simblock:first-child { border-top: none; padding-top: 0; }
+.simblock-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.simblock-head h3 { margin: 0; font-size: 14.5px; font-weight: 600; letter-spacing: 0.02em; }
+.simblock-head span { color: var(--muted); font-size: 11.5px; }
+
 .simwrap { display: grid; grid-template-columns: minmax(360px, 1fr) minmax(420px, 1.15fr); gap: 18px; }
 @media (max-width: 1200px) { .simwrap { grid-template-columns: 1fr; } }
 
 .simctl { display: flex; flex-direction: column; gap: 12px; }
 .simctl .row { display: flex; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
 .simctl .lbl { color: var(--muted); font-size: 11.5px; min-width: 62px; padding-top: 5px; }
-#simEntry {
+#simEntry, #simPersonEntry {
   background: var(--panel-2);
   color: var(--text);
   border: 1px solid var(--line);
@@ -445,7 +519,9 @@ table.damagetable tr.clickable:hover td { background: #1f2a36; }
   font-size: 12.0px;
   min-width: 260px;
 }
-#simEntry:focus { outline: none; border-color: var(--accent); }
+#simEntry:focus, #simPersonEntry:focus { outline: none; border-color: var(--accent); }
+
+#simDistance, #simPersonDistance, #simPersonBlast { width: 220px; }
 
 .chiprow { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip {

@@ -7088,13 +7088,13 @@
      "name": "AAV7_Base",
      "url": "models/AAV7/AAV7_Base.glb",
      "min": [
-      -6.389623641967773,
+      -3.000084161758423,
       0.3645946681499481,
       -1.6451499462127686
      ],
      "max": [
       2.8897011280059814,
-      1.7218843698501587,
+      4.535623550415039,
       1.6451499462127686
      ],
      "materials": {
@@ -7117,10 +7117,10 @@
      "mount": "root",
      "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      -0.501544,
+      -0.498451,
+      0.498451,
+      0.501544
      ],
      "name": "AAV7_Back_Door",
      "url": "models/AAV7/AAV7_Back_Door.glb",
@@ -11085,13 +11085,13 @@
      "name": "AAV7_Base",
      "url": "models/AAV7/AAV7_Base.glb",
      "min": [
-      -6.389623641967773,
+      -3.000084161758423,
       0.3645946681499481,
       -1.6451499462127686
      ],
      "max": [
       2.8897011280059814,
-      1.7218843698501587,
+      4.535623550415039,
       1.6451499462127686
      ],
      "materials": {
@@ -11114,10 +11114,10 @@
      "mount": "root",
      "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      -0.501544,
+      -0.498451,
+      0.498451,
+      0.501544
      ],
      "name": "AAV7_Back_Door",
      "url": "models/AAV7/AAV7_Back_Door.glb",
@@ -18525,6 +18525,7 @@
  ],
  "weapons": [
   {
+   "weaponId": 18120000038,
    "name": "武直空空导弹",
    "source": "车辆武器表行名",
    "vehicle": "AH-1035D突击直升机",
@@ -18535,6 +18536,7 @@
    "armorGroup": "伤害条目：武直空空导弹；武器：武直空空导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -18575,6 +18577,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812085,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -18615,6 +18628,17 @@
       "Mogadishu_Escort_Tank": 0.4,
       "Mogadishu_Escort_AAV": 0.4,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812086,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -18644,9 +18668,24 @@
     "Mogadishu_BlackHawk": 450.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000038,
+    "bulletId": 1842,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000054,
    "name": "空空导弹",
    "source": "官方道具表",
    "vehicle": "F-45A",
@@ -18657,6 +18696,7 @@
    "armorGroup": "伤害条目：空空导弹；武器：空空导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 100.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -18697,6 +18737,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812120,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -18737,6 +18788,17 @@
       "Mogadishu_Escort_Tank": 0.3,
       "Mogadishu_Escort_AAV": 0.3,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812121,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -18766,9 +18828,24 @@
     "Mogadishu_BlackHawk": 450.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000054,
+    "bulletId": 1868,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000050,
    "name": "LAV步战车线控导弹",
    "source": "车辆武器表行名",
    "vehicle": "LAV-G1步战车",
@@ -18779,6 +18856,7 @@
    "armorGroup": "伤害条目：武器站-线控导弹；武器：LAV步战车线控导弹/武器站-线控导弹/武器站-线控导弹（船）",
    "damageType": "Point",
    "fireInterval": 7.0,
+   "initSpeed": 100.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -18819,6 +18897,17 @@
       "Mogadishu_Escort_Tank": 0.2,
       "Mogadishu_Escort_AAV": 0.2,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812109,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -18859,6 +18948,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812110,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -18888,9 +18988,24 @@
     "Mogadishu_BlackHawk": 1200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000050,
+    "bulletId": 1855,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000068,
    "name": "武器站-线控导弹（船）",
    "source": "车辆武器表行名",
    "vehicle": "冲锋艇",
@@ -18901,6 +19016,7 @@
    "armorGroup": "伤害条目：武器站-线控导弹；武器：LAV步战车线控导弹/武器站-线控导弹/武器站-线控导弹（船）",
    "damageType": "Point",
    "fireInterval": 4.0,
+   "initSpeed": 100.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -18941,6 +19057,17 @@
       "Mogadishu_Escort_Tank": 0.2,
       "Mogadishu_Escort_AAV": 0.2,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812109,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -18981,6 +19108,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812110,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19010,9 +19148,24 @@
     "Mogadishu_BlackHawk": 1200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000068,
+    "bulletId": 1855,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000047,
    "name": "武器站-线控导弹",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -19023,6 +19176,7 @@
    "armorGroup": "伤害条目：武器站-线控导弹；武器：LAV步战车线控导弹/武器站-线控导弹/武器站-线控导弹（船）",
    "damageType": "Point",
    "fireInterval": 4.0,
+   "initSpeed": 100.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -19063,6 +19217,17 @@
       "Mogadishu_Escort_Tank": 0.2,
       "Mogadishu_Escort_AAV": 0.2,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812109,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -19103,6 +19268,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812110,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19132,9 +19308,24 @@
     "Mogadishu_BlackHawk": 1200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000047,
+    "bulletId": 1855,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000070,
    "name": "武直线控导弹",
    "source": "车辆武器表行名",
    "vehicle": "AH-1035D突击直升机",
@@ -19145,6 +19336,7 @@
    "armorGroup": "伤害条目：武直线控导弹；武器：武直线控导弹",
    "damageType": "Point",
    "fireInterval": 2.0,
+   "initSpeed": 100.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -19185,6 +19377,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812137,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -19225,6 +19428,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812138,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19254,9 +19468,24 @@
     "Mogadishu_BlackHawk": 1200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000070,
+    "bulletId": 1867,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000049,
    "name": "轮突防空导弹",
    "source": "车辆武器表行名",
    "vehicle": "FSV轮式突击炮",
@@ -19267,6 +19496,7 @@
    "armorGroup": "伤害条目：轮突防空导弹；武器：轮突防空导弹",
    "damageType": "Point",
    "fireInterval": 0.33,
+   "initSpeed": 50.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -19307,6 +19537,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812113,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -19347,6 +19588,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 0.8
+     },
+     "attackerValue": 1812114,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19376,9 +19628,24 @@
     "Mogadishu_BlackHawk": 280.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000049,
+    "bulletId": 1857,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000021,
    "name": "坦克尾翼稳定脱壳穿甲弹",
    "source": "官方道具表",
    "vehicle": "M1A4主战坦克",
@@ -19389,6 +19656,7 @@
    "armorGroup": "伤害条目：坦克尾翼稳定脱壳穿甲弹；武器：坦克尾翼稳定脱壳穿甲弹",
    "damageType": "Point",
    "fireInterval": 3.1,
+   "initSpeed": 700.0,
    "clipAmmo": 5,
    "components": [
     {
@@ -19429,6 +19697,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812055,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -19469,6 +19748,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812056,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19498,9 +19788,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000021,
+    "bulletId": 1827,
+    "speedMps": 700.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000044,
    "name": "小鸟空地导弹",
    "source": "车辆武器表行名",
    "vehicle": "MH-33D侦察直升机",
@@ -19511,6 +19816,7 @@
    "armorGroup": "伤害条目：突击炮反坦克导弹/突击炮防空导弹/防空车车防空导弹；武器：小鸟空地导弹/武直空地导弹/突击炮反坦克导弹/突击炮防空导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -19551,6 +19857,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812039,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -19591,6 +19908,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812040,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19620,9 +19948,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000044,
+    "bulletId": 1849,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000080,
    "name": "制导导弹",
    "source": "官方道具表",
    "vehicle": "LAV-G1步战车",
@@ -19633,6 +19976,7 @@
    "armorGroup": "伤害条目：步战车制导导弹；武器：步战车制导导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -19673,6 +20017,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812147,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -19713,6 +20068,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812148,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19742,9 +20108,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000080,
+    "bulletId": 1876,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1200.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000034,
    "name": "反坦克导弹",
    "source": "官方道具表",
    "vehicle": "LAV-G1步战车",
@@ -19755,6 +20136,7 @@
    "armorGroup": "伤害条目：步战车反坦克导弹；武器：步战车反坦克导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -19795,6 +20177,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812077,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -19835,6 +20228,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812078,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19864,9 +20268,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000034,
+    "bulletId": 1872,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000006,
    "name": "空对空导弹",
    "source": "官方道具表",
    "vehicle": "AH-1035D突击直升机",
@@ -19877,6 +20296,7 @@
    "armorGroup": "伤害条目：突击炮反坦克导弹/突击炮防空导弹/防空车车防空导弹；武器：小鸟空地导弹/武直空地导弹/突击炮反坦克导弹/突击炮防空导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -19917,6 +20337,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812039,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -19957,6 +20388,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812040,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -19986,9 +20428,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000006,
+    "bulletId": 1807,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000055,
    "name": "空地导弹",
    "source": "官方道具表",
    "vehicle": "F-45A",
@@ -19999,6 +20456,7 @@
    "armorGroup": "伤害条目：空地导弹；武器：空地导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 100.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -20039,6 +20497,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812122,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -20079,6 +20548,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812123,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -20108,9 +20588,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000055,
+    "bulletId": 1869,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000035,
    "name": "突击炮反坦克导弹",
    "source": "车辆武器表行名",
    "vehicle": "FSV轮式突击炮",
@@ -20121,6 +20616,7 @@
    "armorGroup": "伤害条目：突击炮反坦克导弹/突击炮防空导弹/防空车车防空导弹；武器：小鸟空地导弹/武直空地导弹/突击炮反坦克导弹/突击炮防空导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -20161,6 +20657,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812079,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -20201,6 +20708,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812080,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -20230,9 +20748,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000035,
+    "bulletId": 1807,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000036,
    "name": "突击炮防空导弹",
    "source": "车辆武器表行名",
    "vehicle": "FSV轮式突击炮",
@@ -20243,6 +20776,7 @@
    "armorGroup": "伤害条目：突击炮反坦克导弹/突击炮防空导弹/防空车车防空导弹；武器：小鸟空地导弹/武直空地导弹/突击炮反坦克导弹/突击炮防空导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -20283,6 +20817,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812081,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -20323,6 +20868,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812082,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -20352,9 +20908,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000036,
+    "bulletId": 1807,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000007,
    "name": "防空导弹",
    "source": "官方道具表",
    "vehicle": "LAV-AA防空车",
@@ -20365,6 +20936,7 @@
    "armorGroup": "伤害条目：突击炮反坦克导弹/突击炮防空导弹/防空车车防空导弹；武器：小鸟空地导弹/武直空地导弹/突击炮反坦克导弹/突击炮防空导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -20405,6 +20977,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812039,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -20445,6 +21028,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812040,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -20474,9 +21068,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000007,
+    "bulletId": 1807,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000019,
    "name": "空对地导弹",
    "source": "官方道具表",
    "vehicle": "AH-1035D突击直升机",
@@ -20487,6 +21096,7 @@
    "armorGroup": "伤害条目：突击炮反坦克导弹/突击炮防空导弹/防空车车防空导弹；武器：小鸟空地导弹/武直空地导弹/突击炮反坦克导弹/突击炮防空导弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 50.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -20527,6 +21137,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812039,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -20567,6 +21188,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 1812040,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -20596,9 +21228,24 @@
     "Mogadishu_BlackHawk": 680.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000019,
+    "bulletId": 1807,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000056,
    "name": "雷达制导导弹",
    "source": "官方道具表",
    "vehicle": "F-45A",
@@ -20609,6 +21256,7 @@
    "armorGroup": "伤害条目：雷达弹；武器：雷达弹",
    "damageType": "Point",
    "fireInterval": 3.0,
+   "initSpeed": 100.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -20649,6 +21297,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812124,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -20689,6 +21348,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812125,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -20718,9 +21388,24 @@
     "Mogadishu_BlackHawk": 300.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000056,
+    "bulletId": 1859,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000008,
    "name": "坦克破甲弹",
    "source": "官方道具表",
    "vehicle": "M1A4主战坦克",
@@ -20731,6 +21416,7 @@
    "armorGroup": "伤害条目：坦克破甲弹/爆炸条目7；武器：坦克破甲弹",
    "damageType": "Point",
    "fireInterval": 3.7,
+   "initSpeed": 300.0,
    "clipAmmo": 5,
    "components": [
     {
@@ -20771,6 +21457,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812002,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -20811,7 +21508,8 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 5.0
-     }
+     },
+     "attackerValue": 180002
     }
    ],
    "damageByArmor": {
@@ -20840,9 +21538,24 @@
     "Mogadishu_BlackHawk": 1400.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000008,
+    "bulletId": 1802,
+    "speedMps": 300.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000013,
    "name": "武器舱-迫击炮",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -20853,6 +21566,7 @@
    "armorGroup": "伤害条目：武器舱-迫击炮/迫击炮；武器：武器舱-迫击炮",
    "damageType": "Point",
    "fireInterval": 0.4,
+   "initSpeed": 80.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -20893,6 +21607,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812048,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -20933,6 +21658,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812049,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -20962,9 +21698,33 @@
     "Mogadishu_BlackHawk": 840.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000013,
+    "bulletId": 1820,
+    "speedMps": 80.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 300.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000076,
    "name": "AAV武器站-电视导弹",
    "source": "车辆武器表行名",
    "vehicle": "AAV装甲两栖运输车",
@@ -20975,6 +21735,7 @@
    "armorGroup": "伤害条目：武器站-电视导弹；武器：AAV武器站-电视导弹/武器站-电视导弹",
    "damageType": "Point",
    "fireInterval": 4.0,
+   "initSpeed": 25.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -21015,6 +21776,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 6.3
+     },
+     "attackerValue": 1812135,
+     "personRates": {
+      "type": "Point",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": true
      }
     },
     {
@@ -21055,6 +21827,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812136,
+     "personRates": {
+      "type": "Explode",
+      "head": 0.1,
+      "thorax": 0.1,
+      "abdomen": 0.1,
+      "leg": 0.05,
+      "arm": 0.05,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -21084,9 +21867,24 @@
     "Mogadishu_BlackHawk": 800.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000076,
+    "bulletId": 1866,
+    "speedMps": 25.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000069,
    "name": "电视导弹",
    "source": "官方道具表",
    "vehicle": "冲锋艇",
@@ -21097,6 +21895,7 @@
    "armorGroup": "伤害条目：武器站-电视导弹；武器：AAV武器站-电视导弹/武器站-电视导弹",
    "damageType": "Point",
    "fireInterval": 4.0,
+   "initSpeed": 25.0,
    "clipAmmo": 2,
    "components": [
     {
@@ -21137,6 +21936,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 6.3
+     },
+     "attackerValue": 1812135,
+     "personRates": {
+      "type": "Point",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": true
      }
     },
     {
@@ -21177,6 +21987,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812136,
+     "personRates": {
+      "type": "Explode",
+      "head": 0.1,
+      "thorax": 0.1,
+      "abdomen": 0.1,
+      "leg": 0.05,
+      "arm": 0.05,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -21206,9 +22027,24 @@
     "Mogadishu_BlackHawk": 800.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000069,
+    "bulletId": 1866,
+    "speedMps": 25.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000059,
    "name": "105mm炮射导弹",
    "source": "官方道具表",
    "vehicle": "GTQ-35轻型坦克",
@@ -21219,6 +22055,7 @@
    "armorGroup": "伤害条目：GTQ35炮射导弹；武器：GTQ35炮射导弹",
    "damageType": "Point",
    "fireInterval": 3.5,
+   "initSpeed": 250.0,
    "clipAmmo": 5,
    "components": [
     {
@@ -21259,6 +22096,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812131,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -21299,6 +22147,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812132,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -21328,9 +22187,24 @@
     "Mogadishu_BlackHawk": 1250.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000059,
+    "bulletId": 1863,
+    "speedMps": 250.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000086,
    "name": "120mm迫击炮",
    "source": "官方道具表",
    "vehicle": "LSV两栖全地形车-突击型",
@@ -21341,6 +22215,7 @@
    "armorGroup": "伤害条目：猫猫车迫击炮；武器：猫猫车迫击炮",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 100.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -21381,6 +22256,17 @@
       "Mogadishu_Escort_Tank": 0.7,
       "Mogadishu_Escort_AAV": 0.7,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812158,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -21421,6 +22307,17 @@
       "Mogadishu_Escort_Tank": 0.7,
       "Mogadishu_Escort_AAV": 0.7,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812159,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -21450,9 +22347,33 @@
     "Mogadishu_BlackHawk": 750.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000086,
+    "bulletId": 1880,
+    "speedMps": 100.0,
+    "fullDamageRangeM": 1000.0,
+    "maxRangeM": 3000.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000024,
    "name": "高射舱",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -21463,6 +22384,7 @@
    "armorGroup": "伤害条目：武器站-高射舱/武直30mm机炮；武器：武器站-高射舱/武直30mm机炮/阿帕奇机炮",
    "damageType": "Point",
    "fireInterval": 0.4,
+   "initSpeed": 300.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -21503,6 +22425,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812057,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -21543,6 +22476,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812058,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -21572,9 +22516,33 @@
     "Mogadishu_BlackHawk": 260.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000024,
+    "bulletId": 1828,
+    "speedMps": 300.0,
+    "fullDamageRangeM": 200.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 300.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 500.0,
+      "rate": 0.8
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000048,
    "name": "轮突反坦克导弹",
    "source": "车辆武器表行名",
    "vehicle": "FSV轮式突击炮",
@@ -21585,6 +22553,7 @@
    "armorGroup": "伤害条目：轮突反坦克导弹；武器：轮突反坦克导弹",
    "damageType": "Point",
    "fireInterval": 0.33,
+   "initSpeed": 50.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -21625,6 +22594,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812111,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -21665,6 +22645,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812112,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -21694,9 +22685,24 @@
     "Mogadishu_BlackHawk": 660.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000048,
+    "bulletId": 1856,
+    "speedMps": 50.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000058,
    "name": "105mm多用途弹",
    "source": "官方道具表",
    "vehicle": "GTQ-35轻型坦克",
@@ -21707,6 +22713,7 @@
    "armorGroup": "伤害条目：GTQ35多用途弹；武器：GTQ35多用途弹",
    "damageType": "Point",
    "fireInterval": 3.2,
+   "initSpeed": 300.0,
    "clipAmmo": 5,
    "components": [
     {
@@ -21747,6 +22754,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812129,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -21787,6 +22805,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812130,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -21816,9 +22845,24 @@
     "Mogadishu_BlackHawk": 1075.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000058,
+    "bulletId": 1802,
+    "speedMps": 300.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000020,
    "name": "坦克高爆弹",
    "source": "官方道具表",
    "vehicle": "M1A4主战坦克",
@@ -21829,6 +22873,7 @@
    "armorGroup": "伤害条目：M1A4/坦克高爆弹；武器：坦克高爆弹",
    "damageType": "Point",
    "fireInterval": 2.8,
+   "initSpeed": 200.0,
    "clipAmmo": 5,
    "components": [
     {
@@ -21869,6 +22914,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812053,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -21909,6 +22965,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812054,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -21938,9 +23005,24 @@
     "Mogadishu_BlackHawk": 1000.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000020,
+    "bulletId": 1826,
+    "speedMps": 200.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000033,
    "name": "90mm榴弹炮",
    "source": "官方道具表",
    "vehicle": "FSV轮式突击炮",
@@ -21951,6 +23033,7 @@
    "armorGroup": "伤害条目：突击炮90mm炮；武器：突击炮90mm炮",
    "damageType": "Point",
    "fireInterval": 1.4,
+   "initSpeed": 150.0,
    "clipAmmo": 8,
    "components": [
     {
@@ -21991,6 +23074,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 6.0
+     },
+     "attackerValue": 1812074,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -22031,6 +23125,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 6.0
+     },
+     "attackerValue": 1812075,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -22060,9 +23165,33 @@
     "Mogadishu_BlackHawk": 600.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000033,
+    "bulletId": 1837,
+    "speedMps": 150.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000074,
    "name": "防空车防空雷达弹",
    "source": "车辆武器表行名",
    "vehicle": "LAV-AA防空车",
@@ -22073,6 +23202,7 @@
    "armorGroup": "伤害条目：防空车防空雷达弹；武器：防空车防空雷达弹",
    "damageType": "Point",
    "fireInterval": 1.5,
+   "initSpeed": 100.0,
    "clipAmmo": 4,
    "components": [
     {
@@ -22113,6 +23243,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812145,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -22153,6 +23294,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 2.5
+     },
+     "attackerValue": 1812146,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -22182,9 +23334,24 @@
     "Mogadishu_BlackHawk": 250.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000074,
+    "bulletId": 1871,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000037,
    "name": "武器舱站-40mm多发舱",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -22195,6 +23362,7 @@
    "armorGroup": "伤害条目：武器舱-多发火箭/武器舱站-40mm多发舱；武器：武器舱-多发火箭/武器舱站-40mm多发舱",
    "damageType": "Point",
    "fireInterval": 10.0,
+   "initSpeed": 30.0,
    "clipAmmo": 4,
    "components": [
     {
@@ -22235,6 +23403,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812083,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -22275,6 +23454,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812084,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -22304,9 +23494,33 @@
     "Mogadishu_BlackHawk": 240.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000037,
+    "bulletId": 1838,
+    "speedMps": 30.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 300.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000014,
    "name": "武器舱-多发火箭",
    "source": "官方道具表",
    "vehicle": "M1A4主战坦克",
@@ -22317,6 +23531,7 @@
    "armorGroup": "伤害条目：武器舱-多发火箭/武器舱站-40mm多发舱；武器：武器舱-多发火箭/武器舱站-40mm多发舱",
    "damageType": "Point",
    "fireInterval": 10.0,
+   "initSpeed": 100.0,
    "clipAmmo": 4,
    "components": [
     {
@@ -22357,6 +23572,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812050,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -22397,6 +23623,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812051,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -22426,9 +23663,24 @@
     "Mogadishu_BlackHawk": 240.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000014,
+    "bulletId": 1824,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 300.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000085,
    "name": "倾旋翼50mm机炮",
    "source": "车辆武器表行名",
    "vehicle": "CSV-35运输直升机",
@@ -22439,6 +23691,7 @@
    "armorGroup": "伤害条目：倾旋翼50mm机炮；武器：倾旋翼50mm机炮",
    "damageType": "Point",
    "fireInterval": 0.7,
+   "initSpeed": 500.0,
    "clipAmmo": 10,
    "components": [
     {
@@ -22479,6 +23732,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812152,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -22519,6 +23783,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812153,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -22548,9 +23823,24 @@
     "Mogadishu_BlackHawk": 225.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000085,
+    "bulletId": 1879,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 300.0,
+    "maxRangeM": 600.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000073,
    "name": "50mm机炮",
    "source": "官方道具表",
    "vehicle": "AAV装甲两栖运输车",
@@ -22561,6 +23851,7 @@
    "armorGroup": "伤害条目：武器站-50mm机炮；武器：武器站-50mm机炮",
    "damageType": "Point",
    "fireInterval": 0.7,
+   "initSpeed": 650.0,
    "clipAmmo": 10,
    "components": [
     {
@@ -22601,6 +23892,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 1.8
+     },
+     "attackerValue": 1812139,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -22641,6 +23943,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 1.8
+     },
+     "attackerValue": 1812140,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -22670,9 +23983,24 @@
     "Mogadishu_BlackHawk": 135.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000073,
+    "bulletId": 1870,
+    "speedMps": 650.0,
+    "fullDamageRangeM": 300.0,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000028,
    "name": "反载具火箭弹",
    "source": "官方道具表",
    "vehicle": "AH-1035D突击直升机",
@@ -22683,6 +24011,7 @@
    "armorGroup": "伤害条目：武直反载具火箭弹；武器：武直反载具火箭弹",
    "damageType": "Point",
    "fireInterval": 0.475,
+   "initSpeed": 500.0,
    "clipAmmo": 10,
    "components": [
     {
@@ -22723,6 +24052,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812065,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -22763,6 +24103,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812066,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -22792,9 +24143,24 @@
     "Mogadishu_BlackHawk": 350.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000028,
+    "bulletId": 1832,
+    "speedMps": 500.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 700.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000029,
    "name": "尾翼稳定穿甲弹",
    "source": "官方道具表",
    "vehicle": "LAV-G1步战车",
@@ -22805,6 +24171,7 @@
    "armorGroup": "伤害条目：步战车尾翼稳定脱壳穿甲弹；武器：步战车尾翼稳定脱壳穿甲弹",
    "damageType": "Point",
    "fireInterval": 0.4,
+   "initSpeed": 500.0,
    "clipAmmo": 12,
    "components": [
     {
@@ -22845,6 +24212,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812067,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -22885,6 +24263,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812068,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -22914,9 +24303,24 @@
     "Mogadishu_BlackHawk": 195.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000029,
+    "bulletId": 1833,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 200.0,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000057,
    "name": "70mm火箭弹",
    "source": "官方道具表",
    "vehicle": "F-45A",
@@ -22927,6 +24331,7 @@
    "armorGroup": "伤害条目：九头蛇火箭弹；武器：九头蛇火箭弹",
    "damageType": "Point",
    "fireInterval": 0.225,
+   "initSpeed": 500.0,
    "clipAmmo": 16,
    "components": [
     {
@@ -22967,6 +24372,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812126,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23007,6 +24423,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 5.7
+     },
+     "attackerValue": 1812127,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -23036,9 +24463,24 @@
     "Mogadishu_BlackHawk": 285.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000057,
+    "bulletId": 1860,
+    "speedMps": 500.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 700.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000081,
    "name": "多用途火箭弹",
    "source": "官方道具表",
    "vehicle": "LAV-G1步战车",
@@ -23049,6 +24491,7 @@
    "armorGroup": "伤害条目：步战车火箭弹；武器：步战车火箭弹",
    "damageType": "Point",
    "fireInterval": 0.5,
+   "initSpeed": 500.0,
    "clipAmmo": 4,
    "components": [
     {
@@ -23089,6 +24532,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812149,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23129,6 +24583,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.7
+     },
+     "attackerValue": 1812150,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -23158,9 +24623,24 @@
     "Mogadishu_BlackHawk": 285.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000081,
+    "bulletId": 1877,
+    "speedMps": 500.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 700.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000027,
    "name": "智能火箭弹",
    "source": "官方道具表",
    "vehicle": "AH-1035D突击直升机",
@@ -23171,6 +24651,7 @@
    "armorGroup": "伤害条目：武直智能火箭弹；武器：武直智能火箭弹",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 100.0,
    "clipAmmo": 8,
    "components": [
     {
@@ -23211,6 +24692,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812063,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23251,6 +24743,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 2.7
+     },
+     "attackerValue": 1812064,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -23280,9 +24783,24 @@
     "Mogadishu_BlackHawk": 135.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000027,
+    "bulletId": 1831,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000052,
    "name": "25mm机炮",
    "source": "官方道具表",
    "vehicle": "F-45A",
@@ -23293,6 +24811,7 @@
    "armorGroup": "伤害条目：25mm机炮；武器：25mm机炮",
    "damageType": "Point",
    "fireInterval": 0.05,
+   "initSpeed": 1000.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -23333,6 +24852,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.625
+     },
+     "attackerValue": 1812116,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23373,6 +24903,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812117,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -23402,9 +24943,33 @@
     "Mogadishu_BlackHawk": 25.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000052,
+    "bulletId": 1861,
+    "speedMps": 1000.0,
+    "fullDamageRangeM": 500.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 550.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 600.0,
+      "rate": 0.7
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000075,
    "name": "AAV武器站-30mm机炮",
    "source": "车辆武器表行名",
    "vehicle": "AAV装甲两栖运输车",
@@ -23415,6 +24980,7 @@
    "armorGroup": "伤害条目：武器站-30mm机炮/长弓30mm机炮/长弓30mm机炮2；武器：AAV武器站-30mm机炮/武器站-30mm机炮/长弓30mm机炮/长弓30mm机炮2",
    "damageType": "Point",
    "fireInterval": 0.33,
+   "initSpeed": 300.0,
    "clipAmmo": 12,
    "components": [
     {
@@ -23455,6 +25021,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812133,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23495,6 +25072,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812134,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -23524,9 +25112,33 @@
     "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000075,
+    "bulletId": 1865,
+    "speedMps": 300.0,
+    "fullDamageRangeM": 200.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 300.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000042,
    "name": "20mm双联机炮",
    "source": "官方道具表",
    "vehicle": "MH-33D侦察直升机",
@@ -23537,6 +25149,7 @@
    "armorGroup": "伤害条目：LAV-AA/小鸟20mm双联机炮；武器：小鸟20mm双联机炮",
    "damageType": "Point",
    "fireInterval": 0.17,
+   "initSpeed": 500.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -23577,6 +25190,17 @@
       "Mogadishu_Escort_Tank": 0.25,
       "Mogadishu_Escort_AAV": 0.25,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812092,
+     "personRates": {
+      "type": "Point",
+      "head": 1.9,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23617,6 +25241,17 @@
       "Mogadishu_Escort_Tank": 0.25,
       "Mogadishu_Escort_AAV": 0.25,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812093,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -23646,9 +25281,33 @@
     "Mogadishu_BlackHawk": 40.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000042,
+    "bulletId": 1852,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 400.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 450.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 5000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000015,
    "name": "武器站-30mm机炮",
    "source": "车辆武器表行名",
    "vehicle": "冲锋艇",
@@ -23659,6 +25318,7 @@
    "armorGroup": "伤害条目：武器站-30mm机炮/长弓30mm机炮/长弓30mm机炮2；武器：AAV武器站-30mm机炮/武器站-30mm机炮/长弓30mm机炮/长弓30mm机炮2",
    "damageType": "Point",
    "fireInterval": 0.33,
+   "initSpeed": 300.0,
    "clipAmmo": 12,
    "components": [
     {
@@ -23699,6 +25359,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812133,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23739,6 +25410,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812134,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -23768,9 +25450,33 @@
     "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000015,
+    "bulletId": 1865,
+    "speedMps": 300.0,
+    "fullDamageRangeM": 200.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 300.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000032,
    "name": "40mm机炮",
    "source": "官方道具表",
    "vehicle": "FSV轮式突击炮",
@@ -23781,6 +25487,7 @@
    "armorGroup": "伤害条目：突击炮40mm机炮；武器：突击炮40mm机炮",
    "damageType": "Point",
    "fireInterval": 0.4,
+   "initSpeed": 250.0,
    "clipAmmo": 12,
    "components": [
     {
@@ -23821,6 +25528,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812072,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23861,6 +25579,17 @@
       "Mogadishu_Escort_Tank": 0.8,
       "Mogadishu_Escort_AAV": 0.8,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812073,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -23890,9 +25619,33 @@
     "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000032,
+    "bulletId": 1836,
+    "speedMps": 250.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000004,
    "name": "30mm机炮",
    "source": "官方道具表",
    "vehicle": "LAV-AA防空车",
@@ -23903,6 +25656,7 @@
    "armorGroup": "伤害条目：防空车30mm机炮；武器：防空车30mm机炮",
    "damageType": "Point",
    "fireInterval": 0.17,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -23943,6 +25697,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 0.6
+     },
+     "attackerValue": 1812070,
+     "personRates": {
+      "type": "Point",
+      "head": 1.9,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -23983,6 +25748,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812071,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -24012,9 +25788,48 @@
     "Mogadishu_BlackHawk": 24.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000004,
+    "bulletId": 1835,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 500.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 700.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 1000.0,
+      "rate": 0.7
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": 500.0,
+     "defaultFalloff": [
+      {
+       "distanceM": 700.0,
+       "rate": 0.9
+      },
+      {
+       "distanceM": 1000.0,
+       "rate": 0.7
+      }
+     ],
+     "overrides": [
+      {
+       "vehicleId": 1301005,
+       "validDistanceM": 1000.0,
+       "falloff": []
+      }
+     ]
+    }
+   }
   },
   {
+   "weaponId": 18120000003,
    "name": "高爆弹",
    "source": "官方道具表",
    "vehicle": "LAV-G1步战车",
@@ -24025,6 +25840,7 @@
    "armorGroup": "伤害条目：步兵车高爆弹；武器：步兵车高爆弹",
    "damageType": "Point",
    "fireInterval": 0.3,
+   "initSpeed": 250.0,
    "clipAmmo": 12,
    "components": [
     {
@@ -24065,6 +25881,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812035,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -24105,6 +25932,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812036,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -24134,9 +25972,33 @@
     "Mogadishu_BlackHawk": 96.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000003,
+    "bulletId": 1810,
+    "speedMps": 250.0,
+    "fullDamageRangeM": 75.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 125.0,
+      "rate": 0.5
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.2
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000005,
    "name": "武直30mm机炮",
    "source": "车辆武器表行名",
    "vehicle": "AH-1035D突击直升机",
@@ -24147,6 +26009,7 @@
    "armorGroup": "伤害条目：武器站-高射舱/武直30mm机炮；武器：武器站-高射舱/武直30mm机炮/阿帕奇机炮",
    "damageType": "Point",
    "fireInterval": 0.33,
+   "initSpeed": 900.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -24187,6 +26050,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812033,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -24227,6 +26101,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812034,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -24256,9 +26141,33 @@
     "Mogadishu_BlackHawk": 90.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000005,
+    "bulletId": 1808,
+    "speedMps": 900.0,
+    "fullDamageRangeM": 200.0,
+    "maxRangeM": 450.0,
+    "falloff": [
+     {
+      "distanceM": 300.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 450.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000018,
    "name": "阿帕奇机炮",
    "source": "车辆武器表行名",
    "vehicle": "AH-1035D突击直升机",
@@ -24269,6 +26178,7 @@
    "armorGroup": "伤害条目：武器站-高射舱/武直30mm机炮；武器：武器站-高射舱/武直30mm机炮/阿帕奇机炮",
    "damageType": "Point",
    "fireInterval": 0.33,
+   "initSpeed": 900.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -24309,6 +26219,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812033,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -24349,6 +26270,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812034,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -24378,9 +26310,33 @@
     "Mogadishu_BlackHawk": 90.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000018,
+    "bulletId": 1808,
+    "speedMps": 900.0,
+    "fullDamageRangeM": 200.0,
+    "maxRangeM": 450.0,
+    "falloff": [
+     {
+      "distanceM": 300.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 450.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000041,
    "name": "7.62mm双联速射机枪",
    "source": "官方道具表",
    "vehicle": "MH-33D侦察直升机",
@@ -24391,6 +26347,7 @@
    "armorGroup": "伤害条目：[蓝鹰] 重机枪/小鸟7.62mm双联速射机枪；武器：小鸟7.62mm双联速射机枪",
    "damageType": "Point",
    "fireInterval": 0.05,
+   "initSpeed": 1000.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -24431,6 +26388,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.35
+     },
+     "attackerValue": 1812090,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -24471,6 +26439,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812091,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -24500,9 +26479,33 @@
     "Mogadishu_BlackHawk": 10.15
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000041,
+    "bulletId": 1846,
+    "speedMps": 1000.0,
+    "fullDamageRangeM": 500.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 550.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 600.0,
+      "rate": 0.7
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000071,
    "name": "复合炮塔-并列机枪",
    "source": "官方道具表",
    "vehicle": "AAV装甲两栖运输车",
@@ -24513,6 +26516,7 @@
    "armorGroup": "伤害条目：同轴轻机枪/武器站-轻机枪/轮突12.7同轴重机枪/轮突7.62同轴轻机枪；武器：AAV复合炮塔-并列机枪/GTQ357.62同轴轻机枪/LAV步战车同轴机枪/同轴轻机枪",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -24553,6 +26557,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812043,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -24593,6 +26608,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812044,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -24622,9 +26648,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000071,
+    "bulletId": 1840,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 40.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 70.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 100.0,
+      "rate": 0.85
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000060,
    "name": "GTQ357.62同轴轻机枪",
    "source": "车辆武器表行名",
    "vehicle": "GTQ-35轻型坦克",
@@ -24635,6 +26685,7 @@
    "armorGroup": "伤害条目：同轴轻机枪/武器站-轻机枪/轮突12.7同轴重机枪/轮突7.62同轴轻机枪；武器：AAV复合炮塔-并列机枪/GTQ357.62同轴轻机枪/LAV步战车同轴机枪/同轴轻机枪",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -24675,6 +26726,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812087,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -24704,9 +26766,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000060,
+    "bulletId": 1843,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 25.0,
+    "maxRangeM": 350.0,
+    "falloff": [
+     {
+      "distanceM": 50.0,
+      "rate": 0.6875
+     },
+     {
+      "distanceM": 100.0,
+      "rate": 0.625
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000051,
    "name": "同轴机枪",
    "source": "官方道具表",
    "vehicle": "LAV-G1步战车",
@@ -24717,6 +26803,7 @@
    "armorGroup": "伤害条目：同轴轻机枪/武器站-轻机枪/轮突12.7同轴重机枪/轮突7.62同轴轻机枪；武器：AAV复合炮塔-并列机枪/GTQ357.62同轴轻机枪/LAV步战车同轴机枪/同轴轻机枪",
    "damageType": "Point",
    "fireInterval": 0.12,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -24757,6 +26844,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812103,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -24786,9 +26884,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000051,
+    "bulletId": 1853,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 25.0,
+    "maxRangeM": 350.0,
+    "falloff": [
+     {
+      "distanceM": 50.0,
+      "rate": 0.6875
+     },
+     {
+      "distanceM": 100.0,
+      "rate": 0.625
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000061,
    "name": "VT5轻坦12.7同轴重机枪",
    "source": "车辆武器表行名",
    "vehicle": "GTQ-35轻型坦克",
@@ -24799,6 +26921,7 @@
    "armorGroup": "伤害条目：中型载具爆炸范围伤害/同轴重机枪/大型载具爆炸范围伤害/小型载具爆炸范围伤害/条目1812003 等 6 条；武器：VT5轻坦12.7同轴重机枪/同轴重机枪/武器站-重机枪",
    "damageType": "Point",
    "fireInterval": 0.14,
+   "initSpeed": 500.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -24839,6 +26962,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812088,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -24868,9 +27002,33 @@
     "Mogadishu_BlackHawk": 20.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000061,
+    "bulletId": 1844,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 65.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 80.0,
+      "rate": 0.95
+     },
+     {
+      "distanceM": 95.0,
+      "rate": 0.9
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000022,
    "name": "同轴轻机枪",
    "source": "官方道具表",
    "vehicle": "M1A4主战坦克",
@@ -24881,6 +27039,7 @@
    "armorGroup": "伤害条目：同轴轻机枪/武器站-轻机枪/轮突12.7同轴重机枪/轮突7.62同轴轻机枪；武器：AAV复合炮塔-并列机枪/GTQ357.62同轴轻机枪/LAV步战车同轴机枪/同轴轻机枪",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -24921,6 +27080,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812087,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -24950,9 +27120,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000022,
+    "bulletId": 1843,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 25.0,
+    "maxRangeM": 350.0,
+    "falloff": [
+     {
+      "distanceM": 50.0,
+      "rate": 0.6875
+     },
+     {
+      "distanceM": 100.0,
+      "rate": 0.625
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000023,
    "name": "同轴重机枪",
    "source": "官方道具表",
    "vehicle": "M1A4主战坦克",
@@ -24963,6 +27157,7 @@
    "armorGroup": "伤害条目：中型载具爆炸范围伤害/同轴重机枪/大型载具爆炸范围伤害/小型载具爆炸范围伤害/条目1812003 等 6 条；武器：VT5轻坦12.7同轴重机枪/同轴重机枪/武器站-重机枪",
    "damageType": "Point",
    "fireInterval": 0.14,
+   "initSpeed": 500.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -25003,6 +27198,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812088,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -25032,9 +27238,33 @@
     "Mogadishu_BlackHawk": 20.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000023,
+    "bulletId": 1844,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 65.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 80.0,
+      "rate": 0.95
+     },
+     {
+      "distanceM": 95.0,
+      "rate": 0.9
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000062,
    "name": "复合武器站-并列机枪",
    "source": "官方道具表",
    "vehicle": "GTQ-35轻型坦克",
@@ -25045,6 +27275,7 @@
    "armorGroup": "伤害条目：同轴轻机枪/武器站-轻机枪/轮突12.7同轴重机枪/轮突7.62同轴轻机枪；武器：AAV复合炮塔-并列机枪/GTQ357.62同轴轻机枪/LAV步战车同轴机枪/同轴轻机枪",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -25085,6 +27316,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812043,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -25125,6 +27367,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812044,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -25154,9 +27407,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000062,
+    "bulletId": 1840,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 40.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 70.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 100.0,
+      "rate": 0.85
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000043,
    "name": "小鸟反步兵火箭弹",
    "source": "车辆武器表行名",
    "vehicle": "MH-33D侦察直升机",
@@ -25167,6 +27444,7 @@
    "armorGroup": "伤害条目：小鸟反步兵火箭弹；武器：小鸟反步兵火箭弹",
    "damageType": "Point",
    "fireInterval": 0.325,
+   "initSpeed": 300.0,
    "clipAmmo": 10,
    "components": [
     {
@@ -25207,6 +27485,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812094,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -25247,6 +27536,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812095,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -25276,9 +27576,24 @@
     "Mogadishu_BlackHawk": 100.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000043,
+    "bulletId": 1848,
+    "speedMps": 300.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 400.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000090,
    "name": "转管机枪 ×4",
    "source": "官方道具表",
    "vehicle": "LSV两栖全地形车-突击型",
@@ -25289,6 +27604,7 @@
    "armorGroup": "伤害条目：山猫武器站-转管机枪右；武器：山猫武器站-转管机枪右/山猫武器站-转管机枪右2/山猫武器站-转管机枪左/山猫驾驶位转管机枪",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 500,
    "components": [
     {
@@ -25329,6 +27645,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812175,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 0.8,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -25369,6 +27696,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812177,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -25398,9 +27736,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 4,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000090,
+    "bulletId": 1882,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 40.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 70.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 100.0,
+      "rate": 0.85
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000103,
    "name": "107mm火箭炮 ×5",
    "source": "官方道具表",
    "vehicle": "LSV两栖全地形车-突击型",
@@ -25411,6 +27773,7 @@
    "armorGroup": "伤害条目：山猫火箭炮2；武器：山猫火箭炮1/山猫火箭炮2/山猫火箭炮3/山猫火箭炮4",
    "damageType": "Point",
    "fireInterval": 10.0,
+   "initSpeed": 100.0,
    "clipAmmo": 7,
    "components": [
     {
@@ -25451,6 +27814,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812172,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -25491,6 +27865,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812173,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -25526,9 +27911,33 @@
     "107mm火箭炮-28管",
     "107mm火箭炮-35管"
    ],
-   "note": "管数变体：107mm火箭炮-14管 / 107mm火箭炮-21管 / 107mm火箭炮-28管 / 107mm火箭炮-35管"
+   "note": "管数变体：107mm火箭炮-14管 / 107mm火箭炮-21管 / 107mm火箭炮-28管 / 107mm火箭炮-35管",
+   "ballistics": {
+    "weaponId": 18120000103,
+    "bulletId": 1881,
+    "speedMps": 100.0,
+    "fullDamageRangeM": 300.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 400.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 500.0,
+      "rate": 0.8
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000011,
    "name": "弹幕火箭",
    "source": "官方道具表",
    "vehicle": "LAV-AA防空车",
@@ -25539,6 +27948,7 @@
    "armorGroup": "伤害条目：弹幕火箭爆炸伤害/武器站-弹幕火箭；武器：武器站-弹幕火箭",
    "damageType": "Point",
    "fireInterval": 10.0,
+   "initSpeed": 100.0,
    "clipAmmo": 4,
    "components": [
     {
@@ -25579,6 +27989,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812041,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -25619,6 +28040,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812042,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -25648,9 +28080,24 @@
     "Mogadishu_BlackHawk": 100.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000011,
+    "bulletId": 1815,
+    "speedMps": 100.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000009,
    "name": "武器站-轻机枪",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -25661,6 +28108,7 @@
    "armorGroup": "伤害条目：同轴轻机枪/武器站-轻机枪/轮突12.7同轴重机枪/轮突7.62同轴轻机枪；武器：AAV复合炮塔-并列机枪/GTQ357.62同轴轻机枪/LAV步战车同轴机枪/同轴轻机枪",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -25701,6 +28149,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812043,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -25741,6 +28200,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812044,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -25770,9 +28240,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000009,
+    "bulletId": 1840,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 40.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 70.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 100.0,
+      "rate": 0.85
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000001,
    "name": "武器站-重机枪",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -25783,6 +28277,7 @@
    "armorGroup": "伤害条目：中型载具爆炸范围伤害/同轴重机枪/大型载具爆炸范围伤害/小型载具爆炸范围伤害/条目1812003 等 6 条；武器：VT5轻坦12.7同轴重机枪/同轴重机枪/武器站-重机枪",
    "damageType": "Point",
    "fireInterval": 0.14,
+   "initSpeed": 500.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -25823,6 +28318,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812001,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -25852,9 +28358,33 @@
     "Mogadishu_BlackHawk": 20.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000001,
+    "bulletId": 1841,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 65.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 80.0,
+      "rate": 0.95
+     },
+     {
+      "distanceM": 95.0,
+      "rate": 0.9
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000046,
    "name": "20mm防空炮",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -25865,6 +28395,7 @@
    "armorGroup": "伤害条目：武器站-防空炮；武器：武器站-防空炮",
    "damageType": "Point",
    "fireInterval": 0.17,
+   "initSpeed": 500.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -25905,6 +28436,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812099,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -25945,6 +28487,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812100,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -25974,9 +28527,33 @@
     "Mogadishu_BlackHawk": 20.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000046,
+    "bulletId": 1851,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 200.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 300.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 500.0,
+      "rate": 0.8
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000002,
    "name": "反步兵火箭弹",
    "source": "官方道具表",
    "vehicle": "AH-1035D突击直升机",
@@ -25987,6 +28564,7 @@
    "armorGroup": "伤害条目：武直火箭弹；武器：武直火箭弹/阿帕奇反步兵火箭弹",
    "damageType": "Point",
    "fireInterval": 0.25,
+   "initSpeed": 300.0,
    "clipAmmo": 16,
    "components": [
     {
@@ -26027,6 +28605,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812031,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -26067,6 +28656,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812032,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -26096,9 +28696,24 @@
     "Mogadishu_BlackHawk": 100.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000002,
+    "bulletId": 1805,
+    "speedMps": 300.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 400.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000040,
    "name": "轮突12.7同轴重机枪",
    "source": "车辆武器表行名",
    "vehicle": "FSV轮式突击炮",
@@ -26109,6 +28724,7 @@
    "armorGroup": "伤害条目：同轴轻机枪/武器站-轻机枪/轮突12.7同轴重机枪/轮突7.62同轴轻机枪；武器：AAV复合炮塔-并列机枪/GTQ357.62同轴轻机枪/LAV步战车同轴机枪/同轴轻机枪",
    "damageType": "Point",
    "fireInterval": 0.14,
+   "initSpeed": 500.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -26149,6 +28765,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812104,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -26178,9 +28805,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000040,
+    "bulletId": 1854,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 65.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 80.0,
+      "rate": 0.95
+     },
+     {
+      "distanceM": 95.0,
+      "rate": 0.9
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000039,
    "name": "轮突7.62同轴轻机枪",
    "source": "车辆武器表行名",
    "vehicle": "FSV轮式突击炮",
@@ -26191,6 +28842,7 @@
    "armorGroup": "伤害条目：同轴轻机枪/武器站-轻机枪/轮突12.7同轴重机枪/轮突7.62同轴轻机枪；武器：AAV复合炮塔-并列机枪/GTQ357.62同轴轻机枪/LAV步战车同轴机枪/同轴轻机枪",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -26231,6 +28883,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812103,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -26260,9 +28923,33 @@
     "Mogadishu_BlackHawk": 10.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000039,
+    "bulletId": 1853,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 25.0,
+    "maxRangeM": 350.0,
+    "falloff": [
+     {
+      "distanceM": 50.0,
+      "rate": 0.6875
+     },
+     {
+      "distanceM": 100.0,
+      "rate": 0.625
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000017,
    "name": "阿帕奇反步兵火箭弹",
    "source": "车辆武器表行名",
    "vehicle": "AH-1035D突击直升机",
@@ -26273,6 +28960,7 @@
    "armorGroup": "伤害条目：武直火箭弹；武器：武直火箭弹/阿帕奇反步兵火箭弹",
    "damageType": "Point",
    "fireInterval": 0.325,
+   "initSpeed": 300.0,
    "clipAmmo": 16,
    "components": [
     {
@@ -26313,6 +29001,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812031,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -26353,6 +29052,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 5.0
+     },
+     "attackerValue": 1812032,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -26382,9 +29092,24 @@
     "Mogadishu_BlackHawk": 100.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000017,
+    "bulletId": 1805,
+    "speedMps": 300.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 400.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000078,
    "name": "鱼鹰机炮",
    "source": "车辆武器表行名",
    "vehicle": "CSV-35运输直升机",
@@ -26395,6 +29120,7 @@
    "armorGroup": "伤害条目：鱼鹰机炮；武器：鱼鹰机炮",
    "damageType": "Point",
    "fireInterval": 0.15,
+   "initSpeed": 400.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -26435,6 +29161,17 @@
       "Mogadishu_Escort_Tank": 0.5,
       "Mogadishu_Escort_AAV": 0.5,
       "Mogadishu_BlackHawk": 2.5
+     },
+     "attackerValue": 1812154,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -26475,6 +29212,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 3.0
+     },
+     "attackerValue": 1812155,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -26504,9 +29252,33 @@
     "Mogadishu_BlackHawk": 50.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000078,
+    "bulletId": 1874,
+    "speedMps": 400.0,
+    "fullDamageRangeM": 300.0,
+    "maxRangeM": 600.0,
+    "falloff": [
+     {
+      "distanceM": 500.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 600.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000079,
    "name": "鱼鹰转管机枪 ×2",
    "source": "车辆武器表行名",
    "vehicle": "CSV-35运输直升机",
@@ -26517,6 +29289,7 @@
    "armorGroup": "伤害条目：鱼鹰转管机枪/黑鹰转管机枪；武器：鱼鹰转管机枪/鱼鹰转管机枪2/黑鹰转管机枪/黑鹰转管机枪2",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -26557,6 +29330,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812156,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -26597,6 +29381,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812157,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -26629,9 +29424,37 @@
    "variants": [
     "鱼鹰转管机枪2"
    ],
-   "note": "管数变体：鱼鹰转管机枪2"
+   "note": "管数变体：鱼鹰转管机枪2",
+   "ballistics": {
+    "weaponId": 18120000079,
+    "bulletId": 1875,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 300.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 500.0,
+      "rate": 0.6
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000092,
    "name": "黑鹰转管机枪 ×2",
    "source": "车辆武器表行名",
    "vehicle": "摩加迪沙黑鹰",
@@ -26642,6 +29465,7 @@
    "armorGroup": "伤害条目：鱼鹰转管机枪/黑鹰转管机枪；武器：鱼鹰转管机枪/鱼鹰转管机枪2/黑鹰转管机枪/黑鹰转管机枪2",
    "damageType": "Point",
    "fireInterval": 0.08,
+   "initSpeed": 800.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -26682,6 +29506,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812167,
+     "personRates": {
+      "type": "Point",
+      "head": 1.5,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.85,
+      "arm": 0.85,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -26722,6 +29557,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812168,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -26754,9 +29600,37 @@
    "variants": [
     "黑鹰转管机枪2"
    ],
-   "note": "管数变体：黑鹰转管机枪2"
+   "note": "管数变体：黑鹰转管机枪2",
+   "ballistics": {
+    "weaponId": 18120000092,
+    "bulletId": 1883,
+    "speedMps": 800.0,
+    "fullDamageRangeM": 50.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 100.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 150.0,
+      "rate": 0.8
+     },
+     {
+      "distanceM": 500.0,
+      "rate": 0.6
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000030,
    "name": "炮射霰弹",
    "source": "官方道具表",
    "vehicle": "LAV-G1步战车",
@@ -26767,6 +29641,7 @@
    "armorGroup": "伤害条目：多发武器舱/步兵车炮射霰弹；武器：步兵车炮射霰弹",
    "damageType": "Point",
    "fireInterval": 0.4,
+   "initSpeed": 600.0,
    "clipAmmo": 12,
    "components": [
     {
@@ -26807,6 +29682,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812069,
+     "personRates": {
+      "type": "Point",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -26836,9 +29722,33 @@
     "Mogadishu_BlackHawk": 17.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000030,
+    "bulletId": 1834,
+    "speedMps": 600.0,
+    "fullDamageRangeM": 75.0,
+    "maxRangeM": 500.0,
+    "falloff": [
+     {
+      "distanceM": 125.0,
+      "rate": 0.6
+     },
+     {
+      "distanceM": 500.0,
+      "rate": 0.45
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000053,
    "name": "30mm机炮",
    "source": "官方道具表",
    "vehicle": "F-45A",
@@ -26849,6 +29759,7 @@
    "armorGroup": "伤害条目：30mm机炮；武器：30mm机炮",
    "damageType": "Point",
    "fireInterval": 0.1,
+   "initSpeed": 750.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -26889,6 +29800,17 @@
       "Mogadishu_Escort_Tank": 0.9,
       "Mogadishu_Escort_AAV": 0.9,
       "Mogadishu_BlackHawk": 3.3
+     },
+     "attackerValue": 1812118,
+     "personRates": {
+      "type": "Point",
+      "head": 1.9,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -26929,6 +29851,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812119,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -26958,9 +29891,33 @@
     "Mogadishu_BlackHawk": 49.5
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000053,
+    "bulletId": 1862,
+    "speedMps": 750.0,
+    "fullDamageRangeM": 400.0,
+    "maxRangeM": 900.0,
+    "falloff": [
+     {
+      "distanceM": 450.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 5000.0,
+      "rate": 0.7
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000045,
    "name": "20mm霰弹",
    "source": "官方道具表",
    "vehicle": "突击车",
@@ -26971,6 +29928,7 @@
    "armorGroup": "伤害条目：武器站-霰弹枪；武器：武器站-霰弹枪",
    "damageType": "Point",
    "fireInterval": 0.43,
+   "initSpeed": 600.0,
    "clipAmmo": 8,
    "components": [
     {
@@ -27011,6 +29969,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812098,
+     "personRates": {
+      "type": "Point",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -27040,9 +30009,33 @@
     "Mogadishu_BlackHawk": 15.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000045,
+    "bulletId": 1850,
+    "speedMps": 600.0,
+    "fullDamageRangeM": 50.0,
+    "maxRangeM": 200.0,
+    "falloff": [
+     {
+      "distanceM": 150.0,
+      "rate": 0.8
+     },
+     {
+      "distanceM": 200.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000031,
    "name": "20mm机炮",
    "source": "官方道具表",
    "vehicle": "LAV-AA防空车",
@@ -27053,6 +30046,7 @@
    "armorGroup": "伤害条目：防空车20mm机炮；武器：防空车20mm机炮",
    "damageType": "Point",
    "fireInterval": 0.025,
+   "initSpeed": 900.0,
    "clipAmmo": 65535,
    "components": [
     {
@@ -27093,6 +30087,17 @@
       "Mogadishu_Escort_Tank": 0.07,
       "Mogadishu_Escort_AAV": 0.07,
       "Mogadishu_BlackHawk": 0.2
+     },
+     "attackerValue": 1812037,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -27133,6 +30138,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.0
+     },
+     "attackerValue": 1812038,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -27162,9 +30178,33 @@
     "Mogadishu_BlackHawk": 2.8
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000031,
+    "bulletId": 1813,
+    "speedMps": 900.0,
+    "fullDamageRangeM": 700.0,
+    "maxRangeM": 700.0,
+    "falloff": [
+     {
+      "distanceM": 700.0,
+      "rate": 0.9
+     },
+     {
+      "distanceM": 1000.0,
+      "rate": 0.7
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000072,
    "name": "复合炮塔-榴弹发射器",
    "source": "官方道具表",
    "vehicle": "AAV装甲两栖运输车",
@@ -27175,6 +30215,7 @@
    "armorGroup": "伤害条目：武器站-榴弹发射器/武器站-燃烧榴弹发射器/武器舱站-动能榴弹；武器：AAV复合炮塔-榴弹发射器/复合武器站-榴弹发射器/山猫武器站-榴弹发射器右/山猫武器站-榴弹发射器右2",
    "damageType": "Point",
    "fireInterval": 0.25,
+   "initSpeed": 150.0,
    "clipAmmo": 8,
    "components": [
     {
@@ -27215,6 +30256,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 20.0
+     },
+     "attackerValue": 1812045,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -27255,6 +30307,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812046,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -27284,9 +30347,33 @@
     "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000072,
+    "bulletId": 1819,
+    "speedMps": 150.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 300.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000063,
    "name": "复合武器站-榴弹发射器",
    "source": "官方道具表",
    "vehicle": "GTQ-35轻型坦克",
@@ -27297,6 +30384,7 @@
    "armorGroup": "伤害条目：武器站-榴弹发射器/武器站-燃烧榴弹发射器/武器舱站-动能榴弹；武器：AAV复合炮塔-榴弹发射器/复合武器站-榴弹发射器/山猫武器站-榴弹发射器右/山猫武器站-榴弹发射器右2",
    "damageType": "Point",
    "fireInterval": 0.25,
+   "initSpeed": 150.0,
    "clipAmmo": 8,
    "components": [
     {
@@ -27337,6 +30425,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 20.0
+     },
+     "attackerValue": 1812045,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -27377,6 +30476,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812046,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -27406,9 +30516,33 @@
     "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000063,
+    "bulletId": 1819,
+    "speedMps": 150.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 300.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000096,
    "name": "榴弹发射器 ×4",
    "source": "官方道具表",
    "vehicle": "LSV两栖全地形车-突击型",
@@ -27419,6 +30553,7 @@
    "armorGroup": "伤害条目：武器站-榴弹发射器/武器站-燃烧榴弹发射器/武器舱站-动能榴弹；武器：AAV复合炮塔-榴弹发射器/复合武器站-榴弹发射器/山猫武器站-榴弹发射器右/山猫武器站-榴弹发射器右2",
    "damageType": "Point",
    "fireInterval": 0.25,
+   "initSpeed": 150.0,
    "clipAmmo": 8,
    "components": [
     {
@@ -27459,6 +30594,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 20.0
+     },
+     "attackerValue": 1812045,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -27499,6 +30645,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812046,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -27528,9 +30685,33 @@
     "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 4,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000096,
+    "bulletId": 1819,
+    "speedMps": 150.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 300.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000026,
    "name": "武器舱站-动能榴弹",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -27541,6 +30722,7 @@
    "armorGroup": "伤害条目：武器站-榴弹发射器/武器站-燃烧榴弹发射器/武器舱站-动能榴弹；武器：AAV复合炮塔-榴弹发射器/复合武器站-榴弹发射器/山猫武器站-榴弹发射器右/山猫武器站-榴弹发射器右2",
    "damageType": "Point",
    "fireInterval": 1.0,
+   "initSpeed": 60.0,
    "clipAmmo": 4,
    "components": [
     {
@@ -27581,6 +30763,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 20.0
+     },
+     "attackerValue": 1812061,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -27621,6 +30814,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812062,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -27650,9 +30854,24 @@
     "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000026,
+    "bulletId": 1830,
+    "speedMps": 60.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 300.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000010,
    "name": "40mm榴弹发射器",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -27663,6 +30882,7 @@
    "armorGroup": "伤害条目：武器站-榴弹发射器/武器站-燃烧榴弹发射器/武器舱站-动能榴弹；武器：AAV复合炮塔-榴弹发射器/复合武器站-榴弹发射器/山猫武器站-榴弹发射器右/山猫武器站-榴弹发射器右2",
    "damageType": "Point",
    "fireInterval": 0.25,
+   "initSpeed": 150.0,
    "clipAmmo": 8,
    "components": [
     {
@@ -27703,6 +30923,17 @@
       "Mogadishu_Escort_Tank": 1.0,
       "Mogadishu_Escort_AAV": 1.0,
       "Mogadishu_BlackHawk": 20.0
+     },
+     "attackerValue": 1812045,
+     "personRates": {
+      "type": "Point",
+      "head": 1.6,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 0.9,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     },
     {
@@ -27743,6 +30974,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 1.0
+     },
+     "attackerValue": 1812046,
+     "personRates": {
+      "type": "Explode",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 1.0,
+      "abdomenMissing": false
      }
     }
    ],
@@ -27772,9 +31014,33 @@
     "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000010,
+    "bulletId": 1819,
+    "speedMps": 150.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 300.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000025,
    "name": "40mm燃烧榴弹发射器",
    "source": "官方道具表",
    "vehicle": "LAV-G1步战车",
@@ -27785,6 +31051,7 @@
    "armorGroup": "伤害条目：武器站-榴弹发射器/武器站-燃烧榴弹发射器/武器舱站-动能榴弹；武器：AAV复合炮塔-榴弹发射器/复合武器站-榴弹发射器/山猫武器站-榴弹发射器右/山猫武器站-榴弹发射器右2",
    "damageType": "Buff",
    "fireInterval": 0.44,
+   "initSpeed": 150.0,
    "clipAmmo": 8,
    "components": [],
    "damageByArmor": {
@@ -27813,9 +31080,33 @@
     "Mogadishu_BlackHawk": 0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000025,
+    "bulletId": 1829,
+    "speedMps": 150.0,
+    "fullDamageRangeM": 100.0,
+    "maxRangeM": 300.0,
+    "falloff": [
+     {
+      "distanceM": 200.0,
+      "rate": 0.7
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000012,
    "name": "武器舱-霰弹",
    "source": "官方道具表",
    "vehicle": "多车通用",
@@ -27826,6 +31117,7 @@
    "armorGroup": "伤害条目：武器舱-霰弹；武器：武器舱-霰弹",
    "damageType": "Point",
    "fireInterval": 0.25,
+   "initSpeed": 500.0,
    "clipAmmo": 1,
    "components": [
     {
@@ -27866,6 +31158,17 @@
       "Mogadishu_Escort_Tank": 0.0,
       "Mogadishu_Escort_AAV": 0.0,
       "Mogadishu_BlackHawk": 0.5
+     },
+     "attackerValue": 1812047,
+     "personRates": {
+      "type": "Point",
+      "head": 1.0,
+      "thorax": 1.0,
+      "abdomen": 1.0,
+      "leg": 1.0,
+      "arm": 1.0,
+      "underWater": 0.8,
+      "abdomenMissing": true
      }
     }
    ],
@@ -27895,9 +31198,33 @@
     "Mogadishu_BlackHawk": 5.0
    },
    "mountCount": 1,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000012,
+    "bulletId": 1818,
+    "speedMps": 500.0,
+    "fullDamageRangeM": 50.0,
+    "maxRangeM": 1000.0,
+    "falloff": [
+     {
+      "distanceM": 50.0,
+      "rate": 0.8
+     },
+     {
+      "distanceM": 3000.0,
+      "rate": 0.5
+     }
+    ],
+    "hasFalloff": true,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   },
   {
+   "weaponId": 18120000094,
    "name": "喷火器 ×4",
    "source": "官方道具表",
    "vehicle": "LSV两栖全地形车-突击型",
@@ -27908,6 +31235,7 @@
    "armorGroup": "（无装甲修正/未配置）",
    "damageType": "Buff",
    "fireInterval": 0.0682,
+   "initSpeed": 40.0,
    "clipAmmo": 500,
    "components": [],
    "damageByArmor": {
@@ -27936,7 +31264,21 @@
     "Mogadishu_BlackHawk": 0
    },
    "mountCount": 4,
-   "variants": []
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18120000094,
+    "bulletId": 1878,
+    "speedMps": 40.0,
+    "fullDamageRangeM": null,
+    "maxRangeM": 20.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   }
   }
  ],
  "gadgets": [
@@ -29722,6 +33064,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸450",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "180.0",
    "对中型装甲伤害": "225.0",
@@ -29740,6 +33083,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸450",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "180.0",
    "对中型装甲伤害": "225.0",
@@ -29758,6 +33102,7 @@
    "护甲伤害": "0.0",
    "伤害构成": "直击200＋爆炸200",
    "射击间隔(秒)": "4.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "200.0",
    "对中型装甲伤害": "250.0",
@@ -29776,6 +33121,7 @@
    "护甲伤害": "0.0",
    "伤害构成": "直击200＋爆炸200",
    "射击间隔(秒)": "7.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "200.0",
    "对中型装甲伤害": "250.0",
@@ -29794,6 +33140,7 @@
    "护甲伤害": "0.0",
    "伤害构成": "直击200＋爆炸200",
    "射击间隔(秒)": "4.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "200.0",
    "对中型装甲伤害": "250.0",
@@ -29812,6 +33159,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击200＋爆炸200",
    "射击间隔(秒)": "2.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "200.0",
    "对中型装甲伤害": "250.0",
@@ -29830,6 +33178,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸350",
    "射击间隔(秒)": "0.33",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "140.0",
    "对中型装甲伤害": "175.0",
@@ -29848,6 +33197,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -29866,6 +33216,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -29884,6 +33235,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -29902,6 +33254,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击340＋爆炸0",
    "射击间隔(秒)": "3.1",
+   "初速(米/秒)": "700.0",
    "单弹匣/弹仓发数": "5",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "442.0",
@@ -29920,6 +33273,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -29938,6 +33292,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -29956,6 +33311,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -29974,6 +33330,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -29992,6 +33349,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -30010,6 +33368,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸340",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "340.0",
    "对中型装甲伤害": "374.0",
@@ -30028,6 +33387,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸300",
    "射击间隔(秒)": "3.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "300.0",
    "对中型装甲伤害": "390.0",
@@ -30046,6 +33406,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击180＋爆炸100",
    "射击间隔(秒)": "3.7",
+   "初速(米/秒)": "300.0",
    "单弹匣/弹仓发数": "5",
    "对重型装甲伤害": "280.0",
    "对中型装甲伤害": "448.0",
@@ -30064,6 +33425,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击180＋爆炸100",
    "射击间隔(秒)": "0.4",
+   "初速(米/秒)": "80.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "196.0",
    "对中型装甲伤害": "280.0",
@@ -30082,6 +33444,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击100＋爆炸170",
    "射击间隔(秒)": "4.0",
+   "初速(米/秒)": "25.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "270.0",
    "对中型装甲伤害": "378.0",
@@ -30100,6 +33463,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击100＋爆炸170",
    "射击间隔(秒)": "4.0",
+   "初速(米/秒)": "25.0",
    "单弹匣/弹仓发数": "2",
    "对重型装甲伤害": "270.0",
    "对中型装甲伤害": "378.0",
@@ -30118,6 +33482,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸250",
    "射击间隔(秒)": "3.5",
+   "初速(米/秒)": "250.0",
    "单弹匣/弹仓发数": "5",
    "对重型装甲伤害": "250.0",
    "对中型装甲伤害": "350.0",
@@ -30136,6 +33501,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击150＋爆炸100",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "175.0",
    "对中型装甲伤害": "250.0",
@@ -30154,6 +33520,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸200",
    "射击间隔(秒)": "0.4",
+   "初速(米/秒)": "300.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "20.0",
    "对中型装甲伤害": "26.0",
@@ -30172,6 +33539,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸220",
    "射击间隔(秒)": "0.33",
+   "初速(米/秒)": "50.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "220.0",
    "对中型装甲伤害": "330.0",
@@ -30190,6 +33558,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击130＋爆炸85",
    "射击间隔(秒)": "3.2",
+   "初速(米/秒)": "300.0",
    "单弹匣/弹仓发数": "5",
    "对重型装甲伤害": "215.0",
    "对中型装甲伤害": "311.8",
@@ -30208,6 +33577,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击90＋爆炸110",
    "射击间隔(秒)": "2.8",
+   "初速(米/秒)": "200.0",
    "单弹匣/弹仓发数": "5",
    "对重型装甲伤害": "200.0",
    "对中型装甲伤害": "320.0",
@@ -30226,6 +33596,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击50＋爆炸50",
    "射击间隔(秒)": "1.4",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "100.0",
    "对中型装甲伤害": "120.0",
@@ -30244,6 +33615,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸100",
    "射击间隔(秒)": "1.5",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "4",
    "对重型装甲伤害": "100.0",
    "对中型装甲伤害": "115.0",
@@ -30262,6 +33634,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击80＋爆炸0",
    "射击间隔(秒)": "10.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "4",
    "对重型装甲伤害": "80.0",
    "对中型装甲伤害": "88.0",
@@ -30280,6 +33653,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击80＋爆炸0",
    "射击间隔(秒)": "10.0",
+   "初速(米/秒)": "30.0",
    "单弹匣/弹仓发数": "4",
    "对重型装甲伤害": "80.0",
    "对中型装甲伤害": "88.0",
@@ -30298,6 +33672,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击60＋爆炸15",
    "射击间隔(秒)": "0.7",
+   "初速(米/秒)": "650.0",
    "单弹匣/弹仓发数": "10",
    "对重型装甲伤害": "75.0",
    "对中型装甲伤害": "97.5",
@@ -30316,6 +33691,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击60＋爆炸15",
    "射击间隔(秒)": "0.7",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "10",
    "对重型装甲伤害": "75.0",
    "对中型装甲伤害": "97.5",
@@ -30334,6 +33710,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸70",
    "射击间隔(秒)": "0.475",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "10",
    "对重型装甲伤害": "70.0",
    "对中型装甲伤害": "105.0",
@@ -30352,6 +33729,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击65＋爆炸0",
    "射击间隔(秒)": "0.4",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "12",
    "对重型装甲伤害": "65.0",
    "对中型装甲伤害": "97.5",
@@ -30370,6 +33748,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸50",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "50.0",
    "对中型装甲伤害": "65.0",
@@ -30388,6 +33767,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸50",
    "射击间隔(秒)": "0.225",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "16",
    "对重型装甲伤害": "50.0",
    "对中型装甲伤害": "65.0",
@@ -30406,6 +33786,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸50",
    "射击间隔(秒)": "0.5",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "4",
    "对重型装甲伤害": "50.0",
    "对中型装甲伤害": "65.0",
@@ -30424,6 +33805,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击40＋爆炸0",
    "射击间隔(秒)": "0.17",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "10.0",
    "对中型装甲伤害": "12.0",
@@ -30442,6 +33824,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击30＋爆炸10",
    "射击间隔(秒)": "0.33",
+   "初速(米/秒)": "300.0",
    "单弹匣/弹仓发数": "12",
    "对重型装甲伤害": "40.0",
    "对中型装甲伤害": "60.0",
@@ -30460,6 +33843,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击30＋爆炸10",
    "射击间隔(秒)": "0.4",
+   "初速(米/秒)": "250.0",
    "单弹匣/弹仓发数": "12",
    "对重型装甲伤害": "40.0",
    "对中型装甲伤害": "60.0",
@@ -30478,6 +33862,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击40＋爆炸0",
    "射击间隔(秒)": "0.17",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "12.0",
    "对中型装甲伤害": "16.0",
@@ -30496,6 +33881,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击40＋爆炸0",
    "射击间隔(秒)": "0.05",
+   "初速(米/秒)": "1000.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30514,6 +33900,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击30＋爆炸10",
    "射击间隔(秒)": "0.33",
+   "初速(米/秒)": "300.0",
    "单弹匣/弹仓发数": "12",
    "对重型装甲伤害": "40.0",
    "对中型装甲伤害": "60.0",
@@ -30532,6 +33919,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击22＋爆炸10",
    "射击间隔(秒)": "0.3",
+   "初速(米/秒)": "250.0",
    "单弹匣/弹仓发数": "12",
    "对重型装甲伤害": "32.0",
    "对中型装甲伤害": "41.6",
@@ -30550,6 +33938,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸10",
    "射击间隔(秒)": "0.33",
+   "初速(米/秒)": "900.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "30.0",
    "对中型装甲伤害": "39.0",
@@ -30568,6 +33957,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸10",
    "射击间隔(秒)": "0.33",
+   "初速(米/秒)": "900.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "30.0",
    "对中型装甲伤害": "39.0",
@@ -30586,6 +33976,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击29＋爆炸0",
    "射击间隔(秒)": "0.05",
+   "初速(米/秒)": "1000.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30604,6 +33995,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20",
    "射击间隔(秒)": "0.14",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30622,6 +34014,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "10.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "4",
    "对重型装甲伤害": "50.0",
    "对中型装甲伤害": "64.0",
@@ -30640,6 +34033,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "300.0",
    "单弹匣/弹仓发数": "16",
    "对重型装甲伤害": "20.0",
    "对中型装甲伤害": "30.0",
@@ -30658,6 +34052,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30676,6 +34071,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "0.325",
+   "初速(米/秒)": "300.0",
    "单弹匣/弹仓发数": "16",
    "对重型装甲伤害": "20.0",
    "对中型装甲伤害": "30.0",
@@ -30694,6 +34090,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30712,6 +34109,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20",
    "射击间隔(秒)": "0.14",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30730,6 +34128,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "0.325",
+   "初速(米/秒)": "300.0",
    "单弹匣/弹仓发数": "10",
    "对重型装甲伤害": "18.0",
    "对中型装甲伤害": "22.0",
@@ -30748,6 +34147,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "0.17",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30766,6 +34166,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30784,6 +34185,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20",
    "射击间隔(秒)": "0.14",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30802,6 +34204,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20",
    "射击间隔(秒)": "0.12",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30820,6 +34223,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30838,6 +34242,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20",
    "射击间隔(秒)": "0.14",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30856,6 +34261,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30874,6 +34280,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30892,6 +34299,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.15",
+   "初速(米/秒)": "400.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "17.0",
@@ -30910,6 +34318,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30928,6 +34337,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30946,6 +34356,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "10.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "14",
    "对重型装甲伤害": "35.0",
    "对中型装甲伤害": "40.0",
@@ -30964,6 +34375,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "500",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -30982,6 +34394,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -31000,6 +34413,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "500",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -31018,6 +34432,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "500",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -31036,6 +34451,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "500",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -31054,6 +34470,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "10.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "7",
    "对重型装甲伤害": "35.0",
    "对中型装甲伤害": "40.0",
@@ -31072,6 +34489,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "10.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "21",
    "对重型装甲伤害": "35.0",
    "对中型装甲伤害": "40.0",
@@ -31090,6 +34508,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "10.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "28",
    "对重型装甲伤害": "35.0",
    "对中型装甲伤害": "40.0",
@@ -31108,6 +34527,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击0＋爆炸20",
    "射击间隔(秒)": "10.0",
+   "初速(米/秒)": "100.0",
    "单弹匣/弹仓发数": "35",
    "对重型装甲伤害": "35.0",
    "对中型装甲伤害": "40.0",
@@ -31126,6 +34546,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击20＋爆炸0",
    "射击间隔(秒)": "0.08",
+   "初速(米/秒)": "800.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -31144,6 +34565,7 @@
    "护甲伤害": "100.0",
    "伤害构成": "直击17",
    "射击间隔(秒)": "0.4",
+   "初速(米/秒)": "600.0",
    "单弹匣/弹仓发数": "12",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -31162,6 +34584,7 @@
    "护甲伤害": "100.0",
    "伤害构成": "直击15",
    "射击间隔(秒)": "0.43",
+   "初速(米/秒)": "600.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -31180,6 +34603,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击15＋爆炸0",
    "射击间隔(秒)": "0.1",
+   "初速(米/秒)": "750.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "18.0",
@@ -31198,6 +34622,7 @@
    "护甲伤害": "12.5",
    "伤害构成": "直击14＋爆炸0",
    "射击间隔(秒)": "0.025",
+   "初速(米/秒)": "900.0",
    "单弹匣/弹仓发数": "65535",
    "对重型装甲伤害": "1.0",
    "对中型装甲伤害": "1.4",
@@ -31216,6 +34641,7 @@
    "护甲伤害": "100.0",
    "伤害构成": "直击10",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "500.0",
    "单弹匣/弹仓发数": "1",
    "对重型装甲伤害": "0.0",
    "对中型装甲伤害": "0.0",
@@ -31234,6 +34660,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击10＋爆炸0",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "20.0",
@@ -31252,6 +34679,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "",
    "射击间隔(秒)": "0.44",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "0",
    "对中型装甲伤害": "0",
@@ -31270,6 +34698,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击10＋爆炸0",
    "射击间隔(秒)": "1.0",
+   "初速(米/秒)": "60.0",
    "单弹匣/弹仓发数": "4",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "20.0",
@@ -31288,6 +34717,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击10＋爆炸0",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "20.0",
@@ -31306,6 +34736,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击10＋爆炸0",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "20.0",
@@ -31324,6 +34755,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击10＋爆炸0",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "20.0",
@@ -31342,6 +34774,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击10＋爆炸0",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "20.0",
@@ -31360,6 +34793,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击10＋爆炸0",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "20.0",
@@ -31378,6 +34812,7 @@
    "护甲伤害": "25.0",
    "伤害构成": "直击10＋爆炸0",
    "射击间隔(秒)": "0.25",
+   "初速(米/秒)": "150.0",
    "单弹匣/弹仓发数": "8",
    "对重型装甲伤害": "15.0",
    "对中型装甲伤害": "20.0",
@@ -31396,6 +34831,7 @@
    "护甲伤害": "",
    "伤害构成": "",
    "射击间隔(秒)": "0.0682",
+   "初速(米/秒)": "40.0",
    "单弹匣/弹仓发数": "500",
    "对重型装甲伤害": "0",
    "对中型装甲伤害": "0",
@@ -31414,6 +34850,7 @@
    "护甲伤害": "",
    "伤害构成": "",
    "射击间隔(秒)": "0.0682",
+   "初速(米/秒)": "40.0",
    "单弹匣/弹仓发数": "500",
    "对重型装甲伤害": "0",
    "对中型装甲伤害": "0",
@@ -31432,6 +34869,7 @@
    "护甲伤害": "",
    "伤害构成": "",
    "射击间隔(秒)": "0.0682",
+   "初速(米/秒)": "40.0",
    "单弹匣/弹仓发数": "500",
    "对重型装甲伤害": "0",
    "对中型装甲伤害": "0",
@@ -31450,6 +34888,7 @@
    "护甲伤害": "",
    "伤害构成": "",
    "射击间隔(秒)": "0.0682",
+   "初速(米/秒)": "40.0",
    "单弹匣/弹仓发数": "500",
    "对重型装甲伤害": "0",
    "对中型装甲伤害": "0",
@@ -32459,14 +35898,25 @@
    "每件武器 / 道具只有<strong>一条</strong>基础值「载具伤害」，不是逐车配死的固定值。",
    "这条伤害挂着一个「装甲修正组」，指向一张系数表：表里每种护甲类型一列，共 23 列（含摩加迪沙护卫坦克 / 护卫AAV / 黑鹰三列）。",
    "每辆载具在载具表里声明自己的护甲类型（M1A4 = 重型装甲、GTQ-35 = 轻型坦克、摩加迪沙坦克 = 摩加迪沙护卫坦克等）。",
-   "「基础载具伤害 × 该武器对目标护甲的系数」就是每发伤害；表里的「装甲系数」列给出这个倍率，「百分比伤害」列是它占目标总耐久的比例。"
+   "「基础载具伤害 × 该武器对目标护甲的系数」就是每发伤害；表里的「装甲系数」列给出这个倍率，「百分比伤害」列是它占目标总耐久的比例。",
+   "「对某载具总伤害」按<strong>0 米满伤</strong>给出；载具武器还有一条飞行距离衰减曲线（<code>AttenDistances / AttenRates</code>），对载具和干员都生效，远距离要再乘这条曲线。"
   ],
   "notes": [
    "一件武器常拆成<strong>「直击 + 爆炸」两段</strong>（AT-4 108＋162、防空炮 80＋80），两段各有自己的装甲系数，分别相乘再相加，所以「装甲系数」列是加权后的有效倍率。",
    "命中部位与入射角是<strong>命中瞬间</strong>再乘上去的，不在本表里：发动机舱 ×1.5、前部车体 ×0.8、侧面/顶部 ×1.0；入射角 0–10° ×1.2、10–80° ×1.0、80–90° ×0.5。",
    "部位倍率与入射角倍率<strong>只作用在直击段</strong>；爆炸段只走命中盒的「爆炸衰减倍率」（不吃部位倍率，也不吃角度）。这条由 B 站 39 格实测 + 10 发定向实测验证（见 验证记录.csv）。",
    "系数为 0 表示该武器对这种护甲<strong>完全无效</strong>。",
+   "只有 <code>AttenDistances</code> 非空的武器才吃飞行距离衰减（机枪、机炮、榴弹、迫击炮、火箭等）；主炮、钢针、大部分导弹该列表为空，全距离满伤。例：F-45A 的 30mm 机炮 400 米内满伤、450 米起 ×0.7，所以远距离打载具会明显掉伤。",
    "载具自身「直击 / 爆炸伤害承受率」为 1.0，所以本表没有再乘一次；爆炸类条目还受半径衰减与最小伤害限制，表里给的是全伤半径内的满额值。"
+  ]
+ },
+ "personModel": {
+  "formula": "对干员伤害 ＝ 基础人物伤害 × 部位倍率 × 弹道距离衰减",
+  "vehicleFalloff": null,
+  "notes": [
+   "部位倍率来自伤害行的 HeadDamageRate / ThoraxDamageRate / AbdomenDamageRate / LegDamageRate / ArmDamageRate，直击段与爆炸段各有一套。",
+   "距离衰减来自 WeaponBulletTable 的 AttenDistances / AttenRates：表格里的距离是「超过该距离后倍率降到这个值」，段与段之间线性插值。",
+   "VehicleDamageFalloffSettings.bEnabled 在全部 349 条弹道里都是 false ——距离衰减只作用于干员，不作用于载具，所以载具面板没有距离滑杆。"
   ]
  },
  "hitBoxLegend": {
