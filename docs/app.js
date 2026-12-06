@@ -17,6 +17,7 @@ const COLORS = {
   side: 0x56a1ff,
   track: 0x4ad07a,
   turret: 0xc07bff,
+  era: 0xff5ad0,
   ignore: 0x7d8794,
 };
 
@@ -40,11 +41,13 @@ const state = {
   explode: 0,
   selectedBoxIndex: -1,
   tableTab: 'weapons',
+  tableFilter: { weapons: '', gadgets: '' },
   sort: {},
   hideZero: false,
   showAllArmor: false,
   showExplain: false,
-  sim: { name: '', table: 'weapons', boxIndex: -1, angle: 0, distance: 0, flight: 0 },
+  sim: { name: '', table: 'weapons', boxIndex: -1, angle: 0, distance: 0, flight: 0, shieldEnabled: false, shieldBroken: false, eraIndex: -1 },
+  shieldInTable: false,
   simPerson: { name: '', part: 'thorax', distance: 0, blast: 0 },
   mode: 'mp',
   mpData: null,
@@ -76,7 +79,7 @@ const texLoader = new THREE.TextureLoader();
 const textureCache = new Map();
 
 /* 构建版本：改动后 +1，拼到请求上，避免浏览器 / 内嵌 WebView 缓存旧模型包与旧数据 */
-const APP_BUILD = '20261017.10';
+const APP_BUILD = '20261206.7';
 const bust = (u) => (/\?/.test(u) ? u + '&v=' : u + '?v=') + APP_BUILD;
 
 /* ---------------------------- MFPK 打包加载 ---------------------------- */
@@ -424,15 +427,22 @@ function applyView() {
 /* ---------------------------- 载具列表 ---------------------------- */
 
 function renderVehicleList() {
-  const groups = { 地面: [], 空中: [], 水上: [], 摩加迪沙: [], 其他: [] };
+  const isMapVehicle = (v) => v.mode !== '全面战场' || (v.mapTags || []).length > 0;
+  const groups = { 地面: [], 空中: [], 水上: [], 地图载具: [], 其他: [] };
   state.data.vehicles.forEach((v) => {
-    if (v.mode === '摩加迪沙') { groups['摩加迪沙'].push(v); return; }
-    (groups[v.domain] || groups['其他']).push(v);
+    if (isMapVehicle(v)) groups['地图载具'].push(v);
+    else (groups[v.domain] || groups['其他']).push(v);
   });
   const container = document.getElementById('vehicleGroups');
   container.innerHTML = '';
   Object.entries(groups).forEach(([domain, list]) => {
     if (!list.length) return;
+    if (domain === '地图载具') {
+      // 用户点名：烬区巡线悍马放在地图载具系列第一个。
+      const order = { 烬区: 0, 摩加迪沙: 1, 天际港: 2 };
+      const tagOf = (v) => (v.mode !== '全面战场' ? v.mode : (v.mapTags || [])[0]);
+      list.sort((a, b) => (order[tagOf(a)] ?? 9) - (order[tagOf(b)] ?? 9));
+    }
     const title = document.createElement('div');
     title.className = 'group-title';
     title.textContent = domain;
@@ -442,6 +452,7 @@ function renderVehicleList() {
       button.className = 'vehicle-item';
       button.dataset.id = v.id;
       button.textContent = v.name;
+      button.title = '';
       button.addEventListener('click', () => selectVehicle(v.id));
       container.appendChild(button);
     });
@@ -458,6 +469,8 @@ function selectVehicle(id) {
   if (slider) slider.value = '0';
   document.querySelectorAll('.vehicle-item').forEach((el) =>
     el.classList.toggle('active', Number(el.dataset.id) === id));
+  const activeItem = document.querySelector('.vehicle-item.active');
+  if (activeItem) activeItem.scrollIntoView({ block: 'nearest' });
 
   renderVehicleInfo();
   renderBoxList();
@@ -731,8 +744,9 @@ function buildCollisionBoxes(vehicle) {
       const geometry = new THREE.BoxGeometry(size[0], size[2], size[1]);
       const lines = new THREE.LineSegments(
         new THREE.EdgesGeometry(geometry),
-        new THREE.LineBasicMaterial({ color, transparent: true, opacity: 0.9 }),
+        new THREE.LineBasicMaterial({ color, transparent: true, opacity: 0.9, depthTest: false }),
       );
+      lines.renderOrder = 5;
       place(lines, box.loc, box.quat);
       layerGroups[key].add(lines);
     }
@@ -749,6 +763,8 @@ function layoutParts() {
     object.quaternion.copy(part.quat
       ? new THREE.Quaternion(part.quat[0], part.quat[1], part.quat[2], part.quat[3])
       : new THREE.Quaternion());
+    if (part.scale) object.scale.set(part.scale[0], part.scale[1], part.scale[2]);
+    else object.scale.set(1, 1, 1);
   });
   // 钉在模型件上的点位标记（目前是炮塔）要跟着一起分解，不然一拉就脱位
   boxMeshes.forEach((mesh) => {
@@ -764,6 +780,7 @@ function layoutParts() {
 
 function boxColor(name, ignore) {
   if (ignore) return COLORS.ignore;
+  if (name.includes('爆反')) return COLORS.era;
   if (name.includes('发动机')) return COLORS.engine;
   if (name.includes('前部')) return COLORS.front;
   if (name.includes('履带')) return COLORS.track;
@@ -777,11 +794,25 @@ function boxColor(name, ignore) {
  * 对不上的返回 null：宁可不在场景里画，也不要在车体正中央丢一个看不出是什么的点。
  */
 function pointAnchor(box) {
-  const kind = ((state.vehicle.parts || []).find((p) => p.id === box.instance) || {}).kind || '';
+  const part = (state.vehicle.parts || []).find((p) => p.id === box.instance) || {};
+  const kind = part.kind || '';
+  // 1) 蓝图里的部位组件名（GTQ-35 的防爆装甲就是 Tank_GTQ_Capstan01…04）
+  //    和外观件名对得上时直接钉在外观件上；不同载具的缩写可能差 35 之类，按尾部匹配。
+  const norm = (value) => String(value || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const raw = norm(box.raw || part.component || '');
+  const candidates = (state.vehicle.modelParts || []).filter((p) => p.name && !p.unplaced);
+  if (raw.length >= 6) {
+    const exact = candidates.find((p) => norm(p.name) === raw);
+    if (exact) return exact;
+    const tail = raw.slice(-9);
+    const byTail = candidates.find((p) => norm(p.name).endsWith(tail));
+    if (byTail) return byTail;
+  }
+  // 2) 炮塔 / 武器站这类零体积点位没有自己的坐标，按 role 挂到对应外观件。
   const roles = /炮塔|武器站/.test(kind) ? ['turret', 'gun'] : [];
   for (const role of roles) {
-    const part = (state.vehicle.modelParts || []).find((p) => p.role === role);
-    if (part && part.loc) return part;
+    const modelPart = (state.vehicle.modelParts || []).find((p) => p.role === role);
+    if (modelPart && modelPart.loc) return modelPart;
   }
   return null;
 }
@@ -1074,7 +1105,13 @@ function renderVehicleInfo() {
   // 直接说清楚，免得用户以为是我们的数据缺了或者「只有一个小盒子」。
   const collisionNote = (v.collisionMeshes || []).length
     ? `${(v.collisionMeshes || []).length} 份`
-    : '无（该车没有独立碰撞网格，子弹判定按外观网格本体算）';
+    : ((v.collisionLayers?.impact || []).length || (v.collisionLayers?.assembly || []).length)
+      ? '无独立碰撞网格（有蓝图碰撞盒）'
+      : '无（该车没有独立碰撞网格，子弹判定按外观网格本体算）';
+  const collisionBoxNote = ((v.collisionLayers?.impact || []).length || (v.collisionLayers?.assembly || []).length)
+    ? `碰撞盒：载具主碰撞盒 ${(v.collisionLayers?.impact || []).length} 个、装配体盒 ${(v.collisionLayers?.assembly || []).length} 个（在上方「其他碰撞体」里勾选查看）。`
+    : '';
+  const plates = eraPlates(v);
   document.getElementById('vehicleInfo').innerHTML = `
     <div class="card">
       <h3>${v.name}</h3>
@@ -1093,6 +1130,9 @@ function renderVehicleInfo() {
         <span>外观网格</span><span>${(v.modelParts || []).filter((p) => !p.unplaced).length} 件</span>
         <span>实车碰撞体</span><span>${collisionNote}</span>
       </div>
+      ${collisionBoxNote ? `<div class="owner" style="margin-top:6px">${collisionBoxNote}</div>` : ''}
+      ${v.shield ? `<div class="owner" style="margin-top:8px">${shieldNote(v)}</div>` : ''}
+      ${plates.length ? `<div class="owner" style="margin-top:8px"><b>防爆装甲：</b>${plates.length} 块 ×${plates[0].hp} 独立耐久；命中先扣爆反，打穿后溢出才伤车体。命中模拟里可选「爆反装甲 01–04」查看吸收效果。</div>` : ''}
     </div>
     <div class="card">
       <h3>独立部位（${v.parts.length}）</h3>
@@ -1102,7 +1142,22 @@ function renderVehicleInfo() {
           <span>耐久 ${p.hp}${p.debuff && Object.keys(p.debuff).length
             ? ' · ' + Object.entries(p.debuff).map(([k, val]) => `${translateDebuff(k)}=${val}`).join('、') : ''}</span>
         </div>`).join('') : '<div class="kv"><span>无</span><span>该载具没有细分部位</span></div>'}
-    </div>`;
+    </div>
+    ${plates.length ? `<div class="card">
+      <h3>防爆装甲（爆反 · ${plates.length} 块）</h3>
+      ${plates.map((plate) => {
+        const anchor = plate.box ? pointAnchor(plate.box) : null;
+        const y = Number(anchor?.loc?.[1]) || 0;
+        const x = Number(anchor?.loc?.[0]) || 0;
+        return `<div class="kv">
+          <span>${plate.label} · ${y < 0 ? '左' : '右'}${x < 0 ? '后' : '前'}</span>
+          <span>耐久 ${plate.hp}</span>
+        </div>
+        <div class="owner" style="margin:-1px 0 4px">直击 ×${plate.scaling} · 爆炸 ×${plate.radiusScaling}</div>`;
+      }).join('')}
+      <div class="owner" style="margin-top:6px">爆反是独立耐久：命中时先扣爆反，打穿后溢出部分才伤车体；
+      爆炸伤害只按 ×${plates[0]?.radiusScaling ?? 0.5} 打到爆反上；前后车体没有爆反覆盖。</div>
+    </div>` : ''}`;
 }
 
 function renderBoxList() {
@@ -1299,7 +1354,7 @@ function bulletFalloff(row, distanceM) {
   if (!pts.length) return { rate: 1, note: '这条弹道没有距离衰减（导弹 / 火箭类多为直伤）' };
   const full = Number(row.ballistics && row.ballistics.fullDamageRangeM);
   const start = Number.isFinite(full) && full > 0 ? Math.min(full, pts[0].distanceM) : pts[0].distanceM;
-  if (distanceM <= start) return { rate: 1, note: `${round1(start)} 米内满伤` };
+  if (distanceM <= start) return { rate: 1, note: `${round1(start)} 米内 ×1` };
   const curve = start < pts[0].distanceM ? [{ distanceM: start, rate: 1 }, ...pts] : pts;
   for (let i = 1; i < curve.length; i += 1) {
     const cur = curve[i];
@@ -1377,20 +1432,37 @@ function operatorShot(row, partKey, distanceM, blastOffset) {
   return { rows, total, fall };
 }
 
-/** 按实测验证过的口径算一次命中。 */
-function simulateHit(row, vehicle, box, angleScale, distance = 0, flightRate = 1) {
+/** 按实测验证过的口径算一次命中；可选护盾 / 爆反装甲。 */
+function simulateHit(row, vehicle, box, angleScale, distance = 0, flightRate = 1, options = {}) {
   const key = vehicle.armorKey || 'Default';
   const hp = vehicle.hp || 1000;
+  const shieldMax = Math.max(0, Number(options.shield) || 0);
+  const plate = options.plate || null;
   const scaling = box ? box.scaling : 1;
   const radius = box ? (box.radiusScaling ?? 1) : 1;
+  let plateRemaining = plate ? plate.hp : 0;
+  let plateDamage = 0;
+  let overflow = 0;
   const rows = entryComponents(row).map((part) => {
     const coefficient = (part.armor || {})[key];
     const coef = coefficient === undefined ? 1 : coefficient;
     const isExplode = part.kind === '爆炸';
     const flight = isExplode ? 1 : flightRate;
-    const multiplier = isExplode ? radius : scaling;
+    // 打爆反时用爆反自己的倍率；打车体时用命中盒倍率。
+    const multiplier = plate
+      ? (isExplode ? plate.radiusScaling : plate.scaling)
+      : (isExplode ? radius : scaling);
     const angle = isExplode ? 1 : angleScale;
     const effectiveBase = isExplode ? blastFalloff(part, distance) : Number(part.base || 0);
+    const raw = effectiveBase * coef * angle * flight;
+    const damage = raw * multiplier;
+    if (plate) {
+      plateDamage += damage;
+      const absorbed = Math.min(damage, plateRemaining);
+      plateRemaining -= absorbed;
+      // 溢出按爆反倍率折算回“车体原始伤害”，再交给车体结算。
+      overflow += multiplier > 0 ? (damage - absorbed) / multiplier : 0;
+    }
     return {
       kind: part.kind,
       base: effectiveBase,
@@ -1399,16 +1471,55 @@ function simulateHit(row, vehicle, box, angleScale, distance = 0, flightRate = 1
       multiplier,
       angle,
       flight,
-      damage: effectiveBase * coef * multiplier * angle * flight,
-      note: isExplode
-        ? (distance > (Number(part.fullRadius) || 0)
-          ? `爆心 ${round1(distance)} 米：按半径衰减后的值（满伤 ${round1(Number(part.fullRadius) || 0)} 米 → 边缘 ${round1(Number(part.explodeRadius) || 0)} 米）`
-          : '爆炸段走爆炸衰减倍率，不吃部位与角度')
-        : `直击段吃部位倍率与入射角${flight === 1 ? '' : `，飞行距离 ×${flight.toFixed(2)}`}`,
+      raw,
+      damage,
+      note: plate
+        ? `${isExplode ? '爆炸段' : '直击段'}打爆反：×${multiplier}${isExplode ? '（爆炸对爆反减半）' : ''}`
+        : (isExplode
+          ? (distance > (Number(part.fullRadius) || 0)
+            ? `爆心 ${round1(distance)} 米：按半径衰减后的值（满伤 ${round1(Number(part.fullRadius) || 0)} 米 → 边缘 ${round1(Number(part.explodeRadius) || 0)} 米）`
+            : '爆炸段走爆炸衰减倍率，不吃部位与角度')
+          : `直击段吃部位倍率与入射角${flight === 1 ? '' : `，飞行距离 ×${flight.toFixed(2)}`}`),
     };
   });
   const total = rows.reduce((sum, r) => sum + r.damage, 0);
-  return { rows, total, hp, percent: (total / hp) * 100, bar: 100 - (total / hp) * 100 };
+  const rawTotal = rows.reduce((sum, r) => sum + r.raw, 0);
+  const hullBeforeShield = plate ? overflow : total;
+  const shieldAbsorb = Math.min(hullBeforeShield, shieldMax);
+  const hullDamage = Math.max(0, hullBeforeShield - shieldAbsorb);
+  const shieldAfter = Math.max(0, shieldMax - shieldAbsorb);
+  // 击毁发数：无爆反时按“护盾+本体”一起算；打爆反时首发按溢出，后续按车体原始伤害估算。
+  let shotsToKill = null;
+  if (plate) {
+    if (plateDamage > 0) {
+      shotsToKill = hullDamage >= hp ? 1
+        : 1 + Math.ceil((hp - hullDamage) / Math.max(1e-6, rawTotal));
+    }
+  } else if (total > 0) {
+    shotsToKill = Math.ceil((hp + shieldMax) / total);
+  }
+  return {
+    rows,
+    total,
+    rawTotal,
+    hullDamage,
+    hullBeforeShield,
+    hp,
+    shieldMax,
+    shieldAbsorb,
+    shieldAfter,
+    percent: (hullDamage / hp) * 100,
+    bar: Math.max(0, 100 - (hullDamage / hp) * 100),
+    plate: plate ? {
+      label: plate.label,
+      hp: plate.hp,
+      after: plateRemaining,
+      damage: plateDamage,
+      overflow,
+      broken: plateRemaining <= 0,
+    } : null,
+    shotsToKill,
+  };
 }
 
 function renderSimulator(area) {
@@ -1445,6 +1556,13 @@ function renderVehicleSim(area) {
   const chosen = entries.find((item) => entryLabel(item) === sim.name) || null;
   const box = sim.boxIndex >= 0 ? boxes[sim.boxIndex] : null;
   const angle = ANGLE_MODES[sim.angle] || ANGLE_MODES[0];
+  const plates = eraPlates(vehicle);
+  if (sim.eraIndex >= plates.length) sim.eraIndex = -1;
+  const plate = sim.eraIndex >= 0 ? plates[sim.eraIndex] : null;
+  const shieldMax = Math.max(0, Number(vehicle.shield) || 0);
+  const activeShield = sim.shieldEnabled && !sim.shieldBroken ? shieldMax : 0;
+  // 爆反和车体命中盒不能同时选：选爆反时把车体盒清掉。
+  const activeBox = plate ? null : box;
   // 爆心距离：只有带爆炸段、且满伤半径 < 边缘半径的条目才有得调
   const blast = chosen ? blastRange(chosen.row) : null;
   sim.distance = blast ? Math.min(Math.max(sim.distance || 0, 0), blast.edge) : 0;
@@ -1460,15 +1578,22 @@ function renderVehicleSim(area) {
   }
   const flight = chosen ? bulletFalloff(chosen.row, sim.flight) : null;
   const result = chosen
-    ? simulateHit(chosen.row, vehicle, box, angle.scale, sim.distance, flight ? flight.rate : 1)
+    ? simulateHit(chosen.row, vehicle, activeBox, angle.scale, sim.distance, flight ? flight.rate : 1,
+      { shield: activeShield, plate })
     : null;
 
   const boxChips = [
-    `<button class="chip ${sim.boxIndex === -1 ? 'on' : ''}" data-box="-1"
+    `<button class="chip ${sim.boxIndex === -1 && !plate ? 'on' : ''}" data-box="-1"
        title="不打在任何细分部位上，按车体整体（倍率 ×1.0）算">车体（无部位加成）</button>`,
-    ...boxes.map((b, i) => `<button class="chip ${sim.boxIndex === i ? 'on' : ''}"
+    ...boxes.map((b, i) => `<button class="chip ${!plate && sim.boxIndex === i ? 'on' : ''}"
        data-box="${i}" title="伤害倍率 ×${b.scaling}，爆炸衰减 ×${b.radiusScaling}">${b.name} ×${b.scaling}</button>`),
   ].join('');
+  const eraChips = plates.map((p, i) => `<button class="chip ${sim.eraIndex === i ? 'on' : ''}"
+    data-era="${i}" title="独立耐久 ${p.hp}；直击 ×${p.scaling}、爆炸 ×${p.radiusScaling}；打穿后溢出才伤车体">${p.label}</button>`).join('');
+  const shieldChips = shieldMax > 0 ? `
+    <button class="chip ${!sim.shieldEnabled ? 'on' : ''}" data-shield-mode="off">不参与（实机 85%）</button>
+    <button class="chip ${sim.shieldEnabled && !sim.shieldBroken ? 'on' : ''}" data-shield-mode="on">满盾 ${shieldMax}</button>
+    <button class="chip ${sim.shieldEnabled && sim.shieldBroken ? 'on' : ''}" data-shield-mode="broken">护盾已破</button>` : '';
 
   const angleChips = ANGLE_MODES.map((mode, i) => `<button class="chip ${sim.angle === i ? 'on' : ''}"
     data-angle="${i}" title="${mode.hint}">${mode.label}</button>`).join('');
@@ -1496,7 +1621,14 @@ function renderVehicleSim(area) {
           <span class="pill">${vehicle.armor || vehicle.armorKey}</span>
           <span class="owner">总耐久 ${vehicle.hp}　护甲类型决定了上面那张表里的系数</span>
         </div>
+        ${plates.length ? `<div class="era-callout"><b>防爆装甲（爆反）</b>：${plates.length} 块 ×${plates[0].hp} 独立耐久；命中先扣爆反，打穿后溢出才伤车体。下面选「爆反装甲 01–04」看吸收，选「不经过爆反」对照车体。</div>` : ''}
         <div class="row"><span class="lbl">打哪</span><div class="chiprow">${boxChips}</div></div>
+        ${plates.length ? `<div class="row"><span class="lbl">爆反装甲</span><div class="chiprow">
+          <button class="chip ${sim.eraIndex === -1 ? 'on' : ''}" data-era="-1"
+            title="不经过爆反，直接按车体命中盒结算">不经过爆反</button>${eraChips}</div>
+          <span class="owner">4 块独立 150 耐久；命中先扣爆反，打穿后溢出才伤车体；爆炸对爆反 ×0.5</span></div>` : ''}
+        ${shieldMax > 0 ? `<div class="row"><span class="lbl">护盾</span><div class="chiprow">${shieldChips}</div>
+          <span class="owner">默认按实机口径不计护盾；切「满盾 / 护盾已破」可看先扣护盾的模型（不计再生）</span></div>` : ''}
         <div class="row"><span class="lbl">入射角</span><div class="chiprow">${angleChips}</div></div>
         ${flightOpts.length ? `<div class="row"><span class="lbl">飞行距离</span><div class="chiprow">${flightChips}</div></div>
         <div class="row"><span class="lbl"></span><span class="owner">${flight.note}${flight.rate !== 1
@@ -1507,12 +1639,18 @@ function renderVehicleSim(area) {
           <span class="owner">${round1(blast.full)} 米内满伤，到 ${round1(blast.edge)} 米衰减到最小值</span>
         </div>` : ''}
       </div>
-      <div class="simout">${result ? simResultHtml(chosen, vehicle, box, angle, result, sim.distance) : '没有可用的条目'}</div>
+      <div class="simout">${result ? simResultHtml(chosen, vehicle, activeBox, angle, result, sim.distance) : '没有可用的条目'}</div>
     </div>`;
 
   const input = document.getElementById('simEntry');
   input.addEventListener('change', () => {
     state.sim.name = input.value.trim();
+    // 载具模拟里选中武器时，干员模拟跟随同一把武器；
+    // 如果该条目没有干员部位数据，则保留干员模拟原来的选择。
+    const picked = entries.find((item) => entryLabel(item) === state.sim.name);
+    if (state.sim.table === 'weapons' && picked && personSegments(picked.row).length) {
+      state.simPerson.name = state.sim.name;
+    }
     renderTable();
   });
   area.querySelectorAll('.chip[data-src]').forEach((chip) => {
@@ -1520,12 +1658,30 @@ function renderVehicleSim(area) {
       if (state.sim.table === chip.dataset.src) return;
       state.sim.table = chip.dataset.src;
       state.sim.name = '';
+      // 切回武器时让干员模拟重新跟随载具模拟的默认武器
+      if (chip.dataset.src === 'weapons') state.simPerson.name = '';
       renderTable();
     });
   });
   area.querySelectorAll('.chip[data-box]').forEach((chip) => {
     chip.addEventListener('click', () => {
       state.sim.boxIndex = Number(chip.dataset.box);
+      state.sim.eraIndex = -1;
+      renderTable();
+    });
+  });
+  area.querySelectorAll('.chip[data-era]').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      state.sim.eraIndex = Number(chip.dataset.era);
+      state.sim.boxIndex = -1;
+      renderTable();
+    });
+  });
+  area.querySelectorAll('.chip[data-shield-mode]').forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const mode = chip.dataset.shieldMode;
+      state.sim.shieldEnabled = mode !== 'off';
+      state.sim.shieldBroken = mode === 'broken';
       renderTable();
     });
   });
@@ -1550,9 +1706,9 @@ function renderVehicleSim(area) {
       state.sim.distance = Number(distInput.value);
       if (distLabel) distLabel.textContent = `${round1(state.sim.distance)} 米`;
       if (out) {
-        const r = simulateHit(chosen.row, vehicle, box, angle.scale, state.sim.distance,
-          flight ? flight.rate : 1);
-        out.innerHTML = simResultHtml(chosen, vehicle, box, angle, r, state.sim.distance);
+        const r = simulateHit(chosen.row, vehicle, activeBox, angle.scale, state.sim.distance,
+          flight ? flight.rate : 1, { shield: activeShield, plate });
+        out.innerHTML = simResultHtml(chosen, vehicle, activeBox, angle, r, state.sim.distance);
       }
     });
   }
@@ -1570,22 +1726,34 @@ function simResultHtml(chosen, vehicle, box, angle, result, distance = 0) {
       <td class="num primary">${round1(row.damage)}</td>
       <td class="owner">${row.note}</td>
     </tr>`).join('');
-  const factor = result.percent;
-  const hp = vehicle.hp || 1;
-  const perHit = result.total || 0;
-  const shotsToKill = perHit > 0 ? Math.ceil(hp / perHit) : null;
+  const shotsToKill = result.shotsToKill;
   const fireInterval = Number(chosen.row.fireInterval);
   const ttk = Number.isFinite(fireInterval) && fireInterval > 0 && shotsToKill ? fireInterval * shotsToKill : null;
   const nice = (v) => (Number.isFinite(v) ? String(Number(v.toFixed(2))) : '—');
+  const headline = result.plate
+    ? `${round1(result.plate.damage)} <span>爆反承伤</span>`
+    : `${round1(result.total)} <span>总伤害</span>${result.shieldMax ? '（含护盾）' : ''}`;
+  const shieldLine = result.shieldMax > 0
+    ? `<div class="owner">护盾 ${result.shieldMax} → ${round1(result.shieldAfter)}
+       （吸收 ${round1(result.shieldAbsorb)}）　本体 ${round1(result.hullDamage)} 点</div>`
+    : (Number(vehicle.shield) > 0 ? `<div class="owner">护盾未参与：按实机口径 ${round1(result.total)} ÷ ${result.hp} = ${result.percent.toFixed(2)}% 本体</div>` : '');
+  const plateLine = result.plate
+    ? `<div class="owner">${result.plate.label} 耐久 ${round1(result.plate.hp)} → ${round1(result.plate.after)}
+       ${result.plate.broken ? '（击穿）' : '（未击穿）'}　溢出伤车体 ${round1(result.plate.overflow)} 点</div>`
+    : '';
+  const eraHint = (!result.plate && eraPlates(vehicle).length)
+    ? `<div class="owner">该车有 ${eraPlates(vehicle).length} 块爆反装甲；选「爆反装甲 01–04」可看吸收，当前按车体。</div>`
+    : '';
   return `
     <div class="simhead">
-      <div><b>${chosen.row.name}</b> → ${vehicle.name}${box ? ` · ${box.name}` : ' · 车体整体'} · ${angle.label}</div>
-      <div class="bignum">${round1(result.total)} <span>点</span></div>
-      <div class="owner">掉 ${factor.toFixed(2)}% 总耐久　→　血条显示 <b>${result.bar.toFixed(1)}</b></div>
+      <div><b>${chosen.row.name}</b> → ${vehicle.name}${result.plate ? ` · ${result.plate.label}` : (box ? ` · ${box.name}` : ' · 车体整体')} · ${angle.label}</div>
+      <div class="bignum">${headline}</div>
+      ${shieldLine}${plateLine}${eraHint}
+      <div class="owner">本体掉 ${result.percent.toFixed(2)}% 总耐久　→　血条显示 <b>${result.bar.toFixed(1)}</b></div>
       <div class="ttkline">
         <span class="ttk-num">TTK ${ttk != null ? `${nice(ttk)} 秒` : '—'}</span>
         <span class="ttk-num">BTK ${shotsToKill ? `${shotsToKill} 发` : '—'}</span>
-        <span class="owner">${ttk != null && shotsToKill ? `射速 ${nice(fireInterval)} 秒/发` : '（单发/无射速）'}</span>
+        <span class="owner">${ttk != null && shotsToKill ? `射速 ${nice(fireInterval)} 秒/发` : '（单发/无射速）'}${result.plate ? ' · 首发爆反、后续按车体估算' : ''}${result.shieldMax ? ' · 不计护盾再生' : ''}</span>
       </div>
     </div>
     <table class="damagetable simtable">
@@ -1596,8 +1764,9 @@ function simResultHtml(chosen, vehicle, box, angle, result, distance = 0) {
     </table>
     <div class="explainbox simnote">
       <div class="formula">对「${vehicle.name}」的伤害 ＝ Σ（每段基础伤害 × 该弹种对${vehicle.armor || vehicle.armorKey}的系数 × 命中倍率 × 角度 × 飞行距离衰减）</div>
-      <div class="owner">口径来自实测验证：<b>直击段</b>吃命中盒伤害倍率与入射角；
-      <b>爆炸段</b>只走命中盒的爆炸衰减倍率，不吃部位倍率也不吃角度（10 发定向实测里 9 发落在 ±1 个百分点内）。</div>
+      ${(result.shieldMax || result.plate) ? `<div class="owner">
+      ${result.shieldMax ? '<b>护盾</b>先吸收最终伤害，溢出才扣本体。' : ''}
+      ${result.plate ? '<b>爆反装甲</b>是独立 150 耐久：命中先扣爆反，打穿后溢出才伤车体；爆炸伤害对爆反 ×0.5。' : ''}</div>` : ''}
     </div>`;
 }
 
@@ -1608,6 +1777,12 @@ function renderPersonSim(host) {
   const entries = allEntries()
     .filter(({ row, table }) => table === 'weapons' && personSegments(row).length);
   const st = state.simPerson;
+  // 干员模拟首次打开、或载具模拟切回武器时，跟随载具模拟当前武器；
+  // 之后用户在干员模拟里单独选武器，则保留自己的选择。
+  const vehicleWeapon = state.sim.table === 'weapons' ? state.sim.name : '';
+  if ((!st.name || !entries.some((item) => entryLabel(item) === st.name)) && vehicleWeapon) {
+    st.name = vehicleWeapon;
+  }
   if (!st.name || !entries.some((item) => entryLabel(item) === st.name)) {
     st.name = entries[0] ? entryLabel(entries[0]) : '';
   }
@@ -1700,7 +1875,6 @@ function personResultHtml(chosen, st) {
   const row = chosen.row;
   const part = BODY_PARTS.find((p) => p.key === st.part) || BODY_PARTS[1];
   const shot = operatorShot(row, st.part, st.distance, st.blast);
-  const hasRates = personSegments(row).some((s) => s.source && s.source.personRates);
   const fireInterval = Number(row.fireInterval);
   const nice = (v) => (Number.isFinite(v) ? String(Number(v.toFixed(2))) : '—');
   const perShot = shot.total || 0;
@@ -1761,11 +1935,6 @@ function personResultHtml(chosen, st) {
     </table>
     <div class="explainbox simnote">
       <div class="formula">对干员伤害 ＝ 基础人物伤害 × 部位倍率 × 弹道距离衰减</div>
-      <div class="owner">部位倍率取自伤害行的 Head / Thorax / Abdomen / Leg / Arm 字段，
-      直击段与爆炸段各有一套；弹道衰减取自 WeaponBulletTable 的 AttenDistances / AttenRates
-      （当前值按段线性插值）。载具弹道表里 VehicleDamageFalloffSettings 全部关闭，
-      所以距离衰减只作用于干员，载具面板没有这个滑杆。当前收录全部载具武器，
-      步兵技能的部位倍率尚未解析。${hasRates ? '' : '<b class="zero">这件武器在伤害表里没有部位倍率条目，上面按 ×1.0 计。</b>'}</div>
     </div>`;
 }
 
@@ -1777,12 +1946,49 @@ function damageTarget() {
     key: vehicle?.armorKey || 'Default',
     label: vehicle?.armor || '无装甲/通用',
     hp: vehicle?.hp || 1000,
+    shield: Math.max(0, Number(vehicle?.shield) || 0),
   };
+}
+
+/**
+ * 防爆装甲（爆反）独立部位：GTQ-35 两侧 4 块，每块 150 耐久。
+ * 数据里零件带 antiExplosion 标记，命中盒是零体积点位，倍率在盒子上：
+ *   scaling        直击伤害到爆反的倍率（0.8 / 1.0）
+ *   radiusScaling  爆炸伤害到爆反的倍率（0.5）
+ * 车体伤害只有在爆反打穿后按溢出部分结算。
+ */
+function eraPlates(vehicle) {
+  if (!vehicle) return [];
+  return (vehicle.parts || [])
+    .filter((part) => part.antiExplosion)
+    .map((part, index) => {
+      const box = (vehicle.hitBoxes || []).find((b) => b.point && b.instance === part.id) || null;
+      return {
+        part,
+        box,
+        index,
+        label: part.eraLabel || `爆反装甲${String(index + 1).padStart(2, '0')}`,
+        hp: Math.max(0, Number(part.hp) || 0),
+        scaling: Number(box?.scaling) || 1,
+        radiusScaling: Number(box?.radiusScaling) || 1,
+      };
+    });
+}
+
+/** 护盾/爆反这类“额外血条”的说明，给信息卡和模拟器共用。 */
+function shieldNote(vehicle) {
+  const shield = Math.max(0, Number(vehicle?.shield) || 0);
+  if (!shield) return '';
+  return `数据表护盾 ${shield}；默认按实机测试口径不计入伤害（命中模拟里可切“满盾 / 护盾已破”）。`;
 }
 
 function renderDamageTable(area, source) {
   const isWeapon = state.tableTab === 'weapons';
+  const gadgetGroups = ['战术道具', '干员道具', '阵地支援', '场景武器'];
   const target = damageTarget();
+  // F-45A 数据表有 900 护盾，但 2026-12-02 实机一发钢针显示 85%，未见护盾吸收；
+  // 默认按实机口径“不计护盾”，勾选“护盾参与”才切回先扣护盾的模型。
+  const shield = state.shieldInTable ? target.shield : 0;
   const columns = isWeapon
     ? [{ key: 'name', label: '武器名称', cls: 'name' },
        { key: 'makeup', label: '伤害构成' },
@@ -1792,15 +1998,24 @@ function renderDamageTable(area, source) {
        { key: 'falloffNote', label: '距离衰减' },
        { key: 'clipAmmo', label: '弹匣发数' },
        { key: 'coef', label: '装甲系数' },
-       { key: 'damage', label: `对「${target.name}」总伤害`, primary: true },
+       { key: 'damage', label: '总伤害', primary: true },
        { key: 'percent', label: '百分比伤害', primary: true }]
     : [{ key: 'name', label: '道具 / 技能', cls: 'name' },
        { key: 'owner', label: '归属' },
        { key: 'makeup', label: '伤害构成' },
        { key: 'base', label: '基础合计' },
        { key: 'coef', label: '装甲系数' },
-       { key: 'damage', label: `对「${target.name}」总伤害`, primary: true },
+       { key: 'damage', label: '总伤害', primary: true },
        { key: 'percent', label: '百分比伤害', primary: true }];
+  // 有护盾的载具（目前是 F-45A 900）：总伤害先扣护盾，本体只吃溢出部分。
+  if (shield > 0) {
+    const at = columns.findIndex((c) => c.key === 'damage') + 1;
+    columns.splice(at, 0,
+      { key: 'shieldAbsorb', label: '护盾吸收' },
+      { key: 'hullDamage', label: '本体伤害', primary: true });
+    const pct = columns.find((c) => c.key === 'percent');
+    if (pct) pct.label = '本体 %';
+  }
   if (state.showAllArmor) {
     if (isWeapon) {
       columns.push({ key: 'armorGroup', label: '装甲修正组' });
@@ -1818,12 +2033,14 @@ function renderDamageTable(area, source) {
     const parts = row.components || [];
     const rawDamage = Number((row.damageByArmor || {})[target.key] ?? 0);
     const rawBase = Number(row.base || 0);
+    const shieldAbsorb = Math.min(rawDamage, shield);
+    const hullDamage = Math.max(0, rawDamage - shieldAbsorb);
     const out = {
       ...row,
       // 一件武器常常是「直击 + 命中后爆炸」两段，分别乘自己的装甲系数再相加
       makeup: parts.length
         ? parts.map((c) => `${c.kind} ${trimNum(c.base)}`).join(' ＋ ')
-        : (row.damageType === 'Buff' ? '持续伤害（状态，无每发直击值）' : row.kind || ''),
+        : (row.damageType === 'Buff' ? (row.effectNote || '持续伤害（状态）') : row.kind || ''),
       // 燃烧弹这类走状态系统的条目没有每发数值，不该被当成「对本车无效」划掉
       isState: row.damageType === 'Buff',
       base: trimNum(row.base),
@@ -1834,14 +2051,19 @@ function renderDamageTable(area, source) {
         const pts = b.falloff || [];
         if (!b.hasFalloff || !pts.length) return '—';
         const full = Number(b.fullDamageRangeM);
-        const lead = Number.isFinite(full) && full > 0 ? `${full}m 内满伤` : '';
+        const lead = Number.isFinite(full) && full > 0 ? `${full}m ×1` : '';
         const rest = pts.map((p) => `${p.distanceM}m ×${p.rate}`).join(' → ');
         return lead ? `${lead}；${rest}` : rest;
       })(),
       clipAmmo: row.clipAmmo == null || Number(row.clipAmmo) >= 65535 ? '' : String(row.clipAmmo),
+      rawDamage,
       damage: trimNum(rawDamage),
-      percent: rawDamage / (target.hp || 1) * 100,
+      shieldAbsorb,
+      hullDamage,
+      percent: hullDamage / (target.hp || 1) * 100,
+      rawPercent: rawDamage / (target.hp || 1) * 100,
       coef: rawBase > 0 ? rawDamage / rawBase : 0,
+      invalid: rawDamage === 0,
       armorGroup: parts.length
         ? parts.map((c) => c.armorGroup || '').filter(Boolean).join(' / ')
         : (row.armorGroup || ''),
@@ -1853,14 +2075,42 @@ function renderDamageTable(area, source) {
     }
     return out;
   });
-  const total = rows.length;
-  if (state.hideZero) rows = rows.filter((r) => Number(r.damage) > 0 || r.isState);
+  const allRows = rows;
+  const total = allRows.length;
+  const filterKey = (r) => (isWeapon ? (r.vehicle || '通用武器站') : (r.group || '未分组'));
+  const catalogOrder = (state.data.vehicles || []).map((v) => v.name);
+  const weaponSources = [];
+  const seenSource = new Set();
+  const addSource = (name) => {
+    if (!name || seenSource.has(name)) return;
+    seenSource.add(name);
+    weaponSources.push(name);
+  };
+  if (isWeapon) {
+    catalogOrder.forEach((name) => {
+      if (allRows.some((r) => filterKey(r) === name)) addSource(name);
+    });
+    allRows.forEach((r) => addSource(filterKey(r)));
+    const genericIndex = weaponSources.indexOf('多车通用');
+    if (genericIndex >= 0) {
+      weaponSources.splice(genericIndex, 1);
+      weaponSources.push('多车通用');
+    }
+  }
+  const optionValues = isWeapon
+    ? weaponSources
+    : gadgetGroups.filter((g) => allRows.some((r) => r.group === g));
+  const rawFilter = state.tableFilter[state.tableTab] || '';
+  const filterValue = optionValues.includes(rawFilter) ? rawFilter : '';
+  state.tableFilter[state.tableTab] = filterValue;
+  if (filterValue) rows = rows.filter((r) => filterKey(r) === filterValue);
+  if (state.hideZero) rows = rows.filter((r) => !r.invalid || r.isState);
 
   const sortKey = state.sort[state.tableTab];
-  const sortList = (list) => {
+  const sortList = (list, fallbackSort = true) => {
     const arr = [...list];
     if (!sortKey) {
-      arr.sort((a, b) => Number(b.damage || 0) - Number(a.damage || 0));
+      if (fallbackSort) arr.sort((a, b) => Number(b.damage || 0) - Number(a.damage || 0));
       return arr;
     }
     const numeric = arr.every((r) => r[sortKey] === '' || !isNaN(Number(r[sortKey])));
@@ -1872,9 +2122,15 @@ function renderDamageTable(area, source) {
 
   const cellHtml = (row, column) => {
     const value = row[column.key] ?? '';
-    const zero = Number(row.damage) === 0 && !row.isState;
+    const zero = row.invalid && !row.isState;
     if (column.key === 'damage') {
       return `<td class="num primary${zero ? ' zero' : ''}">${value}</td>`;
+    }
+    if (column.key === 'shieldAbsorb') {
+      return `<td class="num">${round1(Number(value))}</td>`;
+    }
+    if (column.key === 'hullDamage') {
+      return `<td class="num primary${Number(value) === 0 && !row.isState ? ' zero' : ''}">${round1(Number(value))}</td>`;
     }
     if (column.key === 'percent') {
       return `<td class="num primary${zero ? ' zero' : ''}">${value === '' ? '—' : `${trimNum(value)}%`}</td>`;
@@ -1899,7 +2155,7 @@ function renderDamageTable(area, source) {
   };
 
   const rowHtml = (row, vehicleCell = '') => {
-    const zero = Number(row.damage) === 0 && !row.isState;
+    const zero = row.invalid && !row.isState;
     return `<tr class="${zero ? 'ineffective' : ''} clickable" data-name="${row.name}"
       data-table="${isWeapon ? 'weapons' : 'gadgets'}"
       title="点这一行，把它送进「命中模拟」算具体部位的伤害">`
@@ -1911,11 +2167,11 @@ function renderDamageTable(area, source) {
 
   const headHtml = (withVehicle) =>
     '<tr>' + (withVehicle ? '<th>来源载具</th>' : '') + '<th></th>'
-    + columns.map((c) =>
-      `<th data-key="${c.key}" class="${c.primary ? 'primary' : ''}${c.current ? ' current' : ''}">`
-      + `${c.label}${sortKey === c.key ? ' ↓' : ''}</th>`).join('') + '</tr>';
-
-  const maxDamage = (list) => Math.max(...list.map((r) => Number(r.damage) || 0), 0);
+    + columns.map((c) => {
+      const sortable = isWeapon || c.key !== 'name';
+      return `<th ${sortable ? `data-key="${c.key}"` : ''} class="${c.primary ? 'primary' : ''}${c.current ? ' current' : ''}${sortable ? '' : ' nosort'}">`
+        + `${c.label}${sortKey === c.key ? ' ↓' : ''}</th>`;
+    }).join('') + '</tr>';
 
   let tablesHtml;
   if (isWeapon) {
@@ -1927,17 +2183,21 @@ function renderDamageTable(area, source) {
     });
     const groupList = [...groups.entries()]
       .map(([vehicle, list]) => ({ vehicle, rows: sortList(list) }))
-      .sort((a, b) => maxDamage(b.rows) - maxDamage(a.rows));
+      .sort((a, b) => {
+        const ia = weaponSources.indexOf(a.vehicle);
+        const ib = weaponSources.indexOf(b.vehicle);
+        return (ia < 0 ? 9999 : ia) - (ib < 0 ? 9999 : ib);
+      });
     const tbody = groupList.map((g) => g.rows.map((row, i) =>
       rowHtml(row, i === 0 ? `<td class="vcell" rowspan="${g.rows.length}">${g.vehicle}</td>` : '')).join('')).join('');
     tablesHtml = `<table class="damagetable"><thead>${headHtml(true)}</thead><tbody>${tbody}</tbody></table>`;
   } else {
     // 四组共用同一张表 + 分组标题行，保证「不同组之间相同列」严格对齐
     const groups = [
-      ['战术道具', sortList(rows.filter((r) => r.group === '战术道具'))],
-      ['干员道具', sortList(rows.filter((r) => r.group === '干员道具'))],
-      ['阵地支援', sortList(rows.filter((r) => r.group === '阵地支援'))],
-      ['场景武器', sortList(rows.filter((r) => r.group === '场景武器'))],
+      ['战术道具', sortList(rows.filter((r) => r.group === '战术道具'), false)],
+      ['干员道具', sortList(rows.filter((r) => r.group === '干员道具'), false)],
+      ['阵地支援', sortList(rows.filter((r) => r.group === '阵地支援'), false)],
+      ['场景武器', sortList(rows.filter((r) => r.group === '场景武器'), false)],
     ].filter(([, list]) => list.length > 0);
     const colspan = columns.length + 1; // +1 是行首的「无效」小格
     const body = groups.map(([title, list]) =>
@@ -1951,17 +2211,33 @@ function renderDamageTable(area, source) {
       <div class="tinfo">
         <span class="tcur">当前目标：<b>${target.name}</b></span>
         <span class="pill">${target.label}</span>
-        <code>对${target.name}的伤害 ＝ 基础载具伤害 × 装甲系数</code>
+        <code>对${target.name}的伤害 ＝ 基础载具伤害 × 装甲系数${shield > 0 ? `；护盾 ${shield} 先吸收，溢出才扣本体` : ''}</code>
       </div>
       <div class="tacts">
+        <label class="tfilter">${isWeapon ? '来源载具' : '分组'}
+          <select id="${isWeapon ? 'sourceFilter' : 'groupFilter'}">
+            <option value="">${isWeapon ? '全部来源' : '全部分组'}</option>
+            ${optionValues.map((v) => `<option value="${v}" ${filterValue === v ? 'selected' : ''}>${v}</option>`).join('')}
+          </select>
+        </label>
         <label><input type="checkbox" id="hideZero" ${state.hideZero ? 'checked' : ''} /> 隐藏无效条目</label>
         <label><input type="checkbox" id="allArmor" ${state.showAllArmor ? 'checked' : ''} /> 展开全部护甲列</label>
+        ${target.shield > 0 ? `<label><input type="checkbox" id="shieldToggle" ${state.shieldInTable ? 'checked' : ''} /> 护盾参与</label>` : ''}
         <button id="explainBtn">这个值怎么来的</button>
       </div>
     </div>
     <div id="explain" ${state.showExplain ? '' : 'hidden'}>${explainHtml()}</div>
     ${tablesHtml}
-    <div class="owner">共 ${total} 条${state.hideZero ? `，其中对本车有效 ${rows.length} 条` : ''}。</div>`;
+    <div class="owner">共 ${total} 条${filterValue ? `，当前筛选 ${rows.length} 条` : ''}${state.hideZero ? `，其中对本车有效 ${rows.length} 条` : ''}。</div>
+    ${target.shield > 0 ? (state.shieldInTable ? `<div class="explainbox shield-note">
+      <div class="owner"><b>护盾 ${target.shield}</b>：表中「总伤害」先扣护盾，护盾没破时「本体伤害」为 0。
+      按单发连续命中且不计护盾再生，击毁发数 ＝ ⌈(本体耐久 + 护盾) ÷ 单发总伤害⌉。
+      以 F-45A 的坦克钢针为例：单发 850，第一发全部进 900 护盾（本体 0），第二发破盾并打掉 800 本体，第三发击毁。</div>
+    </div>` : `<div class="explainbox shield-note">
+      <div class="owner"><b>按实机口径：护盾不参与。</b>F-45A 数据表里写着 900 护盾，但 2026-12-02 实机测试一发坦克钢针显示 85%（850 点），
+      未见护盾吸收，所以这里仍按 850/1000 = 85% 显示。勾选上方「护盾参与」可切换为“先扣护盾”的模型；
+      如果实测其实是护盾在吸收、只是 HUD 不显示，请把护盾条变化告诉我。</div>
+    </div>`) : ''}`;
 
   area.querySelectorAll('th[data-key]').forEach((th) => {
     th.addEventListener('click', () => {
@@ -1974,10 +2250,24 @@ function renderDamageTable(area, source) {
     state.hideZero = e.target.checked;
     renderTable();
   });
+  const tableFilter = document.getElementById(isWeapon ? 'sourceFilter' : 'groupFilter');
+  if (tableFilter) {
+    tableFilter.addEventListener('change', (e) => {
+      state.tableFilter[state.tableTab] = e.target.value;
+      renderTable();
+    });
+  }
   document.getElementById('allArmor').addEventListener('change', (e) => {
     state.showAllArmor = e.target.checked;
     renderTable();
   });
+  const shieldToggle = document.getElementById('shieldToggle');
+  if (shieldToggle) {
+    shieldToggle.addEventListener('change', (e) => {
+      state.shieldInTable = e.target.checked;
+      renderTable();
+    });
+  }
   document.getElementById('explainBtn').addEventListener('click', () => {
     state.showExplain = !state.showExplain;
     document.getElementById('explain').hidden = !state.showExplain;
@@ -2136,7 +2426,7 @@ function updateLabels() {
 }
 
 // 供截图脚本/调试使用
-window.__viewer = { state, setView, selectVehicle, fitCamera };
+window.__viewer = { state, setView, selectVehicle, fitCamera, layerGroups };
 
 /* ------------------------- 烽火地带模式 ------------------------- */
 

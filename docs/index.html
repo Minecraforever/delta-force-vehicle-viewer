@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="icon" href="data:," />
 <title>三角洲行动 · 全面战场载具可视化</title>
-<link rel="stylesheet" href="./style.css" />
+<link rel="stylesheet" href="./style.css?v=20261206.7" />
 <script type="importmap">
 {
   "imports": {
@@ -24,7 +23,7 @@
       <button class="mode-btn" data-mode="sol">烽火地带</button>
     </div>
   </div>
-  <div class="subtitle">基于 1.101.37117.36 版本 · 作者 SZU丶b0外骨骼｜深圳大学战队、Bilibili 的
+  <div class="subtitle">基于 1.101.37119.18.6 版本 · 数据核对 2026-12-03 · 作者 SZU丶b0外骨骼｜深圳大学战队、Bilibili 的
   <a href="https://space.bilibili.com/670174785" target="_blank" rel="noopener">Minecraforever</a></div>
   <div class="controls">
     <label><input type="checkbox" id="showModels" checked /> 车体</label>
@@ -63,29 +62,29 @@
 
     <div id="layerbar">
       <div class="layer-group">
-        <span class="viewbar-title" title="蓝图里 VehicleHitPartInfos 写的长方体，决定“打中哪里、伤害乘多少”">部位命中盒</span>
-        <label class="layer" title="显示 / 隐藏部位命中盒（彩色方块）">
+        <span class="viewbar-title">部位命中盒</span>
+        <label class="layer">
           <input type="checkbox" id="showBoxes" checked /> 显示</label>
-        <label class="layer" title="关掉后只留线框，车体和碰撞体看得更清楚">
+        <label class="layer">
           <input type="checkbox" id="boxFill" checked /> 填充</label>
-        <label class="layer" title="在每个命中盒上标出名称与伤害倍率">
+        <label class="layer">
           <input type="checkbox" id="showLabels" checked /> 部位标签</label>
       </div>
       <span class="layer-sep"></span>
       <div class="layer-group">
-        <span class="viewbar-title" title="都是和命中判定无关的碰撞体，默认全部关闭；鼠标悬停可看每个是什么">其他碰撞体</span>
-        <label class="layer" title="载具撞击碰撞盒：车撞车 / 车撞人时用的物理块（DFMVehicleCollisionComponent 的主盒 + 附加盒）">
+        <span class="viewbar-title">其他碰撞体</span>
+        <label class="layer">
           <input type="checkbox" class="layer-toggle" data-layer="impact" /> 载具撞击盒</label>
-        <label class="layer" title="底盘物理盒：底盘贴地那一层扁盒，管接地与翻越">
+        <label class="layer">
           <input type="checkbox" class="layer-toggle" data-layer="chassis" /> 底盘物理盒</label>
-        <label class="layer" title="AI 导航盒：NavArea_Obstacle 阻挡寻路、NavArea_Null 在导航网格上挖洞">
+        <label class="layer">
           <input type="checkbox" class="layer-toggle" data-layer="nav" /> AI 导航盒</label>
-        <label class="layer" title="装配体盒：DFMVehicleAssembledComponent 的装配分区，编辑器辅助用，不参与战斗结算">
+        <label class="layer">
           <input type="checkbox" class="layer-toggle" data-layer="assembly" /> 装配体盒</label>
-        <label class="layer" title="实车碰撞体：每个外观件的 *_COL 简化网格，子弹与投射物就是打在这上面">
+        <label class="layer">
           <input type="checkbox" class="layer-toggle" data-layer="colmesh" /> 实车碰撞体</label>
       </div>
-      <button id="layerHelpBtn" title="每种盒分别是什么、有什么用">盒说明</button>
+      <button id="layerHelpBtn">盒说明</button>
     </div>
 
     <div id="layerHelp" hidden>
@@ -132,6 +131,7 @@
       <div><span class="swatch side"></span>侧面/顶部 ×1.0</div>
       <div><span class="swatch track"></span>履带（独立耐久）</div>
       <div><span class="swatch turret"></span>炮塔/武器站</div>
+      <div><span class="swatch" style="background:#ff5ad0"></span>防爆装甲（爆反）</div>
       <div><span class="swatch ignore"></span>不参与伤害结算</div>
       <div><span class="swatch impact"></span>载具撞击碰撞盒</div>
       <div><span class="swatch chassis"></span>底盘物理盒</div>
@@ -164,6 +164,6 @@
   <div id="tableArea"></div>
 </footer>
 
-<script type="module" src="./app.js"></script>
+<script type="module" src="./app.js?v=20261206.7"></script>
 </body>
 </html>

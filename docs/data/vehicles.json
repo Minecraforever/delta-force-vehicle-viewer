@@ -1,6 +1,6 @@
 {
- "generated": "2026-09-23",
- "source": "三角洲行动 1.101.37117.36 客户端 PAK 解包",
+ "generated": "2026-12-03",
+ "source": "三角洲行动 1.101.37119.18 客户端 PAK 解包",
  "vehicles": [
   {
    "id": 1101001,
@@ -4613,7 +4613,7 @@
      "kind": "发动机",
      "hp": 300.0,
      "debuff": {
-      "EngineDebuffRatio": 0.04
+      "EngineDebuffRatio": 0.06
      },
      "seat": null
     },
@@ -5907,28 +5907,40 @@
      "kind": "防爆装甲",
      "hp": 150.0,
      "debuff": {},
-     "seat": null
+     "seat": null,
+     "antiExplosion": true,
+     "component": "Tank_GTQ_Capstan01",
+     "eraLabel": "爆反装甲01"
     },
     {
      "id": 6,
      "kind": "防爆装甲",
      "hp": 150.0,
      "debuff": {},
-     "seat": null
+     "seat": null,
+     "antiExplosion": true,
+     "component": "Tank_GTQ_Capstan02",
+     "eraLabel": "爆反装甲02"
     },
     {
      "id": 7,
      "kind": "防爆装甲",
      "hp": 150.0,
      "debuff": {},
-     "seat": null
+     "seat": null,
+     "antiExplosion": true,
+     "component": "Tank_GTQ_Capstan03",
+     "eraLabel": "爆反装甲03"
     },
     {
      "id": 8,
      "kind": "防爆装甲",
      "hp": 150.0,
      "debuff": {},
-     "seat": null
+     "seat": null,
+     "antiExplosion": true,
+     "component": "Tank_GTQ_Capstan04",
+     "eraLabel": "爆反装甲04"
     },
     {
      "id": 1,
@@ -6767,7 +6779,7 @@
      ]
     },
     {
-     "name": "装甲部件01",
+     "name": "爆反装甲01",
      "raw": "Tank_GTQ_Capstan01",
      "point": true,
      "instance": 5,
@@ -6817,7 +6829,7 @@
      "antiVehicle": []
     },
     {
-     "name": "装甲部件02",
+     "name": "爆反装甲02",
      "raw": "Tank_GTQ_Capstan02",
      "point": true,
      "instance": 6,
@@ -6867,7 +6879,7 @@
      "antiVehicle": []
     },
     {
-     "name": "装甲部件03",
+     "name": "爆反装甲03",
      "raw": "Tank_GTQ_Capstan03",
      "point": true,
      "instance": 7,
@@ -6917,7 +6929,7 @@
      "antiVehicle": []
     },
     {
-     "name": "装甲部件04",
+     "name": "爆反装甲04",
      "raw": "Tank_GTQ_Capstan04",
      "point": true,
      "instance": 8,
@@ -18427,6 +18439,1213 @@
    },
    "parts": [],
    "hitBoxes": []
+  },
+  {
+   "id": 1301010,
+   "name": "天际港倾旋翼",
+   "mode": "天际港",
+   "category": "倾旋翼机",
+   "domain": "空中",
+   "hp": 2500,
+   "shield": 0,
+   "armor": "倾旋翼（CSV-35 同款装甲）",
+   "armorKey": "CSV35",
+   "pointRate": 1.0,
+   "explodeRate": 1.0,
+   "lowHpRatio": null,
+   "mesh": "Models/Vehicles/Tiltrotor/Appearance_Base/Tiltrotor_Body",
+   "models": [
+    "../out/models/DeltaForce/Content/Models/Vehicles/Tiltrotor/Appearance_Base/Tiltrotor_Body.glb",
+    "../out/models/DeltaForce/Content/Models/Vehicles/Tiltrotor/Appearance_Base/Tiltrotor_Body_LOD1.glb",
+    "../out/models/DeltaForce/Content/Models/Vehicles/Tiltrotor/Appearance_Base/Tiltrotor_Body_LOD2.glb",
+    "../out/models/DeltaForce/Content/Models/Vehicles/Tiltrotor/Appearance_Base/Tiltrotor_Body_LOD3.glb",
+    "../out/models/DeltaForce/Content/Models/Vehicles/Tiltrotor/Appearance_Base/Tiltrotor_Body_LOD4.glb",
+    "../out/models/DeltaForce/Content/Models/Vehicles/Tiltrotor/Appearance_Base/Tiltrotor_Body_LOD5.glb"
+   ],
+   "folder": "Tiltrotor",
+   "modelParts": [
+    {
+     "role": "body",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_Body",
+     "url": "models/Tiltrotor/Tiltrotor_Body.glb",
+     "min": [
+      -11.606082916259766,
+      0.8307416439056396,
+      -6.6363725662231445
+     ],
+     "max": [
+      7.027148246765137,
+      6.136398792266846,
+      6.63637113571167
+     ],
+     "materials": {
+      "MI_Tiltrotor_04": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.jpg",
+      "MI_Tiltrotor_03": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f56c59761d80ab60a673e3f831a501b5.jpg",
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_Base",
+     "url": "models/Tiltrotor/Tiltrotor_Base.glb",
+     "min": [
+      -12.275177955627441,
+      -0.023248489946126938,
+      -6.527845859527588
+     ],
+     "max": [
+      5.326239585876465,
+      6.123376369476318,
+      6.527845859527588
+     ],
+     "materials": {
+      "MI_Tiltrotor_03": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f56c59761d80ab60a673e3f831a501b5.jpg",
+      "MI_Tiltrotor_04": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.jpg",
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": true,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_Wheel_01",
+     "url": "models/Tiltrotor/Tiltrotor_Wheel_01.glb",
+     "min": [
+      -0.29230472445487976,
+      -0.29370319843292236,
+      -0.2919851541519165
+     ],
+     "max": [
+      0.29359912872314453,
+      0.27523568272590637,
+      0.27679869532585144
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": true,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_Wheel_02",
+     "url": "models/Tiltrotor/Tiltrotor_Wheel_02.glb",
+     "min": [
+      -0.3195681571960449,
+      -0.4029400944709778,
+      -0.4005984365940094
+     ],
+     "max": [
+      0.325886070728302,
+      0.404579222202301,
+      0.40665632486343384
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": true,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_Wheel_02",
+     "url": "models/Tiltrotor/Tiltrotor_Wheel_02.glb",
+     "min": [
+      -0.3195681571960449,
+      -0.4029400944709778,
+      -0.4005984365940094
+     ],
+     "max": [
+      0.325886070728302,
+      0.404579222202301,
+      0.40665632486343384
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      381.0,
+      -154.0,
+      99.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_weappon_3P_02_A",
+     "url": "models/Tiltrotor/Tiltrotor_weappon_3P_02_A.glb",
+     "min": [
+      -0.16923658549785614,
+      -0.20164382457733154,
+      -0.10934770107269287
+     ],
+     "max": [
+      0.8942797183990479,
+      0.1300736963748932,
+      0.11021503806114197
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      381.0,
+      154.0,
+      99.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_weappon_3P_02_A",
+     "url": "models/Tiltrotor/Tiltrotor_weappon_3P_02_A.glb",
+     "min": [
+      -0.16923658549785614,
+      -0.20164382457733154,
+      -0.10934770107269287
+     ],
+     "max": [
+      0.8942797183990479,
+      0.1300736963748932,
+      0.11021503806114197
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      586.0,
+      0.0,
+      78.22407
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_weappon_3P_01_Bar",
+     "url": "models/Tiltrotor/Tiltrotor_weappon_3P_01_Bar.glb",
+     "min": [
+      -0.2411499321460724,
+      -0.25995567440986633,
+      -0.23626229166984558
+     ],
+     "max": [
+      2.2884857654571533,
+      0.11486953496932983,
+      0.23638036847114563
+     ],
+     "materials": {
+      "MI_Tiltrotor_02": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f162d38e6e1dbbd918bb312e942682fd.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      381.0,
+      -154.0,
+      123.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_weappon_3P_02_Body",
+     "url": "models/Tiltrotor/Tiltrotor_weappon_3P_02_Body.glb",
+     "min": [
+      -0.26212766766548157,
+      -0.4071899950504303,
+      -0.28612616658210754
+     ],
+     "max": [
+      0.23555968701839447,
+      -0.0006273650797083974,
+      0.2656399607658386
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      381.0,
+      154.0,
+      123.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_weappon_3P_02_Body",
+     "url": "models/Tiltrotor/Tiltrotor_weappon_3P_02_Body.glb",
+     "min": [
+      -0.26212766766548157,
+      -0.4071899950504303,
+      -0.28612616658210754
+     ],
+     "max": [
+      0.23555968701839447,
+      -0.0006273650797083974,
+      0.2656399607658386
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
+     }
+    },
+    {
+     "role": "rotor",
+     "loc": [
+      586.0,
+      0.0,
+      106.22407
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "Tiltrotor_weappon_3P_01_Body",
+     "url": "models/Tiltrotor/Tiltrotor_weappon_3P_01_Body.glb",
+     "min": [
+      -0.3929620385169983,
+      -0.541407585144043,
+      -0.39246267080307007
+     ],
+     "max": [
+      0.3563006520271301,
+      -0.0034317015670239925,
+      0.3924607038497925
+     ],
+     "materials": {
+      "MI_Tiltrotor_02": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f162d38e6e1dbbd918bb312e942682fd.jpg"
+     }
+    }
+   ],
+   "modelWheels": [],
+   "modelTracks": [],
+   "collisionMeshes": [
+    {
+     "name": "Tiltrotor_COL",
+     "url": "models/Tiltrotor/Tiltrotor_COL.glb",
+     "min": [
+      -11.986751556396484,
+      -0.010007781907916069,
+      -6.636372089385986
+     ],
+     "max": [
+      7.027148723602295,
+      6.148102760314941,
+      6.636372089385986
+     ],
+     "materials": {
+      "MI_Tiltrotor_01": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_1c1fdd4da604b395e7757453de4e535e.jpg"
+     },
+     "partIndex": 1,
+     "iou": 0.877
+    }
+   ],
+   "collisionLayers": {
+    "impact": [
+     {
+      "extent": [
+       450.0,
+       95.0,
+       80.0
+      ],
+      "loc": [
+       1.0,
+       0.0,
+       217.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "载具主碰撞盒"
+     },
+     {
+      "extent": [
+       80.0,
+       250.0,
+       5.0
+      ],
+      "loc": [
+       -40.0,
+       300.0,
+       410.0
+      ],
+      "quat": [
+       -0.026177,
+       0.0,
+       0.0,
+       0.999657
+      ],
+      "label": "载具附加碰撞盒"
+     },
+     {
+      "extent": [
+       80.0,
+       250.0,
+       5.0
+      ],
+      "loc": [
+       -40.0,
+       -300.0,
+       410.0
+      ],
+      "quat": [
+       0.026177,
+       -0.0,
+       0.0,
+       0.999657
+      ],
+      "label": "载具附加碰撞盒"
+     },
+     {
+      "extent": [
+       440.0,
+       105.0,
+       30.0
+      ],
+      "loc": [
+       30.0,
+       0.0,
+       135.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "载具附加碰撞盒"
+     },
+     {
+      "extent": [
+       280.0,
+       40.0,
+       30.0
+      ],
+      "loc": [
+       -170.0,
+       150.0,
+       140.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "载具附加碰撞盒"
+     },
+     {
+      "extent": [
+       280.0,
+       40.0,
+       30.0
+      ],
+      "loc": [
+       -170.0,
+       -150.0,
+       140.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "载具附加碰撞盒"
+     }
+    ],
+    "chassis": [],
+    "nav": [
+     {
+      "extent": [
+       785.0,
+       540.0,
+       200.0
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       390.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "AI 导航阻挡"
+     },
+     {
+      "extent": [
+       800.0,
+       300.0,
+       200.0
+      ],
+      "loc": [
+       -6.839897,
+       -0.0045166016,
+       180.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "AI 导航挖空"
+     },
+     {
+      "extent": [
+       1350.0,
+       800.0,
+       650.0
+      ],
+      "loc": [
+       8.0,
+       0.0,
+       325.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "AI 导航阻挡"
+     }
+    ],
+    "assembly": [
+     {
+      "extent": [
+       140.0,
+       340.0,
+       23.0
+      ],
+      "loc": [
+       -15.0,
+       -331.04257,
+       417.4822
+      ],
+      "quat": [
+       0.026177,
+       0.0,
+       0.0,
+       0.999657
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       140.0,
+       340.0,
+       23.0
+      ],
+      "loc": [
+       -15.0,
+       331.04257,
+       417.37753
+      ],
+      "quat": [
+       -0.026177,
+       0.0,
+       0.0,
+       0.999657
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       100.0,
+       10.0,
+       180.0
+      ],
+      "loc": [
+       -1068.1636,
+       -276.0,
+       450.8073
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.21644,
+       0.976296
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       100.0,
+       10.0,
+       55.0
+      ],
+      "loc": [
+       -1010.6002,
+       -276.0,
+       293.79532
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       100.0,
+       10.0,
+       180.0
+      ],
+      "loc": [
+       -1068.1636,
+       276.0,
+       450.8073
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.21644,
+       0.976296
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       100.0,
+       10.0,
+       55.0
+      ],
+      "loc": [
+       -1010.6002,
+       276.0,
+       293.79532
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       100.0,
+       270.0,
+       20.0
+      ],
+      "loc": [
+       -1002.0,
+       0.0,
+       354.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       40.0,
+       110.0,
+       32.0
+      ],
+      "loc": [
+       -876.0,
+       0.0,
+       344.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       160.0,
+       110.0,
+       32.0
+      ],
+      "loc": [
+       -687.50006,
+       0.0,
+       330.64594
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       -0.043619,
+       0.999048
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       245.0,
+       110.0,
+       32.0
+      ],
+      "loc": [
+       -617.1726,
+       0.0,
+       236.71086
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       -0.224951,
+       0.97437
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       180.0,
+       110.0,
+       160.0
+      ],
+      "loc": [
+       -39.0,
+       0.0,
+       260.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       170.0,
+       110.0,
+       32.0
+      ],
+      "loc": [
+       -374.09216,
+       0.0,
+       347.1914
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.087156,
+       0.996195
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       100.0,
+       110.0,
+       130.0
+      ],
+      "loc": [
+       -313.0,
+       0.0,
+       231.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       80.0,
+       110.0,
+       70.0
+      ],
+      "loc": [
+       -475.09866,
+       0.0,
+       240.88791
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       70.0,
+       110.0,
+       30.0
+      ],
+      "loc": [
+       -607.8151,
+       0.0,
+       285.55197
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       -0.224951,
+       0.97437
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       130.0,
+       110.0,
+       130.0
+      ],
+      "loc": [
+       259.0,
+       0.0,
+       231.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       100.0,
+       110.0,
+       30.0
+      ],
+      "loc": [
+       217.26942,
+       0.0,
+       358.97855
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       -0.156434,
+       0.987688
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       50.0,
+       40.0,
+       15.0
+      ],
+      "loc": [
+       382.0,
+       171.80383,
+       137.80383
+      ],
+      "quat": [
+       0.258819,
+       0.0,
+       0.0,
+       0.965926
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       50.0,
+       40.0,
+       15.0
+      ],
+      "loc": [
+       382.0,
+       -171.80383,
+       137.80383
+      ],
+      "quat": [
+       -0.258819,
+       0.0,
+       0.0,
+       0.965926
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       50.0,
+       110.0,
+       110.0
+      ],
+      "loc": [
+       433.0,
+       0.0,
+       211.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     }
+    ]
+   },
+   "parts": [],
+   "hitBoxes": [],
+   "mapTags": [
+    "天际港"
+   ]
+  },
+  {
+   "id": 1103011,
+   "name": "烬区巡线悍马",
+   "mode": "全面战场",
+   "category": "武装巡逻车",
+   "domain": "地面",
+   "hp": 1000,
+   "shield": 0,
+   "armor": "无装甲/通用",
+   "armorKey": "Default",
+   "pointRate": 1.0,
+   "explodeRate": 1.0,
+   "lowHpRatio": null,
+   "mesh": "Models/Vehicles/Humvee/Appearance_Base/Humvee_3P",
+   "models": [],
+   "folder": "Humvee",
+   "modelParts": [
+    {
+     "role": "body",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "name": "SM_Military_Vehicle_Humvee_01",
+     "url": "models/Humvee/SM_Military_Vehicle_Humvee_01.glb",
+     "min": [
+      -2.6226420402526855,
+      0.012017600238323212,
+      -1.5873163938522339
+     ],
+     "max": [
+      2.8786609172821045,
+      4.374965667724609,
+      1.5873154401779175
+     ],
+     "materials": {
+      "MI_Military_Vehicle_Humvee_01a_HD": "models/Humvee/tex/T_Military_Vehicle_Humvee_01a_C_HD.png",
+      "MI_Military_Vehicle_Humvee_01b_HD": "models/Humvee/tex/T_Military_Vehicle_Humvee_01b_C_HD.png",
+      "MI_Military_Vehicle_Humvee_01c_HD": "models/Humvee/tex/T_Military_Vehicle_Humvee_01c_C_HD.png",
+      "MI_Military_Vehicle_Humvee_01d_HD": "models/Humvee/tex/T_Military_Vehicle_Humvee_01d_C_HD.png"
+     }
+    },
+    {
+     "role": "gun",
+     "loc": [
+      30.0,
+      0.0,
+      130.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.8,
+      0.8,
+      0.8
+     ],
+     "name": "M2HB_1P",
+     "url": "models/Humvee/M2HB_1P.glb",
+     "min": [
+      -0.3058567941188812,
+      0.009709792211651802,
+      0.4612978994846344
+     ],
+     "max": [
+      0.4208716154098511,
+      1.5220972299575806,
+      2.2230353355407715
+     ],
+     "materials": {
+      "M2HB_A": "models/Humvee/tex/T_VMGen_BaseColorMap_1a95e1356b364868572b77358431b57c.png",
+      "M2HB_B": "models/Humvee/tex/T_VMGen_BaseColorMap_8c9aaffdae8ffc4bbb8c6f829822feb9.png",
+      "M2HB_C": "models/Humvee/tex/T_VMGen_BaseColorMap_373ad6232cac1d0b252ce0c679aae184.png"
+     }
+    }
+   ],
+   "modelWheels": [],
+   "modelTracks": [],
+   "collisionMeshes": [],
+   "collisionLayers": {
+    "impact": [
+     {
+      "extent": [
+       220.0,
+       100.0,
+       40.0
+      ],
+      "loc": [
+       10.0,
+       0.0,
+       60.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "载具主碰撞盒"
+     }
+    ],
+    "chassis": [],
+    "nav": [],
+    "assembly": [
+     {
+      "extent": [
+       70.0,
+       100.0,
+       32.0
+      ],
+      "loc": [
+       -142.81886,
+       0.0,
+       128.61795
+      ],
+      "quat": [
+       0.0,
+       -0.139173,
+       0.0,
+       0.990268
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       90.0,
+       100.0,
+       32.0
+      ],
+      "loc": [
+       0.0,
+       0.0,
+       145.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     },
+     {
+      "extent": [
+       230.0,
+       100.0,
+       30.0
+      ],
+      "loc": [
+       10.0,
+       0.0,
+       80.0
+      ],
+      "quat": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "label": "装配体盒"
+     }
+    ]
+   },
+   "parts": [],
+   "hitBoxes": [],
+   "mapTags": [
+    "烬区"
+   ]
   }
  ],
  "armorColumns": [
@@ -23463,7 +24682,7 @@
       "abdomen": 1.0,
       "leg": 1.0,
       "arm": 1.0,
-      "underWater": 1.0,
+      "underWater": 0.8,
       "abdomenMissing": false
      }
     }
@@ -29605,16 +30824,12 @@
     "weaponId": 18120000092,
     "bulletId": 1883,
     "speedMps": 800.0,
-    "fullDamageRangeM": 50.0,
+    "fullDamageRangeM": 100.0,
     "maxRangeM": 500.0,
     "falloff": [
      {
-      "distanceM": 100.0,
+      "distanceM": 200.0,
       "rate": 0.9
-     },
-     {
-      "distanceM": 150.0,
-      "rate": 0.8
      },
      {
       "distanceM": 500.0,
@@ -31103,7 +32318,8 @@
      "defaultFalloff": [],
      "overrides": []
     }
-   }
+   },
+   "effectNote": "燃烧 10/0.5 秒"
   },
   {
    "weaponId": 18120000012,
@@ -31278,7 +32494,8 @@
      "defaultFalloff": [],
      "overrides": []
     }
-   }
+   },
+   "effectNote": "燃烧 6/0.5 秒"
   }
  ],
  "gadgets": [
@@ -33050,6 +34267,421 @@
       "Mogadishu_Escort_Tank": 0.3,
       "Mogadishu_Escort_AAV": 0.3,
       "Mogadishu_BlackHawk": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "盾式破障器（撞击）",
+   "kind": "爆炸",
+   "owner": "干员道具（野火）",
+   "group": "干员道具",
+   "base": 500.0,
+   "minBase": 20.0,
+   "fireInterval": null,
+   "explodeRadius": 6.0,
+   "fullRadius": 6.0,
+   "aliases": "盾式破障器撞击",
+   "note": "冲刺撞击载具的范围伤害",
+   "damageByArmor": {
+    "LittleBird": 1500.0,
+    "SplineQXY35": 450.0,
+    "Light": 1500.0,
+    "RaidTankBoss": 500.0,
+    "FSV": 650.0,
+    "LSV": 800.0,
+    "GTQ35": 500.0,
+    "Default": 1500.0,
+    "MotorBoat": 1500.0,
+    "Middle": 500.0,
+    "F35": 500.0,
+    "AAV7": 450.0,
+    "LightMiddle": 800.0,
+    "Mogadishu_Escort_AAV": 600.0,
+    "SceneWeapon": 500.0,
+    "CSV35": 450.0,
+    "AgainstBoat_SOL": 200.0,
+    "Mogadishu_BlackHawk": 1500.0,
+    "Heavy": 500.0,
+    "MotorBoat_SOL": 500.0,
+    "RebornModeArmoredCar": 600.0,
+    "Raid": 300.0,
+    "Mogadishu_Escort_Tank": 750.0,
+    "SOLHelicopter": 700.0
+   },
+   "armorGroupNote": "None",
+   "makeUp": "爆炸500",
+   "components": [
+    {
+     "kind": "爆炸",
+     "trigger": "命中",
+     "base": 500.0,
+     "armorGroupId": 1982010,
+     "healthDamage": null,
+     "armorDamage": null,
+     "personDamage": 40.0,
+     "isRadial": true,
+     "fullRadius": 6.0,
+     "explodeRadius": 6.0,
+     "minBase": 20.0,
+     "minPersonDamage": 40.0,
+     "armor": {
+      "LittleBird": 3.0,
+      "SplineQXY35": 0.9,
+      "Light": 3.0,
+      "RaidTankBoss": 1.0,
+      "FSV": 1.3,
+      "LSV": 1.6,
+      "GTQ35": 1.0,
+      "Default": 3.0,
+      "MotorBoat": 3.0,
+      "Middle": 1.0,
+      "F35": 1.0,
+      "AAV7": 0.9,
+      "LightMiddle": 1.6,
+      "Mogadishu_Escort_AAV": 1.2,
+      "SceneWeapon": 1.0,
+      "CSV35": 0.9,
+      "AgainstBoat_SOL": 0.4,
+      "Mogadishu_BlackHawk": 3.0,
+      "Heavy": 1.0,
+      "MotorBoat_SOL": 1.0,
+      "RebornModeArmoredCar": 1.2,
+      "Raid": 0.6,
+      "Mogadishu_Escort_Tank": 1.5,
+      "SOLHelicopter": 1.4
+     }
+    }
+   ]
+  },
+  {
+   "name": "盾式破障器（砸地）",
+   "kind": "爆炸",
+   "owner": "干员道具（野火）",
+   "group": "干员道具",
+   "base": 250.0,
+   "minBase": 150.0,
+   "fireInterval": null,
+   "explodeRadius": 4.0,
+   "fullRadius": 4.0,
+   "aliases": "盾式破障器砸地",
+   "note": "主动结束冲刺时砸地的范围伤害",
+   "damageByArmor": {
+    "LittleBird": 750.0,
+    "SplineQXY35": 225.0,
+    "Light": 750.0,
+    "RaidTankBoss": 250.0,
+    "FSV": 325.0,
+    "LSV": 400.0,
+    "GTQ35": 250.0,
+    "Default": 750.0,
+    "MotorBoat": 750.0,
+    "Middle": 250.0,
+    "F35": 250.0,
+    "AAV7": 225.0,
+    "LightMiddle": 400.0,
+    "Mogadishu_Escort_AAV": 300.0,
+    "SceneWeapon": 250.0,
+    "CSV35": 225.0,
+    "AgainstBoat_SOL": 100.0,
+    "Mogadishu_BlackHawk": 750.0,
+    "Heavy": 250.0,
+    "MotorBoat_SOL": 250.0,
+    "RebornModeArmoredCar": 300.0,
+    "Raid": 150.0,
+    "Mogadishu_Escort_Tank": 375.0,
+    "SOLHelicopter": 350.0
+   },
+   "armorGroupNote": "None",
+   "makeUp": "爆炸250",
+   "components": [
+    {
+     "kind": "爆炸",
+     "trigger": "命中",
+     "base": 250.0,
+     "armorGroupId": 1982011,
+     "healthDamage": null,
+     "armorDamage": null,
+     "personDamage": 40.0,
+     "isRadial": true,
+     "fullRadius": 4.0,
+     "explodeRadius": 4.0,
+     "minBase": 150.0,
+     "minPersonDamage": 40.0,
+     "armor": {
+      "LittleBird": 3.0,
+      "SplineQXY35": 0.9,
+      "Light": 3.0,
+      "RaidTankBoss": 1.0,
+      "FSV": 1.3,
+      "LSV": 1.6,
+      "GTQ35": 1.0,
+      "Default": 3.0,
+      "MotorBoat": 3.0,
+      "Middle": 1.0,
+      "F35": 1.0,
+      "AAV7": 0.9,
+      "LightMiddle": 1.6,
+      "Mogadishu_Escort_AAV": 1.2,
+      "SceneWeapon": 1.0,
+      "CSV35": 0.9,
+      "AgainstBoat_SOL": 0.4,
+      "Mogadishu_BlackHawk": 3.0,
+      "Heavy": 1.0,
+      "MotorBoat_SOL": 1.0,
+      "RebornModeArmoredCar": 1.2,
+      "Raid": 0.6,
+      "Mogadishu_Escort_Tank": 1.5,
+      "SOLHelicopter": 1.4
+     }
+    }
+   ]
+  },
+  {
+   "name": "增强型破片手雷",
+   "kind": "爆炸",
+   "owner": "干员道具（露娜）",
+   "group": "干员道具",
+   "base": 100.0,
+   "minBase": 20.0,
+   "fireInterval": null,
+   "explodeRadius": 8.0,
+   "fullRadius": 2.0,
+   "aliases": "增强型破片手雷",
+   "note": "增强型破片手雷",
+   "damageByArmor": {
+    "LittleBird": 100.0,
+    "SplineQXY35": 100.0,
+    "Light": 100.0,
+    "RaidTankBoss": 100.0,
+    "FSV": 100.0,
+    "LSV": 100.0,
+    "GTQ35": 100.0,
+    "Default": 100.0,
+    "MotorBoat": 100.0,
+    "Middle": 100.0,
+    "F35": 100.0,
+    "AAV7": 100.0,
+    "LightMiddle": 100.0,
+    "Mogadishu_Escort_AAV": 100.0,
+    "SceneWeapon": 100.0,
+    "CSV35": 100.0,
+    "AgainstBoat_SOL": 100.0,
+    "Mogadishu_BlackHawk": 100.0,
+    "Heavy": 100.0,
+    "MotorBoat_SOL": 200.0,
+    "RebornModeArmoredCar": 100.0,
+    "Raid": 100.0,
+    "Mogadishu_Escort_Tank": 100.0,
+    "SOLHelicopter": 100.0
+   },
+   "armorGroupNote": "None",
+   "makeUp": "爆炸100",
+   "components": [
+    {
+     "kind": "爆炸",
+     "trigger": "命中",
+     "base": 100.0,
+     "armorGroupId": 1982009,
+     "healthDamage": null,
+     "armorDamage": null,
+     "personDamage": 110.0,
+     "isRadial": true,
+     "fullRadius": 2.0,
+     "explodeRadius": 8.0,
+     "minBase": 20.0,
+     "minPersonDamage": 20.0,
+     "armor": {
+      "LittleBird": 1.0,
+      "SplineQXY35": 1.0,
+      "Light": 1.0,
+      "RaidTankBoss": 1.0,
+      "FSV": 1.0,
+      "LSV": 1.0,
+      "GTQ35": 1.0,
+      "Default": 1.0,
+      "MotorBoat": 1.0,
+      "Middle": 1.0,
+      "F35": 1.0,
+      "AAV7": 1.0,
+      "LightMiddle": 1.0,
+      "Mogadishu_Escort_AAV": 1.0,
+      "SceneWeapon": 1.0,
+      "CSV35": 1.0,
+      "AgainstBoat_SOL": 1.0,
+      "Mogadishu_BlackHawk": 1.0,
+      "Heavy": 1.0,
+      "MotorBoat_SOL": 2.0,
+      "RebornModeArmoredCar": 1.0,
+      "Raid": 1.0,
+      "Mogadishu_Escort_Tank": 1.0,
+      "SOLHelicopter": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "强化型破片手雷",
+   "kind": "爆炸",
+   "owner": "干员道具（牧羊人）",
+   "group": "干员道具",
+   "base": 100.0,
+   "minBase": 20.0,
+   "fireInterval": null,
+   "explodeRadius": 8.0,
+   "fullRadius": 2.0,
+   "aliases": "强化型破片手雷",
+   "note": "强化型破片手雷",
+   "damageByArmor": {
+    "LittleBird": 100.0,
+    "SplineQXY35": 100.0,
+    "Light": 100.0,
+    "RaidTankBoss": 100.0,
+    "FSV": 100.0,
+    "LSV": 100.0,
+    "GTQ35": 100.0,
+    "Default": 100.0,
+    "MotorBoat": 100.0,
+    "Middle": 100.0,
+    "F35": 100.0,
+    "AAV7": 100.0,
+    "LightMiddle": 100.0,
+    "Mogadishu_Escort_AAV": 100.0,
+    "SceneWeapon": 100.0,
+    "CSV35": 100.0,
+    "AgainstBoat_SOL": 100.0,
+    "Mogadishu_BlackHawk": 100.0,
+    "Heavy": 100.0,
+    "MotorBoat_SOL": 200.0,
+    "RebornModeArmoredCar": 100.0,
+    "Raid": 100.0,
+    "Mogadishu_Escort_Tank": 100.0,
+    "SOLHelicopter": 100.0
+   },
+   "armorGroupNote": "None",
+   "makeUp": "爆炸100",
+   "components": [
+    {
+     "kind": "爆炸",
+     "trigger": "命中",
+     "base": 100.0,
+     "armorGroupId": 1982009,
+     "healthDamage": null,
+     "armorDamage": null,
+     "personDamage": 110.0,
+     "isRadial": true,
+     "fullRadius": 2.0,
+     "explodeRadius": 8.0,
+     "minBase": 20.0,
+     "minPersonDamage": 20.0,
+     "armor": {
+      "LittleBird": 1.0,
+      "SplineQXY35": 1.0,
+      "Light": 1.0,
+      "RaidTankBoss": 1.0,
+      "FSV": 1.0,
+      "LSV": 1.0,
+      "GTQ35": 1.0,
+      "Default": 1.0,
+      "MotorBoat": 1.0,
+      "Middle": 1.0,
+      "F35": 1.0,
+      "AAV7": 1.0,
+      "LightMiddle": 1.0,
+      "Mogadishu_Escort_AAV": 1.0,
+      "SceneWeapon": 1.0,
+      "CSV35": 1.0,
+      "AgainstBoat_SOL": 1.0,
+      "Mogadishu_BlackHawk": 1.0,
+      "Heavy": 1.0,
+      "MotorBoat_SOL": 2.0,
+      "RebornModeArmoredCar": 1.0,
+      "Raid": 1.0,
+      "Mogadishu_Escort_Tank": 1.0,
+      "SOLHelicopter": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "小爆弹",
+   "kind": "爆炸",
+   "owner": "干员道具（野火）",
+   "group": "干员道具",
+   "base": 200.0,
+   "minBase": 30.0,
+   "fireInterval": null,
+   "explodeRadius": 7.0,
+   "fullRadius": 1.0,
+   "aliases": "高爆手雷",
+   "note": "高爆手雷，脱手 3 秒后爆炸",
+   "damageByArmor": {
+    "Light": 800.0,
+    "AgainstBoat_SOL": 200.0,
+    "MotorBoat": 800.0,
+    "GTQ35": 240.0,
+    "LSV": 280.0,
+    "Middle": 280.0,
+    "F35": 200.0,
+    "SplineQXY35": 180.0,
+    "SOLHelicopter": 280.0,
+    "Raid": 180.0,
+    "Mogadishu_Escort_AAV": 200.0,
+    "AAV7": 180.0,
+    "Default": 800.0,
+    "FSV": 280.0,
+    "RaidTankBoss": 200.0,
+    "Mogadishu_BlackHawk": 800.0,
+    "SceneWeapon": 200.0,
+    "LittleBird": 800.0,
+    "Mogadishu_Escort_Tank": 200.0,
+    "CSV35": 180.0,
+    "RebornModeArmoredCar": 200.0,
+    "Heavy": 200.0,
+    "LightMiddle": 280.0,
+    "MotorBoat_SOL": 600.0
+   },
+   "armorGroupNote": "None",
+   "makeUp": "爆炸200",
+   "components": [
+    {
+     "kind": "爆炸",
+     "trigger": "命中",
+     "base": 200.0,
+     "armorGroupId": 1982007,
+     "healthDamage": null,
+     "armorDamage": null,
+     "personDamage": 60.0,
+     "isRadial": true,
+     "fullRadius": 1.0,
+     "explodeRadius": 7.0,
+     "minBase": 30.0,
+     "minPersonDamage": 10.0,
+     "armor": {
+      "Light": 4.0,
+      "AgainstBoat_SOL": 1.0,
+      "MotorBoat": 4.0,
+      "GTQ35": 1.2,
+      "LSV": 1.4,
+      "Middle": 1.4,
+      "F35": 1.0,
+      "SplineQXY35": 0.9,
+      "SOLHelicopter": 1.4,
+      "Raid": 0.9,
+      "Mogadishu_Escort_AAV": 1.0,
+      "AAV7": 0.9,
+      "Default": 4.0,
+      "FSV": 1.4,
+      "RaidTankBoss": 1.0,
+      "Mogadishu_BlackHawk": 4.0,
+      "SceneWeapon": 1.0,
+      "LittleBird": 4.0,
+      "Mogadishu_Escort_Tank": 1.0,
+      "CSV35": 0.9,
+      "RebornModeArmoredCar": 1.0,
+      "Heavy": 1.0,
+      "LightMiddle": 1.4,
+      "MotorBoat_SOL": 3.0
      }
     }
    ]
@@ -35899,7 +37531,7 @@
    "这条伤害挂着一个「装甲修正组」，指向一张系数表：表里每种护甲类型一列，共 23 列（含摩加迪沙护卫坦克 / 护卫AAV / 黑鹰三列）。",
    "每辆载具在载具表里声明自己的护甲类型（M1A4 = 重型装甲、GTQ-35 = 轻型坦克、摩加迪沙坦克 = 摩加迪沙护卫坦克等）。",
    "「基础载具伤害 × 该武器对目标护甲的系数」就是每发伤害；表里的「装甲系数」列给出这个倍率，「百分比伤害」列是它占目标总耐久的比例。",
-   "「对某载具总伤害」按<strong>0 米满伤</strong>给出；载具武器还有一条飞行距离衰减曲线（<code>AttenDistances / AttenRates</code>），对载具和干员都生效，远距离要再乘这条曲线。"
+   "「总伤害」按<strong>0 米满伤</strong>给出；载具武器还有一条飞行距离衰减曲线（<code>AttenDistances / AttenRates</code>），对载具和干员都生效，远距离要再乘这条曲线。"
   ],
   "notes": [
    "一件武器常拆成<strong>「直击 + 爆炸」两段</strong>（AT-4 108＋162、防空炮 80＋80），两段各有自己的装甲系数，分别相乘再相加，所以「装甲系数」列是加权后的有效倍率。",

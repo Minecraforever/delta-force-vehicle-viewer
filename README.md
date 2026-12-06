@@ -1,7 +1,8 @@
 # Delta Force Vehicle Viewer
 
 Interactive 3D reference for **Delta Force** (三角洲行动) vehicles — hitboxes, collision
-volumes and per-weapon damage — exported from the game client (build `1.101.37117.36`).
+volumes and per-weapon damage. The viewer uses game data checked against build
+`1.101.37119.18.6`.
 
 Includes Warfare vehicles and a separate Operations mode with vehicle durability, armor,
 firearms, ammunition, range, magazine capacity, reload time, BTK and TTK comparisons.
@@ -33,6 +34,7 @@ docs/               the site, and the GitHub Pages source
   data/             Warfare and Operations vehicle and damage data
   models.*.mfpk    vehicle models and textures in four data packages
   models.manifest.json  package index
+  models/Humvee/   Humvee models and textures loaded separately
 start-mac.command   macOS launcher
 start-windows.cmd   Windows launcher
 start-windows.ps1   its server implementation
@@ -40,8 +42,8 @@ start-windows.ps1   its server implementation
 
 ## Assets and copyright
 
-Every model, texture and data table under `docs/` was exported from the game client
-(build `1.101.37117.36`). They are **not** covered by the MIT license and remain the property
+The game models, textures and data under `docs/` come from the game client.
+They are **not** covered by the MIT license and remain the property
 of their owners — Delta Force (三角洲行动) is developed by Team Jade (TiMi Studio Group,
 Tencent) and published by Tencent.
 
