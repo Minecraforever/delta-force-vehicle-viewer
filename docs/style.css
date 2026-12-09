@@ -418,6 +418,14 @@ footer nav { display: flex; gap: 6px; padding: 8px 12px 0; }
   font-size: 11.5px;
 }
 table.damagetable th.nosort { cursor: default; }
+.weapon-slot-select {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 2px 5px;
+  font-size: 11.5px;
+}
 .tablebar .tacts input { accent-color: var(--accent); }
 #explainBtn {
   background: var(--panel-2);

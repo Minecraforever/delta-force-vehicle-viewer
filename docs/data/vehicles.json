@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-09",
  "source": "三角洲行动 1.101.37119.18 客户端 PAK 解包",
  "vehicles": [
   {
@@ -27,7 +27,6 @@
    "folder": "TankM1",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -64,7 +63,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       -100.21546,
       0.0,
@@ -101,7 +99,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       54.78454000000001,
       0.0,
@@ -134,10 +131,12 @@
      ],
      "materials": {
       "MI_tank_M1_1": "models/TankM1/tex/T_VMGen_BaseColorMap_6868efa509690b930954c3a4ec77216c.jpg"
-     }
+     },
+     "slotId": 1,
+     "weaponId": 18120000008,
+     "role": "gun"
     },
     {
-     "role": "wheelset",
      "loc": [
       0.0,
       0.0,
@@ -170,6 +169,50 @@
      ],
      "materials": {
       "MI_Instance_tank_M1_4": "models/TankM1/tex/T_VMGen_BaseColorMap_f1893c876d8541cb47c1a8fa040d7952.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000020_tank_M1_Bar_02_3P",
+     "url": "models/Weapons/tank_M1_Bar_02_3P.glb",
+     "loc": [
+      54.78454000000001,
+      0.0,
+      215.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000020,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_tank_M1_Bar_02": "models/Weapons/tex/T_VMGen_BaseColorMap_1fc9709147302feee9615adf73c3ca48.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000021_tank_M1_Bar_03_3P",
+     "url": "models/Weapons/tank_M1_Bar_03_3P.glb",
+     "loc": [
+      54.78454000000001,
+      0.0,
+      215.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000021,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_tank_M1_Bar_03": "models/Weapons/tex/T_VMGen_BaseColorMap_aba21715237134a8206ece3179202977.jpg"
      }
     }
    ],
@@ -1352,6 +1395,39 @@
       }
      ]
     }
+   ],
+   "weaponSlots": [
+    {
+     "id": 1,
+     "seat": "Point_FL",
+     "label": "驾驶位主武器1",
+     "options": [
+      {
+       "weaponId": 18120000008,
+       "label": "破甲弹",
+       "default": true,
+       "parts": [
+        "tank_M1_MainGun_3P_2"
+       ]
+      },
+      {
+       "weaponId": 18120000020,
+       "label": "高爆弹",
+       "default": false,
+       "parts": [
+        "slot1_18120000020_tank_M1_Bar_02_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000021,
+       "label": "尾翼稳定穿甲弹",
+       "default": false,
+       "parts": [
+        "slot1_18120000021_tank_M1_Bar_03_3P"
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -1379,7 +1455,6 @@
    "folder": "LAVAD",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -1416,7 +1491,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       -120.34802,
       0.0,
@@ -1452,7 +1526,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -1488,7 +1561,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -73.56348,
       53.0,
@@ -1521,10 +1593,12 @@
      ],
      "materials": {
       "40mmweaponstation": "models/LAVAD/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
-     }
+     },
+     "slotId": 6,
+     "weaponId": 18120000012,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       -254.34802000000002,
       81.0,
@@ -1560,7 +1634,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -62.348020000000005,
       0.0,
@@ -1593,10 +1666,12 @@
      ],
      "materials": {
       "MI_LAVAD_Bar_02": "models/LAVAD/tex/T_VMGen_BaseColorMap_2f8126546936331e38f3354e91350a77.jpg"
-     }
+     },
+     "slotId": 1,
+     "weaponId": 18120000031,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       -152.143201,
       -101.0,
@@ -1632,7 +1707,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -152.143201,
       101.0,
@@ -1668,7 +1742,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -73.56348,
       53.0,
@@ -1701,10 +1774,12 @@
      ],
      "materials": {
       "40mmweaponstation": "models/LAVAD/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
-     }
+     },
+     "slotId": 6,
+     "weaponId": 18120000012,
+     "role": "root"
     },
     {
-     "role": "other",
      "loc": [
       -153.34802000000002,
       0.0,
@@ -1740,7 +1815,6 @@
      }
     },
     {
-     "role": "wheelset",
      "loc": [
       0.0,
       0.0,
@@ -1773,6 +1847,116 @@
      ],
      "materials": {
       "MI_Instance_LAVAD_5": "models/LAVAD/tex/T_VMGen_BaseColorMap_4d2217f6eba53c6e7f92af6e26d642e6.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000004_LAVAD_Bar_Ani_3P",
+     "url": "models/Weapons/LAVAD_Bar_Ani_3P.glb",
+     "loc": [
+      -62.348020000000005,
+      0.0,
+      342.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000004,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_LAVAD_1": "models/Weapons/tex/T_VMGen_BaseColorMap_12815866badc8bab84c19e9e482dcb98.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Bar_Ani_3P.glb",
+     "loc": [
+      -73.56348,
+      53.0,
+      390.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000024,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000024_ShrapnelLauncher_Body1_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Body1_3P.glb",
+     "loc": [
+      -73.56348,
+      53.0,
+      350.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000024,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000026_Rebirthbeacon_Bar_Ani_3P",
+     "url": "models/Weapons/Rebirthbeacon_Bar_Ani_3P.glb",
+     "loc": [
+      -73.56348,
+      53.0,
+      390.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000026,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "Rebirthbeacon_02": "models/Weapons/tex/T_VMGen_BaseColorMap_72dfacbb1a7ae645585f98ff9afd6f3f.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000026_Rebirthbeacon_Body_01_3P",
+     "url": "models/Weapons/Rebirthbeacon_Body_01_3P.glb",
+     "loc": [
+      -73.56348,
+      53.0,
+      350.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000026,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "Rebirthbeacon_01": "models/Weapons/tex/T_VMGen_BaseColorMap_8434a0d83855514e40af39765c6a1243.jpg"
      }
     }
    ],
@@ -2608,6 +2792,65 @@
       }
      ]
     }
+   ],
+   "weaponSlots": [
+    {
+     "id": 1,
+     "seat": "Point_Seat_01",
+     "label": "驾驶位主武器2",
+     "options": [
+      {
+       "weaponId": 18120000004,
+       "label": "30mm机炮",
+       "default": false,
+       "parts": [
+        "slot1_18120000004_LAVAD_Bar_Ani_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000031,
+       "label": "20mm机炮",
+       "default": true,
+       "parts": [
+        "LAVAD_Bar_02_3P"
+       ]
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "seat": "Point_Seat_03",
+     "label": "武器舱",
+     "options": [
+      {
+       "weaponId": 18120000012,
+       "label": "40mm霰弹",
+       "default": true,
+       "parts": [
+        "40mmweaponstation_03_Anim_3P",
+        "40mmweaponstation_02_Bady_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000024,
+       "label": "高射舱",
+       "default": false,
+       "parts": [
+        "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
+        "slot6_18120000024_ShrapnelLauncher_Body1_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000026,
+       "label": "动能榴弹",
+       "default": false,
+       "parts": [
+        "slot6_18120000026_Rebirthbeacon_Bar_Ani_3P",
+        "slot6_18120000026_Rebirthbeacon_Body_01_3P"
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -2635,7 +2878,6 @@
    "folder": "LAV25",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -2672,7 +2914,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       -120.34802,
       0.0,
@@ -2708,7 +2949,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -2744,7 +2984,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -75.56348,
       53.0,
@@ -2777,10 +3016,12 @@
      ],
      "materials": {
       "40mmweaponstation": "models/LAV25/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
-     }
+     },
+     "slotId": 6,
+     "weaponId": 18120000012,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       -254.34802000000002,
       81.0,
@@ -2816,7 +3057,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -65.34802,
       0.0,
@@ -2849,10 +3089,12 @@
      ],
      "materials": {
       "MI_LAV25_1": "models/LAV25/tex/T_VMGen_BaseColorMap_0aadbbbef6459c119e6aa1a31c3480c8.jpg"
-     }
+     },
+     "slotId": 1,
+     "weaponId": 18120000003,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       -97.795179,
       -86.0,
@@ -2888,7 +3130,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -97.795179,
       86.0,
@@ -2924,7 +3165,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -73.56348,
       53.0,
@@ -2957,10 +3197,12 @@
      ],
      "materials": {
       "40mmweaponstation": "models/LAV25/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
-     }
+     },
+     "slotId": 6,
+     "weaponId": 18120000012,
+     "role": "root"
     },
     {
-     "role": "wheelset",
      "loc": [
       0.0,
       0.0,
@@ -2993,6 +3235,138 @@
      ],
      "materials": {
       "MI_Instance_LAV25_5": "models/LAV25/tex/T_VMGen_BaseColorMap_5afe55c42f96feb11c1f2dbc3aa3d6a9.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000029_LAV25_Bar_03_3P",
+     "url": "models/Weapons/LAV25_Bar_03_3P.glb",
+     "loc": [
+      -65.34802,
+      0.0,
+      334.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000029,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_LAV25_Bar_03": "models/Weapons/tex/T_VMGen_BaseColorMap_991e5c7ead85136972f4b905d59a2592.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000030_LAV25_Bar_02_3P",
+     "url": "models/Weapons/LAV25_Bar_02_3P.glb",
+     "loc": [
+      -65.34802,
+      0.0,
+      334.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000030,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_LAV25_Bar_02": "models/Weapons/tex/T_VMGen_BaseColorMap_166a57bb1bb61a13d3a198faa8822050.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Bar_Ani_3P.glb",
+     "loc": [
+      -75.56348,
+      53.0,
+      390.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000024,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000024_ShrapnelLauncher_Body1_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Body1_3P.glb",
+     "loc": [
+      -73.56348,
+      53.0,
+      350.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000024,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000013_ShrapnelLauncher_Bar_Ani_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Bar_Ani_3P.glb",
+     "loc": [
+      -75.56348,
+      53.0,
+      390.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000013,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000013_ShrapnelLauncher_Body1_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Body1_3P.glb",
+     "loc": [
+      -73.56348,
+      53.0,
+      350.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000013,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
      }
     }
    ],
@@ -3828,6 +4202,73 @@
       }
      ]
     }
+   ],
+   "weaponSlots": [
+    {
+     "id": 1,
+     "seat": "Point_Seat_01",
+     "label": "驾驶位主武器1",
+     "options": [
+      {
+       "weaponId": 18120000003,
+       "label": "高爆弹",
+       "default": true,
+       "parts": [
+        "LAV25_Bar_Ani_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000029,
+       "label": "尾翼稳定脱壳穿甲弹",
+       "default": false,
+       "parts": [
+        "slot1_18120000029_LAV25_Bar_03_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000030,
+       "label": "炮射霰弹",
+       "default": false,
+       "parts": [
+        "slot1_18120000030_LAV25_Bar_02_3P"
+       ]
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "seat": "Point_Seat_03",
+     "label": "武器舱",
+     "options": [
+      {
+       "weaponId": 18120000012,
+       "label": "40mm霰弹",
+       "default": true,
+       "parts": [
+        "40mmweaponstation_03_Anim_3P",
+        "40mmweaponstation_02_Bady_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000024,
+       "label": "高射舱",
+       "default": false,
+       "parts": [
+        "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
+        "slot6_18120000024_ShrapnelLauncher_Body1_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000013,
+       "label": "60mm迫击炮",
+       "default": false,
+       "parts": [
+        "slot6_18120000013_ShrapnelLauncher_Bar_Ani_3P",
+        "slot6_18120000013_ShrapnelLauncher_Body1_3P"
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -3855,7 +4296,6 @@
    "folder": "WheeledTank",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -3892,7 +4332,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       -12.064533,
       -0.000176,
@@ -3928,7 +4367,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       0.0,
       0.0,
@@ -3964,7 +4402,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -6.064533000000001,
       -52.000176,
@@ -3997,10 +4434,12 @@
      ],
      "materials": {
       "40mmweaponstation": "models/WheeledTank/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
-     }
+     },
+     "slotId": 6,
+     "weaponId": 18120000012,
+     "role": "gun"
     },
     {
-     "role": "wheel",
      "loc": [
       16.935467,
       -0.000176,
@@ -4033,10 +4472,12 @@
      ],
      "materials": {
       "MI_WheeledTank_Bar_02": "models/WheeledTank/tex/T_VMGen_BaseColorMap_723e2e83e01efc6b0fab089358b54512.jpg"
-     }
+     },
+     "slotId": 1,
+     "weaponId": 18120000032,
+     "role": "gun"
     },
     {
-     "role": "wheel",
      "loc": [
       -225.08716,
       -22.0,
@@ -4072,7 +4513,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -225.08716,
       22.0,
@@ -4108,7 +4548,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -6.064533000000001,
       -52.000176,
@@ -4141,10 +4580,12 @@
      ],
      "materials": {
       "40mmweaponstation": "models/WheeledTank/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
-     }
+     },
+     "slotId": 6,
+     "weaponId": 18120000012,
+     "role": "root"
     },
     {
-     "role": "wheel",
      "loc": [
       -222.56262,
       -23.0,
@@ -4180,7 +4621,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -222.56262,
       23.0,
@@ -4213,6 +4653,116 @@
      ],
      "materials": {
       "MI_WheeledTank": "models/WheeledTank/tex/T_VMGen_BaseColorMap_48ff9c4e7c4c34f4d6a62706c39e18ff.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000033_WheeledTank_Bar01_3P_A",
+     "url": "models/Weapons/WheeledTank_Bar01_3P_A.glb",
+     "loc": [
+      16.935467,
+      -0.000176,
+      228.14285
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000033,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_WheeledTank_Turret": "models/Weapons/tex/T_VMGen_BaseColorMap_917ef128961287822950f5fd535d3817.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Bar_Ani_3P.glb",
+     "loc": [
+      -6.064533000000001,
+      -52.000176,
+      285.14285
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000024,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000024_ShrapnelLauncher_Body1_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Body1_3P.glb",
+     "loc": [
+      -6.064533000000001,
+      -52.000176,
+      245.14285
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000024,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000037_Rebirthbeacon_Bar_Ani_3P",
+     "url": "models/Weapons/Rebirthbeacon_Bar_Ani_3P.glb",
+     "loc": [
+      -6.064533000000001,
+      -52.000176,
+      285.14285
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000037,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "Rebirthbeacon_02": "models/Weapons/tex/T_VMGen_BaseColorMap_72dfacbb1a7ae645585f98ff9afd6f3f.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000037_Rebirthbeacon_Body_01_3P",
+     "url": "models/Weapons/Rebirthbeacon_Body_01_3P.glb",
+     "loc": [
+      -6.064533000000001,
+      -52.000176,
+      245.14285
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000037,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "Rebirthbeacon_01": "models/Weapons/tex/T_VMGen_BaseColorMap_8434a0d83855514e40af39765c6a1243.jpg"
      }
     }
    ],
@@ -4740,6 +5290,65 @@
       }
      ]
     }
+   ],
+   "weaponSlots": [
+    {
+     "id": 1,
+     "seat": "Point_Seat_01",
+     "label": "驾驶位主武器1",
+     "options": [
+      {
+       "weaponId": 18120000032,
+       "label": "40mm机炮",
+       "default": true,
+       "parts": [
+        "WheeledTank_Bar_02_3P_A"
+       ]
+      },
+      {
+       "weaponId": 18120000033,
+       "label": "90mm榴弹炮",
+       "default": false,
+       "parts": [
+        "slot1_18120000033_WheeledTank_Bar01_3P_A"
+       ]
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "seat": "Point_Seat_03",
+     "label": "武器舱",
+     "options": [
+      {
+       "weaponId": 18120000012,
+       "label": "40mm霰弹",
+       "default": true,
+       "parts": [
+        "40mmweaponstation_03_Anim_3P",
+        "40mmweaponstation_02_Bady_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000024,
+       "label": "高射舱",
+       "default": false,
+       "parts": [
+        "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
+        "slot6_18120000024_ShrapnelLauncher_Body1_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000037,
+       "label": "多发武器舱",
+       "default": false,
+       "parts": [
+        "slot6_18120000037_Rebirthbeacon_Bar_Ani_3P",
+        "slot6_18120000037_Rebirthbeacon_Body_01_3P"
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -4767,7 +5376,6 @@
    "folder": "Tank_GTQ35",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -4804,7 +5412,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       10.5,
       0.0,
@@ -4840,7 +5447,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -4876,7 +5482,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       110.74,
       0.0,
@@ -4909,10 +5514,12 @@
      ],
      "materials": {
       "MI_Tank_GTQ35_1": "models/Tank_GTQ35/tex/T_VMGen_BaseColorMap_2471016105c1b882dc199de8d4628282.jpg"
-     }
+     },
+     "slotId": 1,
+     "weaponId": 18120000058,
+     "role": "gun"
     },
     {
-     "role": "wheel",
      "loc": [
       -291.82742,
       -133.80083,
@@ -4948,7 +5555,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -291.8273,
       132.41412,
@@ -4984,7 +5590,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       292.58017,
       -133.80113,
@@ -5020,7 +5625,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       292.5803,
       132.41385,
@@ -5056,7 +5660,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -76.5124309,
       26.1143608,
@@ -5092,7 +5695,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       68.93143,
       -173.065,
@@ -5128,7 +5730,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       68.93143,
       173.065,
@@ -5164,7 +5765,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -251.20436,
       -164.70369,
@@ -5200,7 +5800,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -251.20421,
       164.70409,
@@ -5236,7 +5835,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -75.02719,
       29.296936,
@@ -5269,6 +5867,28 @@
      ],
      "materials": {
       "MI_DualWeaponStation": "models/Tank_GTQ35/tex/T_VMGen_BaseColorMap_68678447fda98676b4e9f7acfc0f9a69.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000059_Tank_GTQ35_Bar_02_3P_A",
+     "url": "models/Weapons/Tank_GTQ35_Bar_02_3P_A.glb",
+     "loc": [
+      110.74,
+      0.0,
+      179.86
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000059,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_Tank_GTQ35_Bar_02": "models/Weapons/tex/T_VMGen_BaseColorMap_51124273474521e0115c3cb021565808.jpg"
      }
     }
    ],
@@ -6978,6 +7598,31 @@
      ],
      "antiVehicle": []
     }
+   ],
+   "weaponSlots": [
+    {
+     "id": 1,
+     "seat": "Point_FL",
+     "label": "驾驶位主武器1",
+     "options": [
+      {
+       "weaponId": 18120000058,
+       "label": "105mm多用途弹",
+       "default": true,
+       "parts": [
+        "Tank_GTQ35_Bar_01_3P_A"
+       ]
+      },
+      {
+       "weaponId": 18120000059,
+       "label": "105mm炮射导弹",
+       "default": false,
+       "parts": [
+        "slot1_18120000059_Tank_GTQ35_Bar_02_3P_A"
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -7005,7 +7650,6 @@
    "folder": "AAV7",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -7042,7 +7686,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       221.78957,
       98.419014,
@@ -7078,7 +7721,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -7115,7 +7757,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       515.22766,
       -0.000196,
@@ -7151,7 +7792,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       223.01466729999999,
       -120.042112,
@@ -7184,10 +7824,12 @@
      ],
      "materials": {
       "40mmweaponstation": "models/AAV7/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
-     }
+     },
+     "slotId": 6,
+     "weaponId": 18120000012,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       260.175503,
       98.419014,
@@ -7223,7 +7865,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       -199.28987,
       -99.13555,
@@ -7256,10 +7897,12 @@
      ],
      "materials": {
       "MI_50mmCannon": "models/AAV7/tex/T_VMGen_BaseColorMap_896fbd6dfbc05d1c4294a49eb2bab940.jpg"
-     }
+     },
+     "slotId": 5,
+     "weaponId": 18120000073,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       77.84354,
       -161.67511,
@@ -7295,7 +7938,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       77.84354,
       161.67511,
@@ -7331,7 +7973,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -240.0664,
       -132.21417,
@@ -7367,7 +8008,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -240.06625,
       132.21542,
@@ -7403,7 +8043,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       332.8154,
       -132.21443,
@@ -7439,7 +8078,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       332.81555,
       132.21516,
@@ -7475,7 +8113,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       -199.28987,
       -99.13555,
@@ -7508,6 +8145,250 @@
      ],
      "materials": {
       "MI_50mmCannon": "models/AAV7/tex/T_VMGen_BaseColorMap_896fbd6dfbc05d1c4294a49eb2bab940.jpg"
+     },
+     "slotId": 5,
+     "weaponId": 18120000073,
+     "role": "root"
+    },
+    {
+     "name": "40mmweaponstation_02_Bady_3P",
+     "url": "models/Weapons/40mmweaponstation_02_Bady_3P.glb",
+     "loc": [
+      223.014667,
+      -120.042112,
+      272.66205
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "40mmweaponstation": "models/Weapons/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
+     },
+     "slotId": 6,
+     "weaponId": 18120000012,
+     "role": "root"
+    },
+    {
+     "name": "slot5_18120000047_TOWATMissile_03_Bar_Anim_3P",
+     "url": "models/Weapons/TOWATMissile_03_Bar_Anim_3P.glb",
+     "loc": [
+      -199.28987,
+      -99.13555,
+      254.35333
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000047,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "TOWATMissile": "models/Weapons/tex/T_VMGen_BaseColorMap_0451bb99964c3a3821be569920c2f700.jpg"
+     }
+    },
+    {
+     "name": "slot5_18120000047_TOWATMissile_02_Body_3P",
+     "url": "models/Weapons/TOWATMissile_02_Body_3P.glb",
+     "loc": [
+      -199.28987,
+      -99.13555,
+      254.35333
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000047,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "TOWATMissile": "models/Weapons/tex/T_VMGen_BaseColorMap_0451bb99964c3a3821be569920c2f700.jpg"
+     }
+    },
+    {
+     "name": "slot5_18120000076_TVMissileStation_Anim_3P",
+     "url": "models/Weapons/TVMissileStation_Anim_3P.glb",
+     "loc": [
+      -199.28987,
+      -99.13555,
+      254.35333
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000076,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_TVMissileStation": "models/Weapons/tex/T_VMGen_BaseColorMap_b08ee1b006c4dc509eb4e9bef4e2c998.jpg"
+     }
+    },
+    {
+     "name": "slot5_18120000076_TVMissileStation_Body01_3P",
+     "url": "models/Weapons/TVMissileStation_Body01_3P.glb",
+     "loc": [
+      -199.28987,
+      -99.13555,
+      254.35333
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000076,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_TVMissileStation": "models/Weapons/tex/T_VMGen_BaseColorMap_b08ee1b006c4dc509eb4e9bef4e2c998.jpg"
+     }
+    },
+    {
+     "name": "slot5_18120000075_Module_30mm_Bar_Ani_3P",
+     "url": "models/Weapons/Module_30mm_Bar_Ani_3P.glb",
+     "loc": [
+      -199.28987,
+      -99.13555,
+      254.35333
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000075,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "Module_30mm_03": "models/Weapons/tex/T_VMGen_BaseColorMap_4dc5a0de16176664d66023c4851a48cf.jpg"
+     }
+    },
+    {
+     "name": "slot5_18120000075_Module_Weaponpedestal_3P",
+     "url": "models/Weapons/Module_Weaponpedestal_3P.glb",
+     "loc": [
+      -199.28987,
+      -99.13555,
+      254.35333
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000075,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "Weaponpedestal": "models/Weapons/tex/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000026_Rebirthbeacon_Bar_Ani_3P",
+     "url": "models/Weapons/Rebirthbeacon_Bar_Ani_3P.glb",
+     "loc": [
+      223.01466729999999,
+      -120.042112,
+      312.66205
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000026,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "Rebirthbeacon_02": "models/Weapons/tex/T_VMGen_BaseColorMap_72dfacbb1a7ae645585f98ff9afd6f3f.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000026_Rebirthbeacon_Body_01_3P",
+     "url": "models/Weapons/Rebirthbeacon_Body_01_3P.glb",
+     "loc": [
+      223.014667,
+      -120.042112,
+      272.66205
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000026,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "Rebirthbeacon_01": "models/Weapons/tex/T_VMGen_BaseColorMap_8434a0d83855514e40af39765c6a1243.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Bar_Ani_3P.glb",
+     "loc": [
+      223.01466729999999,
+      -120.042112,
+      312.66205
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000024,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
+     }
+    },
+    {
+     "name": "slot6_18120000024_ShrapnelLauncher_Body1_3P",
+     "url": "models/Weapons/ShrapnelLauncher_Body1_3P.glb",
+     "loc": [
+      223.014667,
+      -120.042112,
+      272.66205
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 6,
+     "weaponId": 18120000024,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
      }
     }
    ],
@@ -8887,11 +9768,90 @@
      ],
      "antiVehicle": []
     }
+   ],
+   "weaponSlots": [
+    {
+     "id": 5,
+     "seat": "Point_FR",
+     "label": "武器站",
+     "options": [
+      {
+       "weaponId": 18120000073,
+       "label": "50mm机炮",
+       "default": true,
+       "parts": [
+        "50mmCannon_3P",
+        "50mmCannon_02"
+       ]
+      },
+      {
+       "weaponId": 18120000047,
+       "label": "线控导弹",
+       "default": false,
+       "parts": [
+        "slot5_18120000047_TOWATMissile_03_Bar_Anim_3P",
+        "slot5_18120000047_TOWATMissile_02_Body_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000076,
+       "label": "电视导弹",
+       "default": false,
+       "parts": [
+        "slot5_18120000076_TVMissileStation_Anim_3P",
+        "slot5_18120000076_TVMissileStation_Body01_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000075,
+       "label": "30mm机炮",
+       "default": false,
+       "parts": [
+        "slot5_18120000075_Module_30mm_Bar_Ani_3P",
+        "slot5_18120000075_Module_Weaponpedestal_3P"
+       ]
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "seat": "Point_BL",
+     "label": "武器舱",
+     "options": [
+      {
+       "weaponId": 18120000012,
+       "label": "40mm霰弹",
+       "default": true,
+       "parts": [
+        "40mmweaponstation_03_Anim_3P",
+        "40mmweaponstation_02_Bady_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000026,
+       "label": "动能榴弹",
+       "default": false,
+       "parts": [
+        "slot6_18120000026_Rebirthbeacon_Bar_Ani_3P",
+        "slot6_18120000026_Rebirthbeacon_Body_01_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000024,
+       "label": "高射舱",
+       "default": false,
+       "parts": [
+        "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
+        "slot6_18120000024_ShrapnelLauncher_Body1_3P"
+       ]
+      }
+     ]
+    }
    ]
   },
   {
    "id": 1101009,
-   "name": "LSV两栖全地形车-突击型",
+   "name": "LSV两栖全地形车",
    "mode": "全面战场",
    "category": "轻型突击车",
    "domain": "地面",
@@ -8914,7 +9874,6 @@
    "folder": "CSVP4",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -8951,7 +9910,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -8987,7 +9945,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -87.82329,
       -68.822,
@@ -9023,7 +9980,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -87.82329,
       68.821915,
@@ -9059,7 +10015,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -212.47623,
       -68.72081134,
@@ -9095,7 +10050,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -212.4762,
       68.72070345,
@@ -9131,7 +10085,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       67.527862,
       83.860659,
@@ -9167,7 +10120,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -198.047887,
       -1e-06,
@@ -9204,7 +10156,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -129.17485,
       0.0,
@@ -9240,7 +10191,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       67.0,
       84.0,
@@ -9276,7 +10226,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -166.30074,
       0.0,
@@ -9312,7 +10261,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       67.21546,
       84.0,
@@ -9345,6 +10293,168 @@
      ],
      "materials": {
       "MI_CSVP4_Weapon_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_77726ced4722647a2dd9cf1257c78974.jpg"
+     }
+    },
+    {
+     "name": "CSVP4_Rocket_Body",
+     "url": "models/CSVP4/CSVP4_Rocket_Body.glb",
+     "loc": [
+      -129.17485,
+      0.0,
+      100.05126
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
+     }
+    },
+    {
+     "name": "CSVP4_Rocket_Supporting_03",
+     "url": "models/CSVP4/CSVP4_Rocket_Supporting_03.glb",
+     "loc": [
+      -229.917,
+      -54.2333,
+      102.168
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
+     }
+    },
+    {
+     "name": "CSVP4_Rocket_Supporting_04",
+     "url": "models/CSVP4/CSVP4_Rocket_Supporting_04.glb",
+     "loc": [
+      -229.917,
+      54.2328,
+      102.168
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
+     }
+    },
+    {
+     "name": "CSVP4_Rocket_Supporting_05",
+     "url": "models/CSVP4/CSVP4_Rocket_Supporting_05.glb",
+     "loc": [
+      -129.17485,
+      -54.0,
+      60.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
+     }
+    },
+    {
+     "name": "CSVP4_Rocket_Supporting_06",
+     "url": "models/CSVP4/CSVP4_Rocket_Supporting_06.glb",
+     "loc": [
+      -129.17485,
+      54.0,
+      60.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
+     }
+    },
+    {
+     "name": "CSVP4_Rocket_Supporting_07",
+     "url": "models/CSVP4/CSVP4_Rocket_Supporting_07.glb",
+     "loc": [
+      -129.17485,
+      0.0,
+      80.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
+     }
+    },
+    {
+     "name": "CSVP4_Rocket_Supporting_08",
+     "url": "models/CSVP4/CSVP4_Rocket_Supporting_08.glb",
+     "loc": [
+      -129.17485,
+      0.0,
+      80.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
+     }
+    },
+    {
+     "name": "Rocket_Weapon_Body_3P",
+     "url": "models/CSVP4/Rocket_Weapon_Body_3P.glb",
+     "loc": [
+      -166.30074,
+      0.0,
+      100.35572
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
+     }
+    },
+    {
+     "name": "Rocket_Weapon_Bar_3P",
+     "url": "models/CSVP4/Rocket_Weapon_Bar_3P.glb",
+     "loc": [
+      6.96372,
+      0.0,
+      40.59397
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
      }
     }
    ],
@@ -9660,7 +10770,52 @@
     ]
    },
    "parts": [],
-   "hitBoxes": []
+   "hitBoxes": [],
+   "modelVariants": [
+    {
+     "key": "assault",
+     "label": "突击型",
+     "parts": [
+      "CSVP4_Body_01",
+      "CSVP4_Base",
+      "CSVP4_Gatlin_A_02_3P",
+      "CSVP4_Gatlin_A_02_3P_Body",
+      "CSVP4_Gatlin_Base01"
+     ]
+    },
+    {
+     "key": "mortar",
+     "label": "迫击炮型",
+     "parts": [
+      "CSVP4_Body_01",
+      "CSVP4_Base",
+      "CSVP4_Body_02",
+      "CSVP4_Supporting_01",
+      "CSVP4_Supporting_02",
+      "CSVP4_Supporting_03",
+      "CSVP4_Supporting_04",
+      "CSVP4_Weapon_01_3P_A",
+      "CSVP4_Weapon1_Body_01_3P"
+     ]
+    },
+    {
+     "key": "rocket",
+     "label": "火箭炮型",
+     "parts": [
+      "CSVP4_Body_01",
+      "CSVP4_Base",
+      "CSVP4_Rocket_Body",
+      "CSVP4_Rocket_Supporting_03",
+      "CSVP4_Rocket_Supporting_04",
+      "CSVP4_Rocket_Supporting_05",
+      "CSVP4_Rocket_Supporting_06",
+      "CSVP4_Rocket_Supporting_07",
+      "CSVP4_Rocket_Supporting_08",
+      "Rocket_Weapon_Body_3P",
+      "Rocket_Weapon_Bar_3P"
+     ]
+    }
+   ]
   },
   {
    "id": 1101010,
@@ -9687,7 +10842,6 @@
    "folder": "TankM1",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -9724,7 +10878,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       -100.21546,
       0.0,
@@ -9761,7 +10914,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       54.78454000000001,
       0.0,
@@ -9797,7 +10949,6 @@
      }
     },
     {
-     "role": "wheelset",
      "loc": [
       0.0,
       0.0,
@@ -11002,7 +12153,6 @@
    "folder": "AAV7",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -11039,7 +12189,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       221.78957,
       98.419014,
@@ -11075,7 +12224,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -11112,7 +12260,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       515.22766,
       -0.000196,
@@ -11148,7 +12295,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       223.01466729999999,
       -120.042112,
@@ -11184,7 +12330,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       260.175503,
       98.419014,
@@ -11220,7 +12365,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       -199.28987,
       -99.13555,
@@ -11256,7 +12400,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       77.84354,
       -161.67511,
@@ -11292,7 +12435,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       77.84354,
       161.67511,
@@ -11328,7 +12470,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -240.0664,
       -132.21417,
@@ -11364,7 +12505,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       -240.06625,
       132.21542,
@@ -11400,7 +12540,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       332.8154,
       -132.21443,
@@ -11436,7 +12575,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       332.81555,
       132.21516,
@@ -11472,7 +12610,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       -199.28987,
       -99.13555,
@@ -12891,7 +14028,6 @@
    "folder": "ORV",
    "modelParts": [
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -12930,7 +14066,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -134.83318,
       -84.69947,
@@ -12966,7 +14101,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -134.83318,
       84.660484,
@@ -13002,7 +14136,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -57.0,
       -2.0,
@@ -13038,7 +14171,6 @@
      }
     },
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -13071,6 +14203,216 @@
      ],
      "materials": {
       "MI_ORV_01": "models/ORV/tex/T_VMGen_BaseColorMap_06fac8239102f2e90aff644a62ed657b.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_default_gun",
+     "url": "models/Weapons/LightMachineGun_Bar_Ani_3P.glb",
+     "loc": [
+      51.0,
+      0.0,
+      327.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000009,
+     "role": "gun",
+     "materials": {
+      "LightMachineGun": "models/Weapons/tex/T_VMGen_BaseColorMap_4c610bd9bcd61c2cc9d8938d1b4caa53.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_default_root",
+     "url": "models/Weapons/Module_Weaponpedestal_3P.glb",
+     "loc": [
+      55.0,
+      0.0,
+      264.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000009,
+     "role": "root",
+     "materials": {
+      "Weaponpedestal": "models/Weapons/tex/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_hmg_gun",
+     "url": "models/Weapons/Carrier_Weapon_Bar_Ani_3P.glb",
+     "loc": [
+      51.0,
+      0.0,
+      327.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000001,
+     "role": "gun",
+     "materials": {
+      "Carrier_Weapon_Turret01": "models/Weapons/tex/T_VMGen_BaseColorMap_271894497f33fb3a9f3dd73c6c54dc6f.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_hmg_root",
+     "url": "models/Weapons/Carrier_Weapon_Body_3P.glb",
+     "loc": [
+      55.0,
+      0.0,
+      264.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000001,
+     "role": "root",
+     "materials": {
+      "Carrier_Weapon_Turret01": "models/Weapons/tex/T_VMGen_BaseColorMap_271894497f33fb3a9f3dd73c6c54dc6f.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_40mm_gun",
+     "url": "models/Weapons/40mmHowitzer_Bar_Ani_3P.glb",
+     "loc": [
+      51.0,
+      0.0,
+      327.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000010,
+     "role": "gun",
+     "materials": {
+      "Appearance_Base": "models/Weapons/tex/T_VMGen_BaseColorMap_81bd8b39a16f58b340a005cb801cf4a0.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_40mm_root",
+     "url": "models/Weapons/Module_Weaponpedestal_3P.glb",
+     "loc": [
+      55.0,
+      0.0,
+      264.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000010,
+     "role": "root",
+     "materials": {
+      "Weaponpedestal": "models/Weapons/tex/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_shotgun_gun",
+     "url": "models/Weapons/20mmshotgun_01_Bar_Anim_3P.glb",
+     "loc": [
+      51.0,
+      0.0,
+      327.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000045,
+     "role": "gun",
+     "materials": {
+      "20mmshotgun": "models/Weapons/tex/T_VMGen_BaseColorMap_47d5cff2e97c3fe8168564138d7189b2.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_shotgun_root",
+     "url": "models/Weapons/20mmshotgun_02_Body_3P.glb",
+     "loc": [
+      55.0,
+      0.0,
+      264.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000045,
+     "role": "root",
+     "materials": {
+      "20mmshotgun": "models/Weapons/tex/T_VMGen_BaseColorMap_47d5cff2e97c3fe8168564138d7189b2.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_aa_gun",
+     "url": "models/Weapons/20mmaagun_01_Bar_Anim_3P.glb",
+     "loc": [
+      51.0,
+      0.0,
+      327.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000046,
+     "role": "gun",
+     "materials": {
+      "20mmaagun": "models/Weapons/tex/T_VMGen_BaseColorMap_7d5cf75195008be6c5fae0f1f0867802.jpg"
+     }
+    },
+    {
+     "name": "orvslot5_aa_root",
+     "url": "models/Weapons/20mmaagun_02_body_3P.glb",
+     "loc": [
+      55.0,
+      0.0,
+      264.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 5,
+     "weaponId": 18120000046,
+     "role": "root",
+     "materials": {
+      "20mmaagun": "models/Weapons/tex/T_VMGen_BaseColorMap_7d5cf75195008be6c5fae0f1f0867802.jpg"
      }
     }
    ],
@@ -13333,7 +14675,61 @@
     ]
    },
    "parts": [],
-   "hitBoxes": []
+   "hitBoxes": [],
+   "weaponSlots": [
+    {
+     "id": 5,
+     "seat": "Point_Seat_02",
+     "label": "武器站",
+     "options": [
+      {
+       "weaponId": 18120000009,
+       "label": "轻机枪",
+       "default": true,
+       "parts": [
+        "orvslot5_default_gun",
+        "orvslot5_default_root"
+       ]
+      },
+      {
+       "weaponId": 18120000001,
+       "label": "重机枪",
+       "default": false,
+       "parts": [
+        "orvslot5_hmg_gun",
+        "orvslot5_hmg_root"
+       ]
+      },
+      {
+       "weaponId": 18120000010,
+       "label": "40mm榴弹发射器",
+       "default": false,
+       "parts": [
+        "orvslot5_40mm_gun",
+        "orvslot5_40mm_root"
+       ]
+      },
+      {
+       "weaponId": 18120000045,
+       "label": "20mm霰弹",
+       "default": false,
+       "parts": [
+        "orvslot5_shotgun_gun",
+        "orvslot5_shotgun_root"
+       ]
+      },
+      {
+       "weaponId": 18120000046,
+       "label": "20mm防空炮",
+       "default": false,
+       "parts": [
+        "orvslot5_aa_gun",
+        "orvslot5_aa_root"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": 1103007,
@@ -13360,7 +14756,6 @@
    "folder": "ATV",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -13397,7 +14792,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       51.22278,
       0.0,
@@ -13434,7 +14828,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -13736,7 +15129,6 @@
    "folder": "LSOV",
    "modelParts": [
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -13774,7 +15166,6 @@
      }
     },
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -13807,6 +15198,44 @@
      ],
      "materials": {
       "MI_LSOV_01": "models/LSOV/tex/T_VMGen_BaseColorMap_d880b98444f963a8183b9e11ef456896.jpg"
+     }
+    },
+    {
+     "name": "LSOV_Inside_01_3P",
+     "url": "models/Weapons/LSOV_Inside_01_3P.glb",
+     "loc": [
+      0,
+      0,
+      0
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "MI_LSOV_02": "models/Weapons/tex/T_VMGen_BaseColorMap_decacea4de47fe0f5d85c971793ccf2c.jpg",
+      "MI_LSOV_inside_HUD": "models/Weapons/tex/T_VMGen_BaseColorMap_1fed0118f39175213c4ae18570871b57.jpg"
+     }
+    },
+    {
+     "name": "LSOV_Steering_Wheel_01_3P",
+     "url": "models/Weapons/LSOV_Steering_Wheel_01_3P.glb",
+     "loc": [
+      77.24677,
+      -66.955826,
+      154.08894
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "MI_LSOV_02": "models/Weapons/tex/T_VMGen_BaseColorMap_decacea4de47fe0f5d85c971793ccf2c.jpg",
+      "MI_LSOV_inside_HUD": "models/Weapons/tex/T_VMGen_BaseColorMap_1fed0118f39175213c4ae18570871b57.jpg"
      }
     }
    ],
@@ -14172,7 +15601,6 @@
    "folder": "AgainstBoat",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -14211,7 +15639,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       278.67563,
       3.0517578e-05,
@@ -14247,7 +15674,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       170.0,
       0.0,
@@ -14283,7 +15709,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       170.0,
       0.0,
@@ -14473,7 +15898,6 @@
    "folder": "MotorBoat",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -14510,7 +15934,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -14701,7 +16124,6 @@
    "folder": "AgainstBoat",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -14740,7 +16162,6 @@
      }
     },
     {
-     "role": "turret",
      "loc": [
       278.67563,
       3.0517578e-05,
@@ -14776,7 +16197,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -58.0,
       0.0,
@@ -14809,10 +16229,12 @@
      ],
      "materials": {
       "TOWATMissile": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_0451bb99964c3a3821be569920c2f700.jpg"
-     }
+     },
+     "slotId": 2,
+     "weaponId": 18120000068,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       -45.0,
       0.0,
@@ -14845,10 +16267,12 @@
      ],
      "materials": {
       "TOWATMissile": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_0451bb99964c3a3821be569920c2f700.jpg"
-     }
+     },
+     "slotId": 2,
+     "weaponId": 18120000068,
+     "role": "root"
     },
     {
-     "role": "turret",
      "loc": [
       666.71545,
       1.0000628,
@@ -14881,6 +16305,94 @@
      ],
      "materials": {
       "carrier_boat_RCB90_001": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_1f3d75874467be715b295b622b2a7392.jpg"
+     }
+    },
+    {
+     "name": "slot2_18120000046_20mmaagun_01_Bar_Anim_3P",
+     "url": "models/Weapons/20mmaagun_01_Bar_Anim_3P.glb",
+     "loc": [
+      -58.0,
+      0.0,
+      359.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000046,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "20mmaagun": "models/Weapons/tex/T_VMGen_BaseColorMap_7d5cf75195008be6c5fae0f1f0867802.jpg"
+     }
+    },
+    {
+     "name": "slot2_18120000046_20mmaagun_02_body_3P",
+     "url": "models/Weapons/20mmaagun_02_body_3P.glb",
+     "loc": [
+      -45.0,
+      0.0,
+      295.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000046,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "20mmaagun": "models/Weapons/tex/T_VMGen_BaseColorMap_7d5cf75195008be6c5fae0f1f0867802.jpg"
+     }
+    },
+    {
+     "name": "slot2_18120000069_TVMissileStation_Anim_3P",
+     "url": "models/Weapons/TVMissileStation_Anim_3P.glb",
+     "loc": [
+      -58.0,
+      0.0,
+      359.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000069,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_TVMissileStation": "models/Weapons/tex/T_VMGen_BaseColorMap_b08ee1b006c4dc509eb4e9bef4e2c998.jpg"
+     }
+    },
+    {
+     "name": "slot2_18120000069_TVMissileStation_Body01_3P",
+     "url": "models/Weapons/TVMissileStation_Body01_3P.glb",
+     "loc": [
+      -45.0,
+      0.0,
+      295.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000069,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_TVMissileStation": "models/Weapons/tex/T_VMGen_BaseColorMap_b08ee1b006c4dc509eb4e9bef4e2c998.jpg"
      }
     }
    ],
@@ -15011,7 +16523,43 @@
     ]
    },
    "parts": [],
-   "hitBoxes": []
+   "hitBoxes": [],
+   "weaponSlots": [
+    {
+     "id": 2,
+     "seat": "Point_Seat_01",
+     "label": "驾驶位副武器2",
+     "options": [
+      {
+       "weaponId": 18120000068,
+       "label": "线控导弹",
+       "default": true,
+       "parts": [
+        "TOWATMissile_03_Bar_Anim_3P",
+        "TOWATMissile_02_Body_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000046,
+       "label": "20mm防空炮",
+       "default": false,
+       "parts": [
+        "slot2_18120000046_20mmaagun_01_Bar_Anim_3P",
+        "slot2_18120000046_20mmaagun_02_body_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000069,
+       "label": "电视导弹",
+       "default": false,
+       "parts": [
+        "slot2_18120000069_TVMissileStation_Anim_3P",
+        "slot2_18120000069_TVMissileStation_Body01_3P"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": 1301002,
@@ -15038,7 +16586,6 @@
    "folder": "AH_64E",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -15075,7 +16622,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       -941.0,
       -39.0,
@@ -15111,7 +16657,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -29.720001,
       -161.85,
@@ -15145,10 +16690,12 @@
      "materials": {
       "MI_AH-64E_weapon2": "models/AH_64E/tex/T_VMGen_BaseColorMap_fd5ff617829e71aca85f8a1b754ae6c6.jpg",
       "MI_AH-64E_missile": "models/AH_64E/tex/T_VMGen_BaseColorMap_6eb299ecc3153ad4bba910b56791f5a9.jpg"
-     }
+     },
+     "slotId": 2,
+     "weaponId": 18120000019,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       -29.720001,
       161.85,
@@ -15185,7 +16732,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       -0.9999695,
       0.0,
@@ -15221,7 +16767,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -88.72,
       -241.85,
@@ -15254,10 +16799,12 @@
      ],
      "materials": {
       "MI_AH-64E_weapon2": "models/AH_64E/tex/T_VMGen_BaseColorMap_fd5ff617829e71aca85f8a1b754ae6c6.jpg"
-     }
+     },
+     "slotId": 1,
+     "weaponId": 18120000017,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       -88.72,
       241.85,
@@ -15293,7 +16840,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       244.78052,
       0.0,
@@ -15329,7 +16875,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       244.78052,
       0.0,
@@ -15362,6 +16907,94 @@
      ],
      "materials": {
       "MI_AH-64E_weapon1": "models/AH_64E/tex/T_VMGen_BaseColorMap_db8d5fbd2a6bf7defc6c75cb424bed2e.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000027_RocketLauncher_3P",
+     "url": "models/Weapons/RocketLauncher_3P.glb",
+     "loc": [
+      -88.72,
+      -241.85,
+      116.240005
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000027,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "RocketLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_81aeb0db7f2486e71beae6c2fbd1b4a0.jpg"
+     }
+    },
+    {
+     "name": "slot1_18120000028_AH_64E_Rocket_03_3P",
+     "url": "models/Weapons/AH_64E_Rocket_03_3P.glb",
+     "loc": [
+      -88.72,
+      -241.85,
+      116.240005
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000028,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "LittleBird_weapon2": "models/Weapons/tex/T_VMGen_BaseColorMap_b46457cbba6391a88146285d87e4bdd9.jpg"
+     }
+    },
+    {
+     "name": "slot2_18120000038_AAmissile_3P",
+     "url": "models/Weapons/AAmissile_3P.glb",
+     "loc": [
+      -29.720001,
+      -161.85,
+      107.240005
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000038,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "AAmissile": "models/Weapons/tex/T_VMGen_BaseColorMap_6798b1899bc5f1c46087189ddaf5f241.jpg"
+     }
+    },
+    {
+     "name": "slot2_18120000070_AH_64E_Rocket05_3P",
+     "url": "models/Weapons/AH_64E_Rocket05_3P.glb",
+     "loc": [
+      -29.720001,
+      -161.85,
+      107.240005
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000070,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_HelicopterTOW": "models/Weapons/tex/T_VMGen_BaseColorMap_cd9c9c5d32851fa7cc3a45943566e15f.jpg"
      }
     }
    ],
@@ -15606,7 +17239,71 @@
     ]
    },
    "parts": [],
-   "hitBoxes": []
+   "hitBoxes": [],
+   "weaponSlots": [
+    {
+     "id": 1,
+     "seat": "Point_Seat_01",
+     "label": "驾驶位主武器1",
+     "options": [
+      {
+       "weaponId": 18120000017,
+       "label": "反步兵火箭弹",
+       "default": true,
+       "parts": [
+        "AH_64E_Rocket_Body_02_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000027,
+       "label": "智能火箭弹",
+       "default": false,
+       "parts": [
+        "slot1_18120000027_RocketLauncher_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000028,
+       "label": "反载具火箭弹",
+       "default": false,
+       "parts": [
+        "slot1_18120000028_AH_64E_Rocket_03_3P"
+       ]
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "seat": "Point_Seat_01",
+     "label": "驾驶位副武器1",
+     "options": [
+      {
+       "weaponId": 18120000019,
+       "label": "空对地导弹",
+       "default": true,
+       "parts": [
+        "AH_64E_Rocket_Body_01_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000038,
+       "label": "空对空导弹",
+       "default": false,
+       "parts": [
+        "slot2_18120000038_AAmissile_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000070,
+       "label": "线控导弹",
+       "default": false,
+       "parts": [
+        "slot2_18120000070_AH_64E_Rocket05_3P"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": 1301005,
@@ -15633,7 +17330,6 @@
    "folder": "LittleBird",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -15670,7 +17366,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       -429.0,
       -15.4790535,
@@ -15706,7 +17401,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       50.0,
       153.0,
@@ -15739,10 +17433,12 @@
      ],
      "materials": {
       "LittleBird_weapon2": "models/LittleBird/tex/T_VMGen_BaseColorMap_b46457cbba6391a88146285d87e4bdd9.jpg"
-     }
+     },
+     "slotId": 2,
+     "weaponId": 18120000043,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       50.0,
       -153.0,
@@ -15778,7 +17474,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       40.0,
       0.0,
@@ -15814,7 +17509,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       57.28,
       0.0,
@@ -15848,10 +17542,12 @@
      "materials": {
       "LittleBird_weapon3": "models/LittleBird/tex/T_VMGen_BaseColorMap_1af540f41e0edb900037696489262e49.jpg",
       "LittleBird_01": "models/LittleBird/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
-     }
+     },
+     "slotId": 1,
+     "weaponId": 18120000041,
+     "role": "gun"
     },
     {
-     "role": "other",
      "loc": [
       57.28,
       0.0,
@@ -15885,7 +17581,126 @@
      "materials": {
       "LittleBird_weapon3": "models/LittleBird/tex/T_VMGen_BaseColorMap_1af540f41e0edb900037696489262e49.jpg",
       "LittleBird_01": "models/LittleBird/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
+     },
+     "slotId": 1,
+     "weaponId": 18120000041,
+     "role": "gun"
+    },
+    {
+     "name": "slot1_18120000042_LittleBird_Weapon04_3P",
+     "url": "models/Weapons/LittleBird_Weapon04_3P.glb",
+     "loc": [
+      57.28,
+      0.0,
+      175.24
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000042,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "LittleBird_weapon4": "models/Weapons/tex/T_VMGen_BaseColorMap_c500311b6d0c60277a1443707889cf0b.jpg",
+      "LittleBird_01": "models/Weapons/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
      }
+    },
+    {
+     "name": "slot2_18120000044_LittleBird_Weapon01_3P",
+     "url": "models/Weapons/LittleBird_Weapon01_3P.glb",
+     "loc": [
+      50.0,
+      153.0,
+      177.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000044,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "LittleBird_weapon1": "models/Weapons/tex/T_VMGen_BaseColorMap_8bbd319e250eed525a20b021ce2391bb.jpg",
+      "MI_AH-64E_missile": "models/Weapons/tex/T_VMGen_BaseColorMap_6eb299ecc3153ad4bba910b56791f5a9.jpg"
+     }
+    },
+    {
+     "name": "LittleBird_Scanning_Body_01_3P",
+     "url": "models/Weapons/LittleBird_Scanning_Body_01_3P.glb",
+     "loc": [
+      209.22945,
+      0.0,
+      177.44376
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "LittleBird_01": "models/Weapons/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
+     }
+    },
+    {
+     "name": "LittleBird_Scanning_Body_02_3P",
+     "url": "models/Weapons/LittleBird_Scanning_Body_02_3P.glb",
+     "loc": [
+      209.22945,
+      0.0,
+      153.44376
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "LittleBird_01": "models/Weapons/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
+     }
+    },
+    {
+     "name": "LittleBird_1P",
+     "url": "models/Weapons/LittleBird_1P.glb",
+     "loc": [
+      143.37671,
+      0.0,
+      142.46155
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "LittleBird_inside_01": "models/Weapons/tex/T_VMGen_BaseColorMap_678fb55cf1eae26dc2e708ae8e2016ea.jpg",
+      "LittleBird_inside_02": "models/Weapons/tex/T_VMGen_BaseColorMap_1b86fd260cd36118fb1e13565f8ef28e.jpg",
+      "LittleBird_01_glass": "models/Weapons/tex/T_VMGen_BaseColorMap_b8a892e9cd188a861d00501212adfd59.jpg"
+     },
+     "role": "body"
+    },
+    {
+     "name": "LittleBird_Mast",
+     "primitive": "cylinder",
+     "radius": 0.05,
+     "height": 0.8,
+     "loc": [
+      40.0,
+      0.0,
+      310.0
+     ],
+     "role": "body",
+     "color": 4937059
     }
    ],
    "modelWheels": [],
@@ -16092,7 +17907,56 @@
     ]
    },
    "parts": [],
-   "hitBoxes": []
+   "hitBoxes": [],
+   "weaponSlots": [
+    {
+     "id": 1,
+     "seat": "Point_Seat_01",
+     "label": "驾驶位主武器1",
+     "options": [
+      {
+       "weaponId": 18120000041,
+       "label": "7.62mm双联速射机枪",
+       "default": true,
+       "parts": [
+        "LittleBird_Weapon03_3P",
+        "LittleBird_Weapon03R_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000042,
+       "label": "20mm双联机炮",
+       "default": false,
+       "parts": [
+        "slot1_18120000042_LittleBird_Weapon04_3P"
+       ]
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "seat": "Point_Seat_01",
+     "label": "驾驶位副武器1",
+     "options": [
+      {
+       "weaponId": 18120000043,
+       "label": "反步兵火箭弹",
+       "default": true,
+       "parts": [
+        "LittleBird_weapon02_3P"
+       ]
+      },
+      {
+       "weaponId": 18120000044,
+       "label": "空对地导弹",
+       "default": false,
+       "parts": [
+        "slot2_18120000044_LittleBird_Weapon01_3P"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": 1301007,
@@ -16119,7 +17983,6 @@
    "folder": "F35N",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -16156,7 +18019,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -16194,7 +18056,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       489.36545,
       0.0,
@@ -16232,7 +18093,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       0.0,
       0.0,
@@ -16268,7 +18128,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       0.0,
       0.0,
@@ -16304,7 +18163,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       0.0,
       0.0,
@@ -16340,7 +18198,6 @@
      }
     },
     {
-     "role": "wheel",
      "loc": [
       0.0,
       0.0,
@@ -16376,7 +18233,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -129.0,
       312.0,
@@ -16412,7 +18268,6 @@
      }
     },
     {
-     "role": "other",
      "loc": [
       -129.0,
       -312.0,
@@ -17040,7 +18895,6 @@
    "folder": "Tiltrotor",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -17078,7 +18932,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -17116,7 +18969,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -17152,7 +19004,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -17188,7 +19039,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -17224,7 +19074,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       381.0,
       -154.0,
@@ -17260,7 +19109,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       381.0,
       154.0,
@@ -17296,7 +19144,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       586.0,
       0.0,
@@ -17329,10 +19176,12 @@
      ],
      "materials": {
       "MI_Tiltrotor_02": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f162d38e6e1dbbd918bb312e942682fd.jpg"
-     }
+     },
+     "slotId": 13,
+     "weaponId": 18120000078,
+     "role": "gun"
     },
     {
-     "role": "rotor",
      "loc": [
       381.0,
       -154.0,
@@ -17368,7 +19217,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       381.0,
       154.0,
@@ -17404,7 +19252,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       586.0,
       0.0,
@@ -17437,6 +19284,53 @@
      ],
      "materials": {
       "MI_Tiltrotor_02": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f162d38e6e1dbbd918bb312e942682fd.jpg"
+     },
+     "slotId": 13,
+     "weaponId": 18120000078,
+     "role": "root"
+    },
+    {
+     "name": "slot13_18120000085_Tiltrotor_weappon3_Bar",
+     "url": "models/Weapons/Tiltrotor_weappon3_Bar.glb",
+     "loc": [
+      586.0,
+      0.0,
+      78.22407
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 13,
+     "weaponId": 18120000085,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_50mmCannon": "models/Weapons/tex/T_VMGen_BaseColorMap_49c9d21b5afcaa668cbd56e10232bc12.jpg"
+     }
+    },
+    {
+     "name": "slot13_18120000085_Tiltrotor_weappon3_Body_02",
+     "url": "models/Weapons/Tiltrotor_weappon3_Body_02.glb",
+     "loc": [
+      586.0,
+      0.0,
+      106.22407
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 13,
+     "weaponId": 18120000085,
+     "role": "root",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_50mmCannon": "models/Weapons/tex/T_VMGen_BaseColorMap_49c9d21b5afcaa668cbd56e10232bc12.jpg"
      }
     }
    ],
@@ -18024,7 +19918,34 @@
     ]
    },
    "parts": [],
-   "hitBoxes": []
+   "hitBoxes": [],
+   "weaponSlots": [
+    {
+     "id": 13,
+     "seat": "Point_Seat_02",
+     "label": "驾驶位主武器1",
+     "options": [
+      {
+       "weaponId": 18120000078,
+       "label": "30mm机炮",
+       "default": true,
+       "parts": [
+        "Tiltrotor_weappon_3P_01_Bar",
+        "Tiltrotor_weappon_3P_01_Body"
+       ]
+      },
+      {
+       "weaponId": 18120000085,
+       "label": "50mm机炮",
+       "default": false,
+       "parts": [
+        "slot13_18120000085_Tiltrotor_weappon3_Bar",
+        "slot13_18120000085_Tiltrotor_weappon3_Body_02"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "id": 1301009,
@@ -18051,7 +19972,6 @@
    "folder": "Heli_Blackhawk2035_02",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -18092,7 +20012,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       -941.0,
       -39.0,
@@ -18128,7 +20047,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -18164,7 +20082,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -18200,7 +20117,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       235.95486,
       0.0,
@@ -18236,7 +20152,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       235.95486,
       0.0,
@@ -18465,7 +20380,6 @@
    "folder": "Tiltrotor",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -18503,7 +20417,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -18541,7 +20454,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -18577,7 +20489,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -18613,7 +20524,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       0.0,
       0.0,
@@ -18649,7 +20559,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       381.0,
       -154.0,
@@ -18685,7 +20594,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       381.0,
       154.0,
@@ -18721,7 +20629,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       586.0,
       0.0,
@@ -18757,7 +20664,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       381.0,
       -154.0,
@@ -18793,7 +20699,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       381.0,
       154.0,
@@ -18829,7 +20734,6 @@
      }
     },
     {
-     "role": "rotor",
      "loc": [
       586.0,
       0.0,
@@ -19472,7 +21376,6 @@
    "folder": "Humvee",
    "modelParts": [
     {
-     "role": "body",
      "loc": [
       0.0,
       0.0,
@@ -19511,7 +21414,6 @@
      }
     },
     {
-     "role": "gun",
      "loc": [
       30.0,
       0.0,
@@ -19901,6 +21803,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 10.0
    }
   },
   {
@@ -20061,6 +21967,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 12.0
    }
   },
   {
@@ -20221,6 +22131,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 7.0
    }
   },
   {
@@ -20381,6 +22295,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 7.0
    }
   },
   {
@@ -20541,6 +22459,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 7.0
    }
   },
   {
@@ -20701,6 +22623,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 20.0
    }
   },
   {
@@ -20861,6 +22787,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 10.0
    }
   },
   {
@@ -21021,6 +22951,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 5,
+    "interval": 7.0
    }
   },
   {
@@ -21181,6 +23115,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 15.0
    }
   },
   {
@@ -21341,6 +23279,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 15.0
    }
   },
   {
@@ -21501,6 +23443,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 15.0
    }
   },
   {
@@ -21661,6 +23607,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 15.0
    }
   },
   {
@@ -21821,6 +23771,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 16.0
    }
   },
   {
@@ -21981,6 +23935,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 15.0
    }
   },
   {
@@ -22141,6 +24099,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 10.0
    }
   },
   {
@@ -22301,6 +24263,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 10.0
    }
   },
   {
@@ -22461,6 +24427,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 15.0
    }
   },
   {
@@ -22621,6 +24591,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 12.0
    }
   },
   {
@@ -22771,6 +24745,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 5,
+    "interval": 7.0
    }
   },
   {
@@ -22940,6 +24918,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 4.0
    }
   },
   {
@@ -23100,6 +25082,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 60.0
    }
   },
   {
@@ -23260,6 +25246,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 2,
+    "interval": 60.0
    }
   },
   {
@@ -23420,13 +25410,17 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 5,
+    "interval": 8.0
    }
   },
   {
    "weaponId": 18120000086,
    "name": "120mm迫击炮",
    "source": "官方道具表",
-   "vehicle": "LSV两栖全地形车-突击型",
+   "vehicle": "LSV两栖全地形车",
    "entryName": "猫猫车迫击炮",
    "personDamage": 0.0,
    "base": 250.0,
@@ -23589,6 +25583,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 8.5
    }
   },
   {
@@ -23758,6 +25756,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 1.5
    }
   },
   {
@@ -23918,6 +25920,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 15.0
    }
   },
   {
@@ -24078,6 +26084,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 5,
+    "interval": 9.0
    }
   },
   {
@@ -24238,6 +26248,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 5,
+    "interval": 7.0
    }
   },
   {
@@ -24407,6 +26421,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 8,
+    "interval": 4.8
    }
   },
   {
@@ -24567,6 +26585,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 4,
+    "interval": 15.0
    }
   },
   {
@@ -24736,6 +26758,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 4,
+    "interval": 6.0
    }
   },
   {
@@ -24896,6 +26922,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 4,
+    "interval": 6.0
    }
   },
   {
@@ -25056,6 +27086,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 10,
+    "interval": 2.0
    }
   },
   {
@@ -25216,6 +27250,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 10,
+    "interval": 2.0
    }
   },
   {
@@ -25376,6 +27414,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 10,
+    "interval": 2.2
    }
   },
   {
@@ -25536,6 +27578,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 12,
+    "interval": 2.0
    }
   },
   {
@@ -25696,6 +27742,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 16,
+    "interval": 1.8
    }
   },
   {
@@ -25856,6 +27906,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 4,
+    "interval": 2.0
    }
   },
   {
@@ -26016,6 +28070,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 8,
+    "interval": 2.7
    }
   },
   {
@@ -26185,6 +28243,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.54,
+    "coolPerSec": 28.5,
+    "overheatSeconds": 3.0,
+    "capacity": 100,
+    "maxShots": 64
    }
   },
   {
@@ -26354,6 +28419,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 12,
+    "interval": 1.7
    }
   },
   {
@@ -26523,6 +28592,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 4.0,
+    "coolPerSec": 40.0,
+    "overheatSeconds": 3.0,
+    "capacity": 100,
+    "maxShots": 25
    }
   },
   {
@@ -26692,6 +28768,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 12,
+    "interval": 1.7
    }
   },
   {
@@ -26861,6 +28941,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 12,
+    "interval": 1.7
    }
   },
   {
@@ -27045,6 +29129,13 @@
       }
      ]
     }
+   },
+   "heat": {
+    "perShot": 3.5,
+    "coolPerSec": 25.0,
+    "overheatSeconds": 4.0,
+    "capacity": 100,
+    "maxShots": 28
    }
   },
   {
@@ -27214,6 +29305,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 12,
+    "interval": 2.0
    }
   },
   {
@@ -27383,6 +29478,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 7.0,
+    "coolPerSec": 20.0,
+    "overheatSeconds": 5.0,
+    "capacity": 100,
+    "maxShots": 14
    }
   },
   {
@@ -27552,6 +29654,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 7.0,
+    "coolPerSec": 20.0,
+    "overheatSeconds": 5.0,
+    "capacity": 100,
+    "maxShots": 14
    }
   },
   {
@@ -27721,6 +29830,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.2,
+    "coolPerSec": 40.0,
+    "overheatSeconds": 3.0,
+    "capacity": 100,
+    "maxShots": 83
    }
   },
   {
@@ -27890,6 +30006,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.3,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.5,
+    "capacity": 100,
+    "maxShots": 76
    }
   },
   {
@@ -28008,6 +30131,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.5,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 2.9,
+    "capacity": 100,
+    "maxShots": 66
    }
   },
   {
@@ -28126,6 +30256,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.5,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 2.9,
+    "capacity": 100,
+    "maxShots": 66
    }
   },
   {
@@ -28244,6 +30381,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 2.4,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.0,
+    "capacity": 100,
+    "maxShots": 41
    }
   },
   {
@@ -28362,6 +30506,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.5,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 2.9,
+    "capacity": 100,
+    "maxShots": 66
    }
   },
   {
@@ -28480,6 +30631,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 2.4,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.0,
+    "capacity": 100,
+    "maxShots": 41
    }
   },
   {
@@ -28649,6 +30807,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.3,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.5,
+    "capacity": 100,
+    "maxShots": 76
    }
   },
   {
@@ -28809,13 +30974,17 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 10,
+    "interval": 2.7
    }
   },
   {
    "weaponId": 18120000090,
    "name": "转管机枪 ×4",
    "source": "官方道具表",
-   "vehicle": "LSV两栖全地形车-突击型",
+   "vehicle": "LSV两栖全地形车",
    "entryName": "山猫武器站-转管机枪右",
    "personDamage": 30.0,
    "base": 20.0,
@@ -28978,13 +31147,20 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.3,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.5,
+    "capacity": 100,
+    "maxShots": 76
    }
   },
   {
    "weaponId": 18120000103,
    "name": "107mm火箭炮 ×5",
    "source": "官方道具表",
-   "vehicle": "LSV两栖全地形车-突击型",
+   "vehicle": "LSV两栖全地形车",
    "entryName": "山猫火箭炮2",
    "personDamage": 10.0,
    "base": 20.0,
@@ -29153,6 +31329,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 7,
+    "interval": 10.0
    }
   },
   {
@@ -29313,6 +31493,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 4,
+    "interval": 1.5
    }
   },
   {
@@ -29482,6 +31666,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.3,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.5,
+    "capacity": 100,
+    "maxShots": 76
    }
   },
   {
@@ -29600,6 +31791,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 2.5,
+    "coolPerSec": 25.0,
+    "overheatSeconds": 4.0,
+    "capacity": 100,
+    "maxShots": 40
    }
   },
   {
@@ -29769,6 +31967,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 4.0,
+    "coolPerSec": 50.0,
+    "overheatSeconds": 2.0,
+    "capacity": 100,
+    "maxShots": 25
    }
   },
   {
@@ -29929,6 +32134,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 16,
+    "interval": 2.5
    }
   },
   {
@@ -30047,6 +32256,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 2.4,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.0,
+    "capacity": 100,
+    "maxShots": 41
    }
   },
   {
@@ -30165,6 +32381,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.5,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 2.9,
+    "capacity": 100,
+    "maxShots": 66
    }
   },
   {
@@ -30325,6 +32548,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 16,
+    "interval": 2.7
    }
   },
   {
@@ -30494,6 +32721,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 3.3,
+    "coolPerSec": 20.0,
+    "overheatSeconds": 5.0,
+    "capacity": 100,
+    "maxShots": 30
    }
   },
   {
@@ -30670,6 +32904,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.3,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.5,
+    "capacity": 100,
+    "maxShots": 76
    }
   },
   {
@@ -30842,6 +33083,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 1.3,
+    "coolPerSec": 35.0,
+    "overheatSeconds": 3.5,
+    "capacity": 100,
+    "maxShots": 76
    }
   },
   {
@@ -30960,6 +33208,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 12,
+    "interval": 1.0
    }
   },
   {
@@ -31129,6 +33381,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 3.125,
+    "coolPerSec": 28.5,
+    "overheatSeconds": 3.0,
+    "capacity": 100,
+    "maxShots": 32
    }
   },
   {
@@ -31247,6 +33506,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 8,
+    "interval": 2.0
    }
   },
   {
@@ -31416,6 +33679,13 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "heat": {
+    "perShot": 0.8,
+    "coolPerSec": 40.0,
+    "overheatSeconds": 3.0,
+    "capacity": 100,
+    "maxShots": 125
    }
   },
   {
@@ -31585,6 +33855,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 8,
+    "interval": 1.0
    }
   },
   {
@@ -31754,13 +34028,17 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 8,
+    "interval": 1.0
    }
   },
   {
    "weaponId": 18120000096,
    "name": "榴弹发射器 ×4",
    "source": "官方道具表",
-   "vehicle": "LSV两栖全地形车-突击型",
+   "vehicle": "LSV两栖全地形车",
    "entryName": "武器站-榴弹发射器",
    "personDamage": 10.0,
    "base": 10.0,
@@ -31923,6 +34201,12 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "reload": {
+    "time": 5.0,
+    "emptyTime": 2.0,
+    "magazine": 8,
+    "mode": "Replace"
    }
   },
   {
@@ -32083,6 +34367,12 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "reload": {
+    "time": 4.0,
+    "emptyTime": 4.0,
+    "magazine": 4,
+    "mode": "Replace"
    }
   },
   {
@@ -32252,6 +34542,10 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 8,
+    "interval": 1.0
    }
   },
   {
@@ -32270,29 +34564,29 @@
    "clipAmmo": 8,
    "components": [],
    "damageByArmor": {
-    "Default": 0,
-    "Light": 0,
-    "LightMiddle": 0,
-    "Middle": 0,
-    "Heavy": 0,
-    "LittleBird": 0,
-    "FSV": 0,
-    "GTQ35": 0,
-    "AAV7": 0,
-    "MotorBoat": 0,
-    "CSV35": 0,
-    "LSV": 0,
-    "F35": 0,
-    "SOLHelicopter": 0,
-    "AgainstBoat_SOL": 0,
-    "MotorBoat_SOL": 0,
-    "Raid": 0,
-    "RaidTankBoss": 0,
-    "RebornModeArmoredCar": 0,
-    "SceneWeapon": 0,
-    "Mogadishu_Escort_Tank": 0,
-    "Mogadishu_Escort_AAV": 0,
-    "Mogadishu_BlackHawk": 0
+    "Default": 250.0,
+    "Light": 200.0,
+    "LightMiddle": 90.0,
+    "Middle": 20.0,
+    "Heavy": 15.0,
+    "LittleBird": 300.0,
+    "FSV": 25.0,
+    "GTQ35": 15.0,
+    "AAV7": 14.0,
+    "MotorBoat": 250.0,
+    "CSV35": 14.0,
+    "LSV": 90.0,
+    "F35": 10.0,
+    "SOLHelicopter": 0.0,
+    "AgainstBoat_SOL": 10.0,
+    "MotorBoat_SOL": 10.0,
+    "Raid": 10.0,
+    "RaidTankBoss": 15.0,
+    "RebornModeArmoredCar": 10.0,
+    "SceneWeapon": 15.0,
+    "Mogadishu_Escort_Tank": 10.0,
+    "Mogadishu_Escort_AAV": 10.0,
+    "Mogadishu_BlackHawk": 200.0
    },
    "mountCount": 1,
    "variants": [],
@@ -32319,7 +34613,15 @@
      "overrides": []
     }
    },
-   "effectNote": "燃烧 10/0.5 秒"
+   "effectNote": "燃烧 10/0.5 秒",
+   "reload": {
+    "time": 5.0,
+    "emptyTime": 5.0,
+    "magazine": 8,
+    "mode": "Replace"
+   },
+   "minBase": 10.0,
+   "armorGroupNote": "1982048（燃烧每跳 10）"
   },
   {
    "weaponId": 18120000012,
@@ -32437,16 +34739,20 @@
      "defaultFalloff": [],
      "overrides": []
     }
+   },
+   "ammo": {
+    "capacity": 1,
+    "interval": 1.5
    }
   },
   {
    "weaponId": 18120000094,
    "name": "喷火器 ×4",
    "source": "官方道具表",
-   "vehicle": "LSV两栖全地形车-突击型",
+   "vehicle": "LSV两栖全地形车",
    "entryName": "山猫驾驶位喷火器",
    "personDamage": null,
-   "base": 0,
+   "base": 6.0,
    "armorDamage": null,
    "armorGroup": "（无装甲修正/未配置）",
    "damageType": "Buff",
@@ -32455,29 +34761,29 @@
    "clipAmmo": 500,
    "components": [],
    "damageByArmor": {
-    "Default": 0,
-    "Light": 0,
-    "LightMiddle": 0,
-    "Middle": 0,
-    "Heavy": 0,
-    "LittleBird": 0,
-    "FSV": 0,
-    "GTQ35": 0,
-    "AAV7": 0,
-    "MotorBoat": 0,
-    "CSV35": 0,
-    "LSV": 0,
-    "F35": 0,
-    "SOLHelicopter": 0,
-    "AgainstBoat_SOL": 0,
-    "MotorBoat_SOL": 0,
-    "Raid": 0,
-    "RaidTankBoss": 0,
-    "RebornModeArmoredCar": 0,
-    "SceneWeapon": 0,
-    "Mogadishu_Escort_Tank": 0,
-    "Mogadishu_Escort_AAV": 0,
-    "Mogadishu_BlackHawk": 0
+    "Default": 6.0,
+    "Light": 6.0,
+    "LightMiddle": 6.0,
+    "Middle": 6.0,
+    "Heavy": 6.0,
+    "LittleBird": 6.0,
+    "FSV": 6.0,
+    "GTQ35": 6.0,
+    "AAV7": 6.0,
+    "MotorBoat": 6.0,
+    "CSV35": 6.0,
+    "LSV": 6.0,
+    "F35": 6.0,
+    "SOLHelicopter": 6.0,
+    "AgainstBoat_SOL": 6.0,
+    "MotorBoat_SOL": 6.0,
+    "Raid": 6.0,
+    "RaidTankBoss": 6.0,
+    "RebornModeArmoredCar": 6.0,
+    "SceneWeapon": 6.0,
+    "Mogadishu_Escort_Tank": 6.0,
+    "Mogadishu_Escort_AAV": 6.0,
+    "Mogadishu_BlackHawk": 6.0
    },
    "mountCount": 4,
    "variants": [],
@@ -32495,7 +34801,16 @@
      "overrides": []
     }
    },
-   "effectNote": "燃烧 6/0.5 秒"
+   "effectNote": "燃烧 6/0.5 秒",
+   "heat": {
+    "perShot": 2.0,
+    "coolPerSec": 40.0,
+    "overheatSeconds": 2.5,
+    "capacity": 100,
+    "maxShots": 50
+   },
+   "minBase": 6.0,
+   "armorGroupNote": "1982009（燃烧每跳 6）"
   }
  ],
  "gadgets": [
@@ -34604,7 +36919,7 @@
    ]
   },
   {
-   "name": "小爆弹",
+   "name": "高爆手雷",
    "kind": "爆炸",
    "owner": "干员道具（野火）",
    "group": "干员道具",
@@ -34613,8 +36928,7 @@
    "fireInterval": null,
    "explodeRadius": 7.0,
    "fullRadius": 1.0,
-   "aliases": "高爆手雷",
-   "note": "高爆手雷，脱手 3 秒后爆炸",
+   "note": "C305 高爆手雷，脱手 3 秒后爆炸",
    "damageByArmor": {
     "Light": 800.0,
     "AgainstBoat_SOL": 200.0,
@@ -34682,6 +36996,232 @@
       "Heavy": 1.0,
       "LightMiddle": 1.4,
       "MotorBoat_SOL": 3.0
+     }
+    }
+   ]
+  },
+  {
+   "weaponId": 18060000033,
+   "name": "巴雷特（M82）",
+   "source": "干员武器 / WeaponAttributeTable 18060000033",
+   "entryName": "M82狙击步枪击败",
+   "personDamage": 100.0,
+   "base": 40.0,
+   "armorDamage": 100.0,
+   "armorGroup": "伤害条目：M82狙击步枪击败；武器：【正式武器】狙击步枪4-2",
+   "armorGroupId": 110002,
+   "damageType": "Point",
+   "fireInterval": 0.6,
+   "initSpeed": 525.0,
+   "clipAmmo": 5,
+   "components": [
+    {
+     "kind": "直击",
+     "trigger": "命中",
+     "base": 40.0,
+     "armorGroupId": 110002,
+     "armorGroup": "伤害条目：M82狙击步枪击败；武器：【正式武器】狙击步枪4-2",
+     "healthDamage": 100.0,
+     "armorDamage": 100.0,
+     "personDamage": 100.0,
+     "isRadial": false,
+     "fullRadius": null,
+     "explodeRadius": null,
+     "minBase": null,
+     "minPersonDamage": null,
+     "armor": {
+      "Default": 5.0,
+      "Light": 2.0,
+      "LightMiddle": 1.75,
+      "Middle": 1.0,
+      "Heavy": 0.7,
+      "LittleBird": 2.75,
+      "FSV": 1.25,
+      "GTQ35": 1.0,
+      "AAV7": 0.5,
+      "MotorBoat": 5.0,
+      "CSV35": 1.0,
+      "LSV": 1.75,
+      "F35": 5.0,
+      "SOLHelicopter": 2.75,
+      "AgainstBoat_SOL": 1.0,
+      "MotorBoat_SOL": 1.0,
+      "Raid": 0.0,
+      "RaidTankBoss": 0.0,
+      "RebornModeArmoredCar": 1.0,
+      "SceneWeapon": 0.0,
+      "Mogadishu_Escort_Tank": 0.5,
+      "Mogadishu_Escort_AAV": 0.5,
+      "Mogadishu_BlackHawk": 2.0
+     },
+     "attackerValue": 160033,
+     "personRates": {
+      "type": "Point",
+      "head": 1.9,
+      "thorax": 0.9,
+      "abdomen": 1.0,
+      "leg": 0.4,
+      "arm": 0.4,
+      "underWater": 0.8,
+      "abdomenMissing": true
+     }
+    }
+   ],
+   "damageByArmor": {
+    "Default": 200.0,
+    "Light": 80.0,
+    "LightMiddle": 70.0,
+    "Middle": 40.0,
+    "Heavy": 28.0,
+    "LittleBird": 110.0,
+    "FSV": 50.0,
+    "GTQ35": 40.0,
+    "AAV7": 20.0,
+    "MotorBoat": 200.0,
+    "CSV35": 40.0,
+    "LSV": 70.0,
+    "F35": 200.0,
+    "SOLHelicopter": 110.0,
+    "AgainstBoat_SOL": 40.0,
+    "MotorBoat_SOL": 40.0,
+    "Raid": 0.0,
+    "RaidTankBoss": 0.0,
+    "RebornModeArmoredCar": 40.0,
+    "SceneWeapon": 0.0,
+    "Mogadishu_Escort_Tank": 20.0,
+    "Mogadishu_Escort_AAV": 20.0,
+    "Mogadishu_BlackHawk": 80.0
+   },
+   "mountCount": 1,
+   "variants": [],
+   "ballistics": {
+    "weaponId": 18060000033,
+    "bulletId": 1633,
+    "speedMps": 525.0,
+    "fullDamageRangeM": 600.0,
+    "maxRangeM": 1000.0,
+    "falloff": [],
+    "hasFalloff": false,
+    "vehicleFalloff": {
+     "defaultValidDistanceM": null,
+     "defaultFalloff": [],
+     "overrides": []
+    }
+   },
+   "reload": {
+    "time": 4.625,
+    "emptyTime": 4.625,
+    "magazine": 5,
+    "mode": "Replace"
+   },
+   "antiVehicleTag": "巴雷特机匣",
+   "antiVehicleInfo": {
+    "tag": "巴雷特机匣",
+    "source": "VehicleHitPartInfos.AntiVehicleWeaponConfig",
+    "intactReduction": 0.666667,
+    "brokenBonus": 1.0,
+    "vehicles": [
+     "M1A4主战坦克",
+     "LAV-AA防空车",
+     "LAV-G1步战车",
+     "FSV轮式突击炮",
+     "GTQ-35轻型坦克",
+     "AAV装甲两栖运输车",
+     "摩加迪沙坦克",
+     "摩加迪沙AAV"
+    ],
+    "hitBoxCount": 42
+   },
+   "note": "全面战场 40 口径：突击车 LightMiddle 1.75 → 70/发；10 发 1000→300（100%→30%）。",
+   "modeNote": "全面战场实测（占领，突击车 10 发 100→30）= 40 × LightMiddle 1.75 = 70/发；对应 DamagePointValue 260033（表内名「攻防」）。160033 / 360033 的 100 不用于当前口径。",
+   "owner": "干员武器（巴雷特）",
+   "group": "干员武器",
+   "kind": "直击",
+   "personSim": true,
+   "aliases": "巴雷特机匣、M82狙击步枪"
+  },
+  {
+   "name": "温压弹",
+   "kind": "爆炸",
+   "owner": "阵地支援",
+   "group": "阵地支援",
+   "base": 900.0,
+   "minBase": 400.0,
+   "fireInterval": null,
+   "explodeRadius": 5.0,
+   "fullRadius": 2.5,
+   "aliases": "温压炸弹",
+   "note": "阵地支援·温压弹：半径 5 m / 满伤 2.5 m，最小载具伤害 400；与制导导弹共用冷却/使用次数。",
+   "source": "RankSkillConfig 1001030 / DamageExplodeValue 1001030",
+   "skillId": 1001030,
+   "cooldown": 10.0,
+   "damageByArmor": {
+    "Default": 4500.0,
+    "Light": 4500.0,
+    "LightMiddle": 4500.0,
+    "Middle": 4500.0,
+    "Heavy": 4500.0,
+    "LittleBird": 4500.0,
+    "FSV": 4500.0,
+    "GTQ35": 4500.0,
+    "AAV7": 4500.0,
+    "MotorBoat": 4500.0,
+    "CSV35": 4500.0,
+    "LSV": 4500.0,
+    "F35": 900.0,
+    "SOLHelicopter": 4500.0,
+    "AgainstBoat_SOL": 900.0,
+    "MotorBoat_SOL": 900.0,
+    "Raid": 4500.0,
+    "RaidTankBoss": 4500.0,
+    "RebornModeArmoredCar": 900.0,
+    "SceneWeapon": 4500.0,
+    "Mogadishu_Escort_Tank": 1620.0,
+    "Mogadishu_Escort_AAV": 1620.0,
+    "Mogadishu_BlackHawk": 3600.0,
+    "SplineQXY35": 4500.0
+   },
+   "armorGroupNote": "2000001",
+   "makeUp": "爆炸900",
+   "components": [
+    {
+     "kind": "爆炸",
+     "trigger": "命中",
+     "base": 900.0,
+     "armorGroupId": 2000001,
+     "healthDamage": null,
+     "armorDamage": null,
+     "personDamage": 110.0,
+     "isRadial": true,
+     "fullRadius": 2.5,
+     "explodeRadius": 5.0,
+     "minBase": 400.0,
+     "minPersonDamage": 50.0,
+     "armor": {
+      "Default": 5.0,
+      "Light": 5.0,
+      "LightMiddle": 5.0,
+      "Middle": 5.0,
+      "Heavy": 5.0,
+      "LittleBird": 5.0,
+      "FSV": 5.0,
+      "GTQ35": 5.0,
+      "AAV7": 5.0,
+      "MotorBoat": 5.0,
+      "CSV35": 5.0,
+      "LSV": 5.0,
+      "F35": 1.0,
+      "SOLHelicopter": 5.0,
+      "AgainstBoat_SOL": 1.0,
+      "MotorBoat_SOL": 1.0,
+      "Raid": 5.0,
+      "RaidTankBoss": 5.0,
+      "RebornModeArmoredCar": 1.0,
+      "SceneWeapon": 5.0,
+      "Mogadishu_Escort_Tank": 1.8,
+      "Mogadishu_Escort_AAV": 1.8,
+      "Mogadishu_BlackHawk": 4.0,
+      "SplineQXY35": 5.0
      }
     }
    ]
@@ -37065,28 +39605,28 @@
    "持续时间(秒)": "7.0"
   },
   {
-   "载具名称": "LSV两栖全地形车-突击型",
+   "载具名称": "LSV两栖全地形车",
    "修复来源": "自愈",
    "修复速度(每秒)": "17.0",
    "修复百分比(每秒)": "1.7%",
    "持续时间(秒)": "—"
   },
   {
-   "载具名称": "LSV两栖全地形车-突击型",
+   "载具名称": "LSV两栖全地形车",
    "修复来源": "补给站维修",
    "修复速度(每秒)": "100.0",
    "修复百分比(每秒)": "100%",
    "持续时间(秒)": "—"
   },
   {
-   "载具名称": "LSV两栖全地形车-突击型",
+   "载具名称": "LSV两栖全地形车",
    "修复来源": "维修技能",
    "修复速度(每秒)": "50.0",
    "修复百分比(每秒)": "5%",
    "持续时间(秒)": "5.0"
   },
   {
-   "载具名称": "LSV两栖全地形车-突击型",
+   "载具名称": "LSV两栖全地形车",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
    "修复百分比(每秒)": "5%",
@@ -37454,7 +39994,7 @@
    "撞车(速度→伤害)": "0.05–1 m/s：30"
   },
   {
-   "载具名称": "LSV两栖全地形车-突击型",
+   "载具名称": "LSV两栖全地形车",
    "碾压步兵(速度→伤害)": "0.05–2 m/s：200",
    "撞车(速度→伤害)": "0.1–1 m/s：20；1–2 m/s：100；2–5 m/s：350"
   },
@@ -37539,7 +40079,10 @@
    "部位倍率与入射角倍率<strong>只作用在直击段</strong>；爆炸段只走命中盒的「爆炸衰减倍率」（不吃部位倍率，也不吃角度）。这条由 B 站 39 格实测 + 10 发定向实测验证（见 验证记录.csv）。",
    "系数为 0 表示该武器对这种护甲<strong>完全无效</strong>。",
    "只有 <code>AttenDistances</code> 非空的武器才吃飞行距离衰减（机枪、机炮、榴弹、迫击炮、火箭等）；主炮、钢针、大部分导弹该列表为空，全距离满伤。例：F-45A 的 30mm 机炮 400 米内满伤、450 米起 ×0.7，所以远距离打载具会明显掉伤。",
-   "载具自身「直击 / 爆炸伤害承受率」为 1.0，所以本表没有再乘一次；爆炸类条目还受半径衰减与最小伤害限制，表里给的是全伤半径内的满额值。"
+   "载具自身「直击 / 爆炸伤害承受率」为 1.0，所以本表没有再乘一次；爆炸类条目还受半径衰减与最小伤害限制，表里给的是全伤半径内的满额值。",
+   "步兵常规枪械的装甲修正组 110001 对全面战场载具全为 0；唯一例外是巴雷特（M82，【正式武器】狙击步枪4-2，装甲组 110002），Default 行基础载具伤害 100。",
+   "巴雷特命中发动机舱 / 履带 / 炮塔的命中盒时受「反载具武器覆盖」影响：部位完好 ×(1−0.666667)=×0.333，损坏 ×(1+1.0)=×2；其它命中盒按普通车体结算。",
+   "巴雷特（M82）归在「步兵技能伤害」表；「载具武器伤害」表只保留真正挂在载具上的武器。"
   ]
  },
  "personModel": {

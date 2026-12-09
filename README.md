@@ -32,7 +32,7 @@ docs/               the site, and the GitHub Pages source
   app.js style.css  front end
   vendor/           three.js r160 + loaders and controls
   data/             Warfare and Operations vehicle and damage data
-  models.*.mfpk    vehicle models and textures in four data packages
+  models.*.mfpk    packaged vehicle and weapon models and textures
   models.manifest.json  package index
   models/Humvee/   Humvee models and textures loaded separately
 start-mac.command   macOS launcher
