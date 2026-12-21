@@ -297,8 +297,9 @@ body.view-collapsed footer {
   color: var(--muted);
   line-height: 1.6;
   display: grid;
-  grid-template-columns: auto auto;
-  gap: 0 16px;
+  /* 图例只保留 6 项伤害类型，单列展示 */
+  grid-template-columns: max-content;
+  gap: 0;
 }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
 .swatch.engine { background: var(--engine); }
@@ -306,10 +307,10 @@ body.view-collapsed footer {
 .swatch.side { background: var(--side); }
 .swatch.track { background: var(--track); }
 .swatch.turret { background: var(--turret); }
+.swatch.era { background: #ff5ad0; }
 .swatch.ignore { background: var(--ignore); }
 .swatch.impact { background: #ffd24a; }
 .swatch.chassis { background: #35d6c0; }
-.swatch.nav { background: #9b8cff; }
 .swatch.assembly { background: #b9c2cc; }
 .swatch.colmesh { background: #39e0ff; }
 
@@ -344,6 +345,9 @@ body.view-collapsed footer {
 #detailPanel .kv { grid-template-columns: minmax(64px, auto) minmax(0, 1fr); }
 #detailPanel .kv span { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
 #detailPanel .card { overflow: hidden; }
+/* 场景武器卡：长英文标识（蓝图/组件/网格名）优先在 <wbr> 处换行，避免窄栏里从单词中间断开 */
+#detailPanel .swcard .kv span { overflow-wrap: break-word; }
+#detailPanel .swcard .owner { overflow-wrap: break-word; }
 .pill { display: inline-block; padding: 1px 7px; border-radius: 10px; background: #24303e; font-size: 11.0px; margin-right: 4px; }
 
 .box-row {

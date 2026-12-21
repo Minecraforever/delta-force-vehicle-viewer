@@ -4,7 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>三角洲行动 · 全面战场载具可视化</title>
-<link rel="stylesheet" href="./style.css?v=20261209.6" />
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="./style.css?v=20261222.1" />
 <script type="importmap">
 {
   "imports": {
@@ -23,7 +24,7 @@
       <button class="mode-btn" data-mode="sol">烽火地带</button>
     </div>
   </div>
-  <div class="subtitle">基于 1.101.37119.18.6 版本 · 数据核对 2026-12-09 · 作者 SZU丶b0外骨骼｜深圳大学战队、Bilibili 的
+  <div class="subtitle">基于 1.101.37119.21 资源版本（车辆表 1.101.37119.18）· 数据核对 2026-12-22（复核）· 作者 SZU丶b0外骨骼｜深圳大学战队、Bilibili 的
   <a href="https://space.bilibili.com/670174785" target="_blank" rel="noopener">Minecraforever</a></div>
   <div class="controls">
     <label><input type="checkbox" id="showModels" checked /> 车体</label>
@@ -78,8 +79,6 @@
         <label class="layer">
           <input type="checkbox" class="layer-toggle" data-layer="chassis" /> 底盘物理盒</label>
         <label class="layer">
-          <input type="checkbox" class="layer-toggle" data-layer="nav" /> AI 导航盒</label>
-        <label class="layer">
           <input type="checkbox" class="layer-toggle" data-layer="assembly" /> 装配体盒</label>
         <label class="layer">
           <input type="checkbox" class="layer-toggle" data-layer="colmesh" /> 实车碰撞体</label>
@@ -88,7 +87,7 @@
     </div>
 
     <div id="layerHelp" hidden>
-      <h3>四种碰撞 + 部位命中盒</h3>
+      <h3>碰撞体 + 部位命中盒</h3>
       <table>
         <tr><th>#</th><th>名称</th><th>作用</th><th>形状 / 来源</th></tr>
         <tr>
@@ -112,12 +111,7 @@
           <td><code>GPAdvancedBoxComponent</code></td>
         </tr>
         <tr>
-          <td>5</td><td><span class="swatch nav"></span>AI 导航盒</td>
-          <td>给 AI 寻路用：阻挡，或在导航网格上挖洞</td>
-          <td><code>BoxComponent</code> 的 <code>NavArea_*</code></td>
-        </tr>
-        <tr>
-          <td>6</td><td><span class="swatch assembly"></span>装配体盒</td>
+          <td>5</td><td><span class="swatch assembly"></span>装配体盒</td>
           <td>装配分区，编辑器辅助用，不参与战斗结算</td>
           <td><code>DFMVehicleAssembledComponent.BoxDataInfos</code></td>
         </tr>
@@ -131,13 +125,7 @@
       <div><span class="swatch side"></span>侧面/顶部 ×1.0</div>
       <div><span class="swatch track"></span>履带（独立耐久）</div>
       <div><span class="swatch turret"></span>炮塔/武器站</div>
-      <div><span class="swatch" style="background:#ff5ad0"></span>防爆装甲（爆反）</div>
-      <div><span class="swatch ignore"></span>不参与伤害结算</div>
-      <div><span class="swatch impact"></span>载具撞击碰撞盒</div>
-      <div><span class="swatch chassis"></span>底盘物理盒</div>
-      <div><span class="swatch nav"></span>AI 导航盒</div>
-      <div><span class="swatch assembly"></span>装配体盒</div>
-      <div><span class="swatch colmesh"></span>实车碰撞体</div>
+      <div><span class="swatch era"></span>防爆装甲（爆反）</div>
     </div>
     <div id="hint">左键旋转 · 右键平移 · 滚轮缩放 · 点击方块查看部位</div>
     <div id="status"></div>
@@ -164,6 +152,6 @@
   <div id="tableArea"></div>
 </footer>
 
-<script type="module" src="./app.js?v=20261209.6"></script>
+<script type="module" src="./app.js?v=20261222.1"></script>
 </body>
 </html>

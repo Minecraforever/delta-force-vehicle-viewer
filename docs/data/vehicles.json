@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "source": "三角洲行动 1.101.37119.18 客户端 PAK 解包",
  "vehicles": [
   {
@@ -337,65 +337,6 @@
        1.0
       ],
       "label": "底盘物理盒"
-     }
-    ],
-    "nav": [
-     {
-      "extent": [
-       600.0,
-       240.0,
-       180.0
-      ],
-      "loc": [
-       66.13389,
-       3.9275436,
-       308.54633
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       450.0,
-       250.0,
-       200.0
-      ],
-      "loc": [
-       -80.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       40.0,
-       45.0,
-       32.0
-      ],
-      "loc": [
-       -90.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
      }
     ],
     "assembly": [
@@ -2064,65 +2005,6 @@
       "label": "底盘物理盒"
      }
     ],
-    "nav": [
-     {
-      "extent": [
-       420.0,
-       200.0,
-       180.0
-      ],
-      "loc": [
-       20.0,
-       0.0,
-       350.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       450.0,
-       250.0,
-       200.0
-      ],
-      "loc": [
-       20.0,
-       0.0,
-       180.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       35.0,
-       42.0,
-       40.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -3472,65 +3354,6 @@
        1.0
       ],
       "label": "底盘物理盒"
-     }
-    ],
-    "nav": [
-     {
-      "extent": [
-       420.0,
-       200.0,
-       180.0
-      ],
-      "loc": [
-       20.0,
-       0.0,
-       350.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       450.0,
-       250.0,
-       200.0
-      ],
-      "loc": [
-       20.0,
-       0.0,
-       180.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       35.0,
-       42.0,
-       40.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
      }
     ],
     "assembly": [
@@ -4962,103 +4785,6 @@
       "label": "底盘物理盒"
      }
     ],
-    "nav": [
-     {
-      "extent": [
-       120.0,
-       90.0,
-       30.0
-      ],
-      "loc": [
-       -28.0,
-       0.0,
-       228.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       190.0,
-       100.0,
-       15.0
-      ],
-      "loc": [
-       -64.0,
-       0.0,
-       176.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       300.0,
-       135.0,
-       175.0
-      ],
-      "loc": [
-       10.0,
-       0.0,
-       300.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       300.0,
-       150.0,
-       180.0
-      ],
-      "loc": [
-       20.0,
-       0.0,
-       182.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       40.0,
-       45.0,
-       30.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       160.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -6400,65 +6126,6 @@
        1.0
       ],
       "label": "底盘物理盒"
-     }
-    ],
-    "nav": [
-     {
-      "extent": [
-       340.0,
-       80.0,
-       150.0
-      ],
-      "loc": [
-       -15.0,
-       0.0,
-       250.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       450.0,
-       250.0,
-       200.0
-      ],
-      "loc": [
-       -80.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       35.0,
-       40.0,
-       32.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
      }
     ],
     "assembly": [
@@ -8904,65 +8571,6 @@
       "label": "底盘物理盒"
      }
     ],
-    "nav": [
-     {
-      "extent": [
-       400.0,
-       100.0,
-       150.0
-      ],
-      "loc": [
-       100.0,
-       0.0,
-       175.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       450.0,
-       250.0,
-       200.0
-      ],
-      "loc": [
-       85.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       35.0,
-       40.0,
-       32.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -10688,65 +10296,6 @@
       "label": "底盘物理盒"
      }
     ],
-    "nav": [
-     {
-      "extent": [
-       200.0,
-       100.0,
-       100.0
-      ],
-      "loc": [
-       -15.0,
-       0.0,
-       200.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       300.0,
-       250.0,
-       150.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       150.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       300.0,
-       250.0,
-       150.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       150.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -11105,65 +10654,6 @@
        1.0
       ],
       "label": "底盘物理盒"
-     }
-    ],
-    "nav": [
-     {
-      "extent": [
-       600.0,
-       240.0,
-       180.0
-      ],
-      "loc": [
-       66.13389,
-       3.9275436,
-       308.54633
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       450.0,
-       250.0,
-       200.0
-      ],
-      "loc": [
-       -80.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       40.0,
-       45.0,
-       32.0
-      ],
-      "loc": [
-       -90.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
      }
     ],
     "assembly": [
@@ -13157,65 +12647,6 @@
       "label": "底盘物理盒"
      }
     ],
-    "nav": [
-     {
-      "extent": [
-       400.0,
-       100.0,
-       150.0
-      ],
-      "loc": [
-       100.0,
-       0.0,
-       175.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       450.0,
-       250.0,
-       200.0
-      ],
-      "loc": [
-       85.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       35.0,
-       40.0,
-       32.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -14574,65 +14005,6 @@
       "label": "底盘物理盒"
      }
     ],
-    "nav": [
-     {
-      "extent": [
-       320.0,
-       120.0,
-       175.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       325.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       330.0,
-       180.0,
-       180.0
-      ],
-      "loc": [
-       20.0,
-       0.0,
-       182.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       28.0,
-       30.0,
-       30.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       160.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -15021,65 +14393,6 @@
       "label": "底盘物理盒"
      }
     ],
-    "nav": [
-     {
-      "extent": [
-       130.0,
-       80.0,
-       150.0
-      ],
-      "loc": [
-       -10.0,
-       0.0,
-       180.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       150.0,
-       100.0,
-       100.0
-      ],
-      "loc": [
-       -10.0,
-       0.0,
-       70.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       275.0,
-       225.0,
-       100.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       97.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -15397,65 +14710,6 @@
       "label": "底盘物理盒"
      }
     ],
-    "nav": [
-     {
-      "extent": [
-       280.0,
-       120.0,
-       150.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       250.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       300.0,
-       150.0,
-       120.0
-      ],
-      "loc": [
-       20.0,
-       0.0,
-       130.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       35.0,
-       38.0,
-       20.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       120.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -15770,65 +15024,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       800.0,
-       180.0,
-       250.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       240.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       730.0,
-       160.0,
-       250.0
-      ],
-      "loc": [
-       50.0,
-       0.0,
-       375.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       60.0,
-       50.0,
-       40.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -16015,65 +15210,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       200.0,
-       100.0,
-       70.0
-      ],
-      "loc": [
-       10.0,
-       0.0,
-       65.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       170.0,
-       70.0,
-       175.0
-      ],
-      "loc": [
-       10.0,
-       0.0,
-       200.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       16.0,
-       15.0,
-       20.0
-      ],
-      "loc": [
-       10.0,
-       0.0,
-       50.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -16422,65 +15558,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       800.0,
-       180.0,
-       250.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       240.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       730.0,
-       160.0,
-       250.0
-      ],
-      "loc": [
-       50.0,
-       0.0,
-       375.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       60.0,
-       50.0,
-       40.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -17024,65 +16101,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       750.0,
-       255.0,
-       250.0
-      ],
-      "loc": [
-       -230.0,
-       0.0,
-       380.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       800.0,
-       300.0,
-       200.0
-      ],
-      "loc": [
-       -310.0,
-       0.0,
-       180.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       550.0,
-       450.0,
-       200.0
-      ],
-      "loc": [
-       20.0,
-       0.0,
-       170.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -17749,65 +16767,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       350.0,
-       175.0,
-       225.0
-      ],
-      "loc": [
-       -100.0,
-       0.0,
-       385.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       400.0,
-       200.0,
-       100.0
-      ],
-      "loc": [
-       -90.0,
-       0.0,
-       200.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       40.0,
-       40.0,
-       45.0
-      ],
-      "loc": [
-       -106.0,
-       0.0,
-       211.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -18463,46 +17422,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       785.0,
-       540.0,
-       200.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       390.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       1350.0,
-       800.0,
-       690.0
-      ],
-      "loc": [
-       8.0,
-       0.0,
-       285.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -19475,65 +18394,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       785.0,
-       540.0,
-       200.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       390.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       800.0,
-       300.0,
-       200.0
-      ],
-      "loc": [
-       -6.839897,
-       -0.0045166016,
-       180.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       1350.0,
-       800.0,
-       650.0
-      ],
-      "loc": [
-       8.0,
-       0.0,
-       325.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -20233,65 +19093,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       600.0,
-       175.0,
-       130.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       290.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       400.0,
-       200.0,
-       100.0
-      ],
-      "loc": [
-       -110.0,
-       0.0,
-       220.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       40.0,
-       40.0,
-       45.0
-      ],
-      "loc": [
-       -106.0,
-       0.0,
-       211.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -20361,7 +19162,8 @@
    "mode": "天际港",
    "category": "倾旋翼机",
    "domain": "空中",
-   "hp": 2500,
+   "hp": 1500,
+   "updateNote": "2026-12-10 热更：巡线鱼鹰（天际港倾旋翼）事件血量 2500→1500（官方公告；客户端表待新热更包复核）",
    "shield": 0,
    "armor": "倾旋翼（CSV-35 同款装甲）",
    "armorKey": "CSV35",
@@ -20910,65 +19712,6 @@
      }
     ],
     "chassis": [],
-    "nav": [
-     {
-      "extent": [
-       785.0,
-       540.0,
-       200.0
-      ],
-      "loc": [
-       0.0,
-       0.0,
-       390.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     },
-     {
-      "extent": [
-       800.0,
-       300.0,
-       200.0
-      ],
-      "loc": [
-       -6.839897,
-       -0.0045166016,
-       180.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航挖空"
-     },
-     {
-      "extent": [
-       1350.0,
-       800.0,
-       650.0
-      ],
-      "loc": [
-       8.0,
-       0.0,
-       325.0
-      ],
-      "quat": [
-       0.0,
-       0.0,
-       0.0,
-       1.0
-      ],
-      "label": "AI 导航阻挡"
-     }
-    ],
     "assembly": [
      {
       "extent": [
@@ -21482,7 +20225,6 @@
      }
     ],
     "chassis": [],
-    "nav": [],
     "assembly": [
      {
       "extent": [
@@ -21548,6 +20290,525 @@
    "mapTags": [
     "烬区"
    ]
+  },
+  {
+   "id": 18990000008,
+   "name": "岸防炮",
+   "mode": "全面战场",
+   "category": "地图固定武器",
+   "domain": "场景武器",
+   "hp": 1000,
+   "shield": 0,
+   "armor": "场景武器",
+   "armorKey": "SceneWeapon",
+   "pointRate": 1.0,
+   "explodeRate": 1.0,
+   "lowHpRatio": null,
+   "mesh": "Models/Vehicles/Weapon/Shore_Main_Gun/Appearance_Base/Shore_Main_Gun_3P",
+   "models": [],
+   "folder": "SceneWeapon",
+   "modelParts": [
+    {
+     "name": "SceneShoreGun_Intact",
+     "role": "body",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -90.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.707107,
+      0.0,
+      0.707107
+     ],
+     "url": "models/SceneWeapon/Shore_Main_Gun_3P.glb",
+     "source": "Models/Vehicles/Weapon/Shore_Main_Gun/Appearance_Base/Shore_Main_Gun_3P",
+     "min": [
+      -2.301357,
+      -0.035159,
+      -2.485191
+     ],
+     "max": [
+      2.30135,
+      2.782986,
+      4.088405
+     ],
+     "materials": {
+      "Main_Gun_02": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_83edfb5122d67b75e44729cb50dd6eaa.jpg",
+      "Main_Gun_01": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_5755ca04a019d6334f25f05f2f235800.jpg",
+      "Main_Gun_03": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_b94dd8e9d59f1fadd3ab2129e19f383d.jpg",
+      "Main_Gun_04": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_1915dcc8e5dddda5d81fae7eb89899c5.jpg"
+     },
+     "tris": 20528
+    }
+   ],
+   "modelWheels": [],
+   "modelTracks": [],
+   "collisionMeshes": [],
+   "collisionLayers": {
+    "impact": [],
+    "chassis": [],
+    "assembly": []
+   },
+   "parts": [],
+   "hitBoxes": [],
+   "sceneWeapon": {
+    "bp": "BP_SceneShoreGun",
+    "bpPath": "DeltaForce/Content/BluePrints/Weapons/FixedWeapon/BP_SceneShoreGun.uasset",
+    "sceneWeaponType": "E_FixedWEaponShore",
+    "sceneWeaponTypeSource": "BP_SceneShoreGun SceneWeaponType / SceneWeaponTable 1_2",
+    "weaponRecId": 18990000008,
+    "weaponRecIdSource": "BP_SceneShoreGun CDO 未序列化 WeaponRecId（10-02 与 12-21 dump 均无）；由 BP_FixedWeapon_ShoreGun=18990000008、BP_SceneShoreGun_B=18990000020（=固定武器-3_0）、BreakthroughVehicleGameplayTable 行 12、既有 fixed_weapons 映射与固定武器-3 专属弹道（WeaponPhysicsBulletRPG_BP_SceneShoreGun）共同确定。",
+    "weaponTableKey": "固定武器-3",
+    "weaponRow": "岸防炮",
+    "fireInterval": 1.0,
+    "fireIntervalSource": "vehicles.json gadgets「岸防炮」；WeaponAttributeTable 固定武器-3 FireInterval=1.0",
+    "healthSource": "BP_SceneShoreGun.MaxHealth",
+    "maxHealth": 1000,
+    "damageCheckSocket": "Point_Steeringwheel",
+    "allowNormalDamage": true,
+    "explodeDamageToGunnerRate": 0.7,
+    "hideWeaponPawnTime": 15.0,
+    "worldLocationOffset": [
+     0.0,
+     0.0,
+     250.0
+    ],
+    "armorNote": "受击按载具伤害模型结算：装甲类型 SceneWeapon（VehicleArmorDamageCorrectConfig 第 20 列「场景武器」）；蓝图无 VehicleHitPartInfos 部位盒，命中模拟按车体 ×1.0。",
+    "hitBoxNote": "蓝图没有部位命中盒；子弹按外观网格本体（WeaponDisplayMesh · ProjectileShootable）判定，不计部位倍率；也没有独立 *_COL 碰撞网格。",
+    "repair": "GPSharedRepairComponent（工程兵维修焊枪）",
+    "maps": [
+     "攀升",
+     "断轨",
+     "堑壕战",
+     "断层",
+     "金字塔",
+     "风暴眼",
+     "天际港",
+     "摩格旧城区"
+    ],
+    "mapCodes": [
+     "Iceland",
+     "Derail",
+     "Retrowar",
+     "Fault",
+     "Monument",
+     "NavalBattle",
+     "Skyline",
+     "Mogadishu"
+    ],
+    "mapCount": 17,
+    "mapPlacements": {
+     "攀升": 4,
+     "断轨": 3,
+     "堑壕战": 2,
+     "断层": 2,
+     "金字塔": 2,
+     "风暴眼": 2,
+     "天际港": 1,
+     "摩格旧城区": 1
+    },
+    "archivedMapPlacements": {
+     "苏伊士（已归档）": 3
+    },
+    "placementsTotalIncludingArchived": 20,
+    "note": "地图固定武器（岸防炮）。受击按载具伤害模型结算，装甲列 SceneWeapon；无 VehicleHitPartInfos 部位盒；子弹按外观网格本体（ProjectileShootable）判定。挂 GPSharedRepairComponent（工程兵维修焊枪可主动修复；修复规则见「修复规则」表，50/秒为按载具工程兵 Custom×5 口径的数据推断）。"
+   }
+  },
+  {
+   "id": 18990000007,
+   "name": "防空炮",
+   "mode": "全面战场",
+   "category": "地图固定武器",
+   "domain": "场景武器",
+   "hp": 1000,
+   "shield": 0,
+   "armor": "场景武器",
+   "armorKey": "SceneWeapon",
+   "pointRate": 1.0,
+   "explodeRate": 1.0,
+   "lowHpRatio": null,
+   "mesh": "Models/Vehicles/Weapon/AAGUN/AAGUN_3P",
+   "models": [],
+   "folder": "SceneWeapon",
+   "modelParts": [
+    {
+     "name": "SceneAAGun_Intact",
+     "role": "body",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -90.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.707107,
+      0.0,
+      0.707107
+     ],
+     "url": "models/SceneWeapon/AAGUN_3P.glb",
+     "source": "Models/Vehicles/Weapon/AAGUN/AAGUN_3P",
+     "min": [
+      -2.429065,
+      0.000137,
+      -2.954133
+     ],
+     "max": [
+      2.429065,
+      1.572981,
+      3.478587
+     ],
+     "materials": {
+      "AAGUN": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_3424e3bfd7987896ecf1c90e492b624d.jpg"
+     },
+     "tris": 10050
+    }
+   ],
+   "modelWheels": [],
+   "modelTracks": [],
+   "collisionMeshes": [],
+   "collisionLayers": {
+    "impact": [],
+    "chassis": [],
+    "assembly": []
+   },
+   "parts": [],
+   "hitBoxes": [],
+   "sceneWeapon": {
+    "bp": "BP_SceneAAGun",
+    "bpPath": "DeltaForce/Content/BluePrints/Weapons/FixedWeapon/BP_SceneAAGun.uasset",
+    "sceneWeaponType": "E_FixedWeaponAA",
+    "sceneWeaponTypeSource": "BP_SceneAAGun SceneWeaponType / SceneWeaponTable 1_1",
+    "weaponRecId": 18990000007,
+    "weaponRecIdSource": "BP_SceneAAGun CDO WeaponRecId=18990000007 直读",
+    "weaponTableKey": "固定武器-2",
+    "weaponRow": "防空炮",
+    "fireInterval": 0.25,
+    "fireIntervalSource": "vehicles.json gadgets「防空炮」；WeaponAttributeTable 固定武器-2 FireInterval=0.25",
+    "healthSource": "BP_SceneAAGun.MaxHealth",
+    "maxHealth": 1000,
+    "damageCheckSocket": "Point_Body_01",
+    "allowNormalDamage": true,
+    "explodeDamageToGunnerRate": 0.35,
+    "hideWeaponPawnTime": 15.0,
+    "worldLocationOffset": [
+     0.0,
+     0.0,
+     200.0
+    ],
+    "armorNote": "受击按载具伤害模型结算：装甲类型 SceneWeapon（VehicleArmorDamageCorrectConfig 第 20 列「场景武器」）；蓝图无 VehicleHitPartInfos 部位盒，命中模拟按车体 ×1.0。",
+    "hitBoxNote": "蓝图没有部位命中盒；子弹按外观网格本体（WeaponDisplayMesh · ProjectileShootable）判定，不计部位倍率；也没有独立 *_COL 碰撞网格。",
+    "repair": "GPSharedRepairComponent（工程兵维修焊枪）",
+    "maps": [
+     "断层",
+     "烬区",
+     "堑壕战",
+     "攀升",
+     "金字塔",
+     "风暴眼"
+    ],
+    "mapCodes": [
+     "Fault",
+     "Cracked",
+     "Retrowar",
+     "Iceland",
+     "Monument",
+     "NavalBattle"
+    ],
+    "mapCount": 17,
+    "mapPlacements": {
+     "断层": 6,
+     "烬区": 3,
+     "堑壕战": 2,
+     "攀升": 2,
+     "金字塔": 2,
+     "风暴眼": 2
+    },
+    "archivedMapPlacements": {
+     "苏伊士（已归档）": 2
+    },
+    "placementsTotalIncludingArchived": 19,
+    "note": "地图固定武器（防空炮）。受击按载具伤害模型结算，装甲列 SceneWeapon；无 VehicleHitPartInfos 部位盒；子弹按外观网格本体（ProjectileShootable）判定。挂 GPSharedRepairComponent（工程兵维修焊枪可主动修复；修复规则见「修复规则」表，50/秒为按载具工程兵 Custom×5 口径的数据推断）。"
+   }
+  },
+  {
+   "id": 18990000003,
+   "name": "固定机枪",
+   "mode": "全面战场",
+   "category": "地图固定武器",
+   "domain": "场景武器",
+   "hp": 800,
+   "shield": 0,
+   "armor": "场景武器",
+   "armorKey": "SceneWeapon",
+   "pointRate": 1.0,
+   "explodeRate": 1.0,
+   "lowHpRatio": null,
+   "mesh": "Models/Vehicles/Weapon/Heavy_Machine_Gun/Appearance_Base/Heavy_Machine_Gun_3P",
+   "models": [],
+   "folder": "SceneWeapon",
+   "modelParts": [
+    {
+     "name": "SceneMachineGun_Intact",
+     "role": "body",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -90.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.707107,
+      0.0,
+      0.707107
+     ],
+     "url": "models/SceneWeapon/Heavy_Machine_Gun_3P.glb",
+     "source": "Models/Vehicles/Weapon/Heavy_Machine_Gun/Appearance_Base/Heavy_Machine_Gun_3P",
+     "min": [
+      -0.630552,
+      -0.004124,
+      -0.87636
+     ],
+     "max": [
+      0.630552,
+      1.549317,
+      1.411385
+     ],
+     "materials": {
+      "heavy_machine_gun_01": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_b65b81d8a220928725e86ccbabfb9904.jpg",
+      "heavy_machine_gun_02": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_34273825a46093eadeb1c44f78f694a8.jpg",
+      "heavy_machine_gun_03": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_c34790c0b68a43f04c283dbc2e570e93.jpg"
+     },
+     "tris": 22382
+    }
+   ],
+   "modelWheels": [],
+   "modelTracks": [],
+   "collisionMeshes": [],
+   "collisionLayers": {
+    "impact": [],
+    "chassis": [],
+    "assembly": []
+   },
+   "parts": [],
+   "hitBoxes": [],
+   "sceneWeapon": {
+    "bp": "BP_SceneMachineGun",
+    "bpPath": "DeltaForce/Content/BluePrints/Weapons/HeavyMachineGun/PlayerMachineGun/BP_SceneMachineGun.uasset",
+    "sceneWeaponType": "E_MachineGun",
+    "sceneWeaponTypeSource": "SceneWeaponTable 1_0（BP_SceneMachineGun CDO 未覆写 SceneWeaponType；_B 显式覆写 E_BunkerMachineGun 作反证；Tags=[SceneMachineGun]）",
+    "weaponRecId": 18990000003,
+    "weaponRecIdSource": "BP_SceneMachineGun CDO WeaponRecId=18990000003 直读",
+    "weaponTableKey": "固定武器-1",
+    "weaponRow": "固定机枪",
+    "fireInterval": 0.12,
+    "fireIntervalSource": "vehicles.json gadgets「固定机枪」=0.12（机枪塔 RecId 18990000001 口径；BP_SceneMachineGun 的 WeaponRecId 18990000003「固定武器-1」FireInterval=0.0857）",
+    "healthSource": "BP_SceneMachineGun.MaxHealth",
+    "maxHealth": 800,
+    "damageCheckSocket": "Heavy_Machinegun_Body",
+    "allowNormalDamage": true,
+    "explodeDamageToGunnerRate": null,
+    "hideWeaponPawnTime": 15.0,
+    "worldLocationOffset": [
+     0.0,
+     0.0,
+     200.0
+    ],
+    "armorNote": "受击按载具伤害模型结算：装甲类型 SceneWeapon（VehicleArmorDamageCorrectConfig 第 20 列「场景武器」）；蓝图无 VehicleHitPartInfos 部位盒，命中模拟按车体 ×1.0。",
+    "hitBoxNote": "蓝图没有部位命中盒；子弹按外观网格本体（WeaponDisplayMesh · ProjectileShootable）判定，不计部位倍率；也没有独立 *_COL 碰撞网格。",
+    "repair": "GPSharedRepairComponent（工程兵维修焊枪）",
+    "maps": [
+     "临界点",
+     "风暴眼",
+     "摩格旧城区",
+     "堑壕战",
+     "攀升",
+     "天际港",
+     "断轨",
+     "金字塔"
+    ],
+    "mapCodes": [
+     "Gibraltar",
+     "NavalBattle",
+     "Mogadishu",
+     "Retrowar",
+     "Iceland",
+     "Skyline",
+     "Derail",
+     "Monument"
+    ],
+    "mapCount": 46,
+    "mapPlacements": {
+     "临界点": 16,
+     "风暴眼": 8,
+     "摩格旧城区": 6,
+     "堑壕战": 4,
+     "攀升": 4,
+     "天际港": 3,
+     "断轨": 3,
+     "金字塔": 2
+    },
+    "archivedMapPlacements": {
+     "苏伊士（已归档）": 1
+    },
+    "placementsTotalIncludingArchived": 47,
+    "note": "地图固定武器（固定机枪）。受击按载具伤害模型结算，装甲列 SceneWeapon；无 VehicleHitPartInfos 部位盒；子弹按外观网格本体（ProjectileShootable）判定。挂 GPSharedRepairComponent（工程兵维修焊枪可主动修复；修复规则见「修复规则」表，50/秒为按载具工程兵 Custom×5 口径的数据推断）。注意：步兵技能伤害行「固定机枪」的射击间隔 0.12 取自机枪塔 RecId 18990000001，而 BP_SceneMachineGun 的 WeaponRecId 18990000003 为 0.0857。",
+    "bpFireInterval": 0.0857
+   }
+  },
+  {
+   "id": 18990000023,
+   "name": "火神炮",
+   "mode": "全面战场",
+   "category": "地图固定武器",
+   "domain": "场景武器",
+   "hp": 700,
+   "shield": 0,
+   "armor": "场景武器",
+   "armorKey": "SceneWeapon",
+   "pointRate": 1.0,
+   "explodeRate": 1.0,
+   "lowHpRatio": null,
+   "mesh": "Models/Vehicles/Weapon/LD300/Appearance_Base/LD3000GUN_3P",
+   "models": [],
+   "folder": "SceneWeapon",
+   "modelParts": [
+    {
+     "name": "SceneAAGun_LD3000_Intact",
+     "role": "body",
+     "loc": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "rot": [
+      0.0,
+      0.0,
+      -90.0
+     ],
+     "mount": "root",
+     "unplaced": false,
+     "quat": [
+      0.0,
+      0.707107,
+      0.0,
+      0.707107
+     ],
+     "url": "models/SceneWeapon/LD3000GUN_3P.glb",
+     "source": "Models/Vehicles/Weapon/LD300/Appearance_Base/LD3000GUN_3P",
+     "min": [
+      -1.403945,
+      0.000442,
+      -1.472822
+     ],
+     "max": [
+      1.403946,
+      2.994734,
+      2.979032
+     ],
+     "materials": {
+      "MI_LD3000_02": "models/SceneWeapon/tex/T_VMGen_BaseColorMap_c069c554fe0c45eea047d1e1b4098696.jpg"
+     },
+     "tris": 11914
+    }
+   ],
+   "modelWheels": [],
+   "modelTracks": [],
+   "collisionMeshes": [],
+   "collisionLayers": {
+    "impact": [],
+    "chassis": [],
+    "assembly": []
+   },
+   "parts": [],
+   "hitBoxes": [],
+   "sceneWeapon": {
+    "bp": "BP_SceneAAGun_LD3000",
+    "bpPath": "DeltaForce/Content/BluePrints/Weapons/FixedWeapon/BP_SceneAAGun_LD3000.uasset",
+    "sceneWeaponType": "E_FireGodWeaponAA",
+    "sceneWeaponTypeSource": "BP_SceneAAGun_LD3000 SceneWeaponType / SceneWeaponTable 1-6",
+    "weaponRecId": 18990000023,
+    "weaponRecIdSource": "BP_SceneAAGun_LD3000 CDO WeaponRecId=18990000023 直读",
+    "weaponTableKey": "固定武器-2_1",
+    "weaponRow": "火神炮",
+    "fireInterval": 0.02,
+    "fireIntervalSource": "vehicles.json gadgets「火神炮」；WeaponAttributeTable 固定武器-2_1 FireInterval=0.02",
+    "healthSource": "BP_SceneAAGun_LD3000.MaxHealth",
+    "maxHealth": 700,
+    "damageCheckSocket": "Point_Body_01",
+    "allowNormalDamage": true,
+    "explodeDamageToGunnerRate": 0.15,
+    "hideWeaponPawnTime": 3.0,
+    "worldLocationOffset": [
+     0.0,
+     0.0,
+     300.0
+    ],
+    "armorNote": "受击按载具伤害模型结算：装甲类型 SceneWeapon（VehicleArmorDamageCorrectConfig 第 20 列「场景武器」）；蓝图无 VehicleHitPartInfos 部位盒，命中模拟按车体 ×1.0。",
+    "hitBoxNote": "蓝图没有部位命中盒；子弹按外观网格本体（WeaponDisplayMesh · ProjectileShootable）判定，不计部位倍率；也没有独立 *_COL 碰撞网格。",
+    "repair": "GPSharedRepairComponent（工程兵维修焊枪）",
+    "maps": [
+     "克劳狄斗兽场",
+     "堑壕战",
+     "断层",
+     "临界点",
+     "攀升",
+     "烬区",
+     "金字塔",
+     "风暴眼",
+     "天际港"
+    ],
+    "mapCodes": [
+     "Colosseum",
+     "Retrowar",
+     "Fault",
+     "Gibraltar",
+     "Iceland",
+     "Cracked",
+     "Monument",
+     "NavalBattle",
+     "Skyline"
+    ],
+    "mapCount": 21,
+    "mapPlacements": {
+     "克劳狄斗兽场": 4,
+     "堑壕战": 3,
+     "断层": 3,
+     "临界点": 2,
+     "攀升": 2,
+     "烬区": 2,
+     "金字塔": 2,
+     "风暴眼": 2,
+     "天际港": 1
+    },
+    "archivedMapPlacements": {
+     "苏伊士（已归档）": 2
+    },
+    "placementsTotalIncludingArchived": 23,
+    "note": "地图固定武器（火神炮 / LD3000 陆盾3000 自动防空炮）。受击按载具伤害模型结算，装甲列 SceneWeapon；无 VehicleHitPartInfos 部位盒；子弹按外观网格本体（ProjectileShootable）判定。挂 GPSharedRepairComponent（工程兵维修焊枪可主动修复；修复规则见「修复规则」表，50/秒为按载具工程兵 Custom×5 口径的数据推断）。MaxHealth=700（当前客户端；10-02、11-27、12-21 三次 dump 均为 700，未见 1000 的旧值）。"
+   }
   }
  ],
  "armorColumns": [
@@ -32919,7 +32180,7 @@
    "source": "车辆武器表行名",
    "vehicle": "摩加迪沙黑鹰",
    "entryName": "黑鹰转管机枪",
-   "personDamage": 35.0,
+   "personDamage": 50.0,
    "base": 20.0,
    "armorDamage": 25.0,
    "armorGroup": "伤害条目：鱼鹰转管机枪/黑鹰转管机枪；武器：鱼鹰转管机枪/鱼鹰转管机枪2/黑鹰转管机枪/黑鹰转管机枪2",
@@ -32936,7 +32197,7 @@
      "armorGroup": "伤害条目：鱼鹰转管机枪/黑鹰转管机枪；武器：鱼鹰转管机枪/鱼鹰转管机枪2/黑鹰转管机枪/黑鹰转管机枪2",
      "healthDamage": 24.0,
      "armorDamage": 25.0,
-     "personDamage": 35.0,
+     "personDamage": 50.0,
      "isRadial": false,
      "fullRadius": null,
      "explodeRadius": null,
@@ -36677,10 +35938,11 @@
    "base": 250.0,
    "minBase": 150.0,
    "fireInterval": null,
-   "explodeRadius": 4.0,
-   "fullRadius": 4.0,
+   "explodeRadius": 6.0,
+   "fullRadius": 6.0,
    "aliases": "盾式破障器砸地",
    "note": "主动结束冲刺时砸地的范围伤害",
+   "updateNote": "2026-12-10 热更：跳砸生效半径 4→6 m（客户端 DamageExplodeValue_CombinationTable 1984002）",
    "damageByArmor": {
     "LittleBird": 750.0,
     "SplineQXY35": 225.0,
@@ -36719,8 +35981,8 @@
      "armorDamage": null,
      "personDamage": 40.0,
      "isRadial": true,
-     "fullRadius": 4.0,
-     "explodeRadius": 4.0,
+     "fullRadius": 6.0,
+     "explodeRadius": 6.0,
      "minBase": 150.0,
      "minPersonDamage": 40.0,
      "armor": {
@@ -39461,7 +38723,7 @@
    "载具名称": "M1A4主战坦克",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39489,7 +38751,7 @@
    "载具名称": "LAV-AA防空车",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39517,7 +38779,7 @@
    "载具名称": "LAV-G1步战车",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39545,7 +38807,7 @@
    "载具名称": "FSV轮式突击炮",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39573,7 +38835,7 @@
    "载具名称": "GTQ-35轻型坦克",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39601,7 +38863,7 @@
    "载具名称": "AAV装甲两栖运输车",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39629,49 +38891,7 @@
    "载具名称": "LSV两栖全地形车",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
-   "持续时间(秒)": "7.0"
-  },
-  {
-   "载具名称": "摩加迪沙坦克",
-   "修复来源": "自愈",
-   "修复速度(每秒)": "17.0",
-   "修复百分比(每秒)": "0.57%",
-   "持续时间(秒)": "—"
-  },
-  {
-   "载具名称": "摩加迪沙坦克",
-   "修复来源": "维修技能",
-   "修复速度(每秒)": "50.0",
-   "修复百分比(每秒)": "1.67%",
-   "持续时间(秒)": "5.0"
-  },
-  {
-   "载具名称": "摩加迪沙坦克",
-   "修复来源": "工程兵维修",
-   "修复速度(每秒)": "45.0",
-   "修复百分比(每秒)": "7.5%",
-   "持续时间(秒)": "7.0"
-  },
-  {
-   "载具名称": "摩加迪沙AAV",
-   "修复来源": "自愈",
-   "修复速度(每秒)": "17.0",
-   "修复百分比(每秒)": "0.43%",
-   "持续时间(秒)": "—"
-  },
-  {
-   "载具名称": "摩加迪沙AAV",
-   "修复来源": "维修技能",
-   "修复速度(每秒)": "50.0",
-   "修复百分比(每秒)": "1.25%",
-   "持续时间(秒)": "5.0"
-  },
-  {
-   "载具名称": "摩加迪沙AAV",
-   "修复来源": "工程兵维修",
-   "修复速度(每秒)": "35.0",
-   "修复百分比(每秒)": "4.38%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39699,7 +38919,7 @@
    "载具名称": "突击车",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39720,7 +38940,7 @@
    "载具名称": "全地形车",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39748,84 +38968,7 @@
    "载具名称": "轻型战术车",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
-   "持续时间(秒)": "7.0"
-  },
-  {
-   "载具名称": "UCB-95攻击艇",
-   "修复来源": "自愈",
-   "修复速度(每秒)": "17.0",
-   "修复百分比(每秒)": "1.7%",
-   "持续时间(秒)": "—"
-  },
-  {
-   "载具名称": "UCB-95攻击艇",
-   "修复来源": "补给站维修",
-   "修复速度(每秒)": "100.0",
-   "修复百分比(每秒)": "100%",
-   "持续时间(秒)": "—"
-  },
-  {
-   "载具名称": "UCB-95攻击艇",
-   "修复来源": "维修技能",
-   "修复速度(每秒)": "50.0",
-   "修复百分比(每秒)": "5%",
-   "持续时间(秒)": "5.0"
-  },
-  {
-   "载具名称": "UCB-95攻击艇",
-   "修复来源": "工程兵维修",
-   "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
-   "持续时间(秒)": "7.0"
-  },
-  {
-   "载具名称": "摩托艇",
-   "修复来源": "自愈",
-   "修复速度(每秒)": "25.0",
-   "修复百分比(每秒)": "2.5%",
-   "持续时间(秒)": "—"
-  },
-  {
-   "载具名称": "摩托艇",
-   "修复来源": "补给站维修",
-   "修复速度(每秒)": "100.0",
-   "修复百分比(每秒)": "100%",
-   "持续时间(秒)": "—"
-  },
-  {
-   "载具名称": "摩托艇",
-   "修复来源": "工程兵维修",
-   "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
-   "持续时间(秒)": "7.0"
-  },
-  {
-   "载具名称": "冲锋艇",
-   "修复来源": "自愈",
-   "修复速度(每秒)": "17.0",
-   "修复百分比(每秒)": "1.7%",
-   "持续时间(秒)": "—"
-  },
-  {
-   "载具名称": "冲锋艇",
-   "修复来源": "补给站维修",
-   "修复速度(每秒)": "100.0",
-   "修复百分比(每秒)": "100%",
-   "持续时间(秒)": "—"
-  },
-  {
-   "载具名称": "冲锋艇",
-   "修复来源": "维修技能",
-   "修复速度(每秒)": "50.0",
-   "修复百分比(每秒)": "5%",
-   "持续时间(秒)": "5.0"
-  },
-  {
-   "载具名称": "冲锋艇",
-   "修复来源": "工程兵维修",
-   "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39853,7 +38996,7 @@
    "载具名称": "AH-1035D突击直升机",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39881,7 +39024,7 @@
    "载具名称": "MH-33D侦察直升机",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39909,7 +39052,7 @@
    "载具名称": "F-45A",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39937,7 +39080,126 @@
    "载具名称": "CSV-35运输直升机",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "6.0",
-   "修复百分比(每秒)": "3%",
+   "修复百分比(每秒)": "0.6%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "UCB-95攻击艇",
+   "修复来源": "自愈",
+   "修复速度(每秒)": "17.0",
+   "修复百分比(每秒)": "1.7%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "UCB-95攻击艇",
+   "修复来源": "补给站维修",
+   "修复速度(每秒)": "100.0",
+   "修复百分比(每秒)": "100%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "UCB-95攻击艇",
+   "修复来源": "维修技能",
+   "修复速度(每秒)": "50.0",
+   "修复百分比(每秒)": "5%",
+   "持续时间(秒)": "5.0"
+  },
+  {
+   "载具名称": "UCB-95攻击艇",
+   "修复来源": "工程兵维修",
+   "修复速度(每秒)": "10.0",
+   "修复百分比(每秒)": "1%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "摩托艇",
+   "修复来源": "自愈",
+   "修复速度(每秒)": "25.0",
+   "修复百分比(每秒)": "2.5%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "摩托艇",
+   "修复来源": "补给站维修",
+   "修复速度(每秒)": "100.0",
+   "修复百分比(每秒)": "100%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "摩托艇",
+   "修复来源": "工程兵维修",
+   "修复速度(每秒)": "10.0",
+   "修复百分比(每秒)": "1%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "冲锋艇",
+   "修复来源": "自愈",
+   "修复速度(每秒)": "17.0",
+   "修复百分比(每秒)": "1.7%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "冲锋艇",
+   "修复来源": "补给站维修",
+   "修复速度(每秒)": "100.0",
+   "修复百分比(每秒)": "100%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "冲锋艇",
+   "修复来源": "维修技能",
+   "修复速度(每秒)": "50.0",
+   "修复百分比(每秒)": "5%",
+   "持续时间(秒)": "5.0"
+  },
+  {
+   "载具名称": "冲锋艇",
+   "修复来源": "工程兵维修",
+   "修复速度(每秒)": "10.0",
+   "修复百分比(每秒)": "1%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "摩加迪沙坦克",
+   "修复来源": "自愈",
+   "修复速度(每秒)": "17.0",
+   "修复百分比(每秒)": "0.57%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "摩加迪沙坦克",
+   "修复来源": "维修技能",
+   "修复速度(每秒)": "50.0",
+   "修复百分比(每秒)": "1.67%",
+   "持续时间(秒)": "5.0"
+  },
+  {
+   "载具名称": "摩加迪沙坦克",
+   "修复来源": "工程兵维修",
+   "修复速度(每秒)": "45.0",
+   "修复百分比(每秒)": "1.5%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "摩加迪沙AAV",
+   "修复来源": "自愈",
+   "修复速度(每秒)": "17.0",
+   "修复百分比(每秒)": "0.43%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "摩加迪沙AAV",
+   "修复来源": "维修技能",
+   "修复速度(每秒)": "50.0",
+   "修复百分比(每秒)": "1.25%",
+   "持续时间(秒)": "5.0"
+  },
+  {
+   "载具名称": "摩加迪沙AAV",
+   "修复来源": "工程兵维修",
+   "修复速度(每秒)": "35.0",
+   "修复百分比(每秒)": "0.88%",
    "持续时间(秒)": "7.0"
   },
   {
@@ -39958,7 +39220,63 @@
    "载具名称": "摩加迪沙黑鹰",
    "修复来源": "工程兵维修",
    "修复速度(每秒)": "10.0",
-   "修复百分比(每秒)": "5%",
+   "修复百分比(每秒)": "1%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "天际港倾旋翼",
+   "修复来源": "自愈",
+   "修复速度(每秒)": "17.0",
+   "修复百分比(每秒)": "1.13%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "天际港倾旋翼",
+   "修复来源": "补给站维修",
+   "修复速度(每秒)": "100.0",
+   "修复百分比(每秒)": "100%",
+   "持续时间(秒)": "—"
+  },
+  {
+   "载具名称": "天际港倾旋翼",
+   "修复来源": "维修技能",
+   "修复速度(每秒)": "50.0",
+   "修复百分比(每秒)": "3.33%",
+   "持续时间(秒)": "5.0"
+  },
+  {
+   "载具名称": "天际港倾旋翼",
+   "修复来源": "工程兵维修",
+   "修复速度(每秒)": "6.0",
+   "修复百分比(每秒)": "0.4%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "岸防炮",
+   "修复来源": "工程兵维修（维修焊枪）",
+   "修复速度(每秒)": "10.0",
+   "修复百分比(每秒)": "1%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "防空炮",
+   "修复来源": "工程兵维修（维修焊枪）",
+   "修复速度(每秒)": "10.0",
+   "修复百分比(每秒)": "1%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "固定机枪",
+   "修复来源": "工程兵维修（维修焊枪）",
+   "修复速度(每秒)": "10.0",
+   "修复百分比(每秒)": "1.25%",
+   "持续时间(秒)": "7.0"
+  },
+  {
+   "载具名称": "火神炮",
+   "修复来源": "工程兵维修（维修焊枪）",
+   "修复速度(每秒)": "10.0",
+   "修复百分比(每秒)": "1.43%",
    "持续时间(秒)": "7.0"
   }
  ],
@@ -39999,16 +39317,6 @@
    "撞车(速度→伤害)": "0.1–1 m/s：20；1–2 m/s：100；2–5 m/s：350"
   },
   {
-   "载具名称": "摩加迪沙坦克",
-   "碾压步兵(速度→伤害)": "0.05–2 m/s：200",
-   "撞车(速度→伤害)": "0.05–1 m/s：50；1–2 m/s：100；2–5 m/s：500"
-  },
-  {
-   "载具名称": "摩加迪沙AAV",
-   "碾压步兵(速度→伤害)": "0.05–2 m/s：200",
-   "撞车(速度→伤害)": "0.05–1 m/s：30"
-  },
-  {
    "载具名称": "突击车",
    "碾压步兵(速度→伤害)": "0.05–2 m/s：200",
    "撞车(速度→伤害)": "0.1–0.5 m/s：10；0.5–1 m/s：10；1–2 m/s：50；2–5 m/s：350"
@@ -40022,21 +39330,6 @@
    "载具名称": "轻型战术车",
    "碾压步兵(速度→伤害)": "0.05–2 m/s：200",
    "撞车(速度→伤害)": "0.1–0.5 m/s：10；0.5–2 m/s：10；2–5 m/s：50"
-  },
-  {
-   "载具名称": "UCB-95攻击艇",
-   "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
-   "撞车(速度→伤害)": "0.1–1 m/s：20；1–2 m/s：100；2–5 m/s：350"
-  },
-  {
-   "载具名称": "摩托艇",
-   "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
-   "撞车(速度→伤害)": "0.1–0.5 m/s：10；0.5–2 m/s：10；2–3 m/s：50；3–5 m/s：50"
-  },
-  {
-   "载具名称": "冲锋艇",
-   "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
-   "撞车(速度→伤害)": "0.1–1 m/s：20；1–2 m/s：100；2–5 m/s：350"
   },
   {
    "载具名称": "AH-1035D突击直升机",
@@ -40059,9 +39352,44 @@
    "撞车(速度→伤害)": "0.1–0.5 m/s：50；0.5–1 m/s：100；1–2 m/s：200；2–3 m/s：500；3–5 m/s：1000"
   },
   {
+   "载具名称": "UCB-95攻击艇",
+   "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
+   "撞车(速度→伤害)": "0.1–1 m/s：20；1–2 m/s：100；2–5 m/s：350"
+  },
+  {
+   "载具名称": "摩托艇",
+   "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
+   "撞车(速度→伤害)": "0.1–0.5 m/s：10；0.5–2 m/s：10；2–3 m/s：50；3–5 m/s：50"
+  },
+  {
+   "载具名称": "冲锋艇",
+   "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
+   "撞车(速度→伤害)": "0.1–1 m/s：20；1–2 m/s：100；2–5 m/s：350"
+  },
+  {
+   "载具名称": "烬区巡线悍马",
+   "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
+   "撞车(速度→伤害)": "0.1–0.5 m/s：10；0.5–2 m/s：10"
+  },
+  {
+   "载具名称": "摩加迪沙坦克",
+   "碾压步兵(速度→伤害)": "0.05–2 m/s：200",
+   "撞车(速度→伤害)": "0.05–1 m/s：50；1–2 m/s：100；2–5 m/s：500"
+  },
+  {
+   "载具名称": "摩加迪沙AAV",
+   "碾压步兵(速度→伤害)": "0.05–2 m/s：200",
+   "撞车(速度→伤害)": "0.05–1 m/s：30"
+  },
+  {
    "载具名称": "摩加迪沙黑鹰",
    "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
    "撞车(速度→伤害)": "0.1–0.5 m/s：10；0.5–1 m/s：20；1–3 m/s：100；3–5 m/s：200"
+  },
+  {
+   "载具名称": "天际港倾旋翼",
+   "碾压步兵(速度→伤害)": "0.1–2 m/s：200",
+   "撞车(速度→伤害)": "0.1–0.5 m/s：50；0.5–1 m/s：100；1–2 m/s：200；2–3 m/s：500；3–5 m/s：1000"
   }
  ],
  "damageModel": {

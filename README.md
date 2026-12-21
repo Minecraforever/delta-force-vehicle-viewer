@@ -1,8 +1,8 @@
 # Delta Force Vehicle Viewer
 
 Interactive 3D reference for **Delta Force** (三角洲行动) vehicles — hitboxes, collision
-volumes and per-weapon damage. The viewer uses game data checked against build
-`1.101.37119.18.6`.
+volumes and per-weapon damage. The viewer uses resources from build
+`1.101.37119.21` and vehicle tables from build `1.101.37119.18`.
 
 Includes Warfare vehicles and a separate Operations mode with vehicle durability, armor,
 firearms, ammunition, range, magazine capacity, reload time, BTK and TTK comparisons.
