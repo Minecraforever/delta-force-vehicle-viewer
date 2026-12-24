@@ -1,0 +1,8 @@
+#crew {font-size:13px;line-height:1.6}
+#crew label {cursor:pointer;font-weight:600}
+#crew input {accent-color:var(--accent);vertical-align:middle;margin:0 4px 2px 0}
+#crew span {float:right;color:var(--accent)}
+#crew nav {display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}
+#crew button {cursor:pointer;border:1px solid var(--line);border-radius:5px;background:#151c26;color:var(--text);padding:5px 9px;font:inherit}
+#crew button:hover,#crew button[aria-pressed=true] {border-color:var(--accent);color:#9ed4ff;background:#203953}
+#crew small {display:block;color:#a8b9ca;font-size:12px;margin-top:6px}

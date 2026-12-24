@@ -80,7 +80,7 @@ const texLoader = new THREE.TextureLoader();
 const textureCache = new Map();
 
 /* 构建版本：改动后 +1，拼到请求上，避免浏览器 / 内嵌 WebView 缓存旧模型包与旧数据 */
-const APP_BUILD = '20261224.1';
+const APP_BUILD = '20261224.2';
 const bust = (u) => (/\?/.test(u) ? u + '&v=' : u + '?v=') + APP_BUILD;
 
 /* ---------------------------- MFPK 打包加载 ---------------------------- */
@@ -128,6 +128,8 @@ async function mfpkFor(url) {
   return pkgName ? getMfpk(pkgName) : null;
 }
 
+import { createCrew } from './crew/preview.js?v=20261224.2';
+let crew;
 init();
 
 async function init() {
@@ -487,6 +489,14 @@ function selectVehicle(id) {
   const vehicle = state.data.vehicles.find((v) => v.id === id);
   if (!vehicle) return;
   state.vehicle = vehicle;
+  crew ??= createCrew(scene, target => {
+    if (state.view !== '3d') setView('3d');
+    const direction = perspCamera.position.clone().sub(controls.target).normalize();
+    controls.target.copy(target);
+    perspCamera.position.copy(target).addScaledVector(direction, Math.max(2.4, 2.2 / perspCamera.aspect));
+    controls.update();
+  }, applyView);
+  crew.select(vehicle);
   state.selectedBoxIndex = -1;
   state.explode = 0;
   const slider = document.getElementById('explode');
@@ -2926,6 +2936,7 @@ function animate() {
   requestAnimationFrame(animate);
   controls.update();
   renderer.render(scene, activeCamera);
+  crew?.draw(renderer, activeCamera);
   updateLabels();
 }
 
