@@ -80,7 +80,7 @@ const texLoader = new THREE.TextureLoader();
 const textureCache = new Map();
 
 /* 构建版本：改动后 +1，拼到请求上，避免浏览器 / 内嵌 WebView 缓存旧模型包与旧数据 */
-const APP_BUILD = '20261224.3';
+const APP_BUILD = '20261224.4';
 const bust = (u) => (/\?/.test(u) ? u + '&v=' : u + '?v=') + APP_BUILD;
 
 /* ---------------------------- MFPK 打包加载 ---------------------------- */
@@ -128,7 +128,7 @@ async function mfpkFor(url) {
   return pkgName ? getMfpk(pkgName) : null;
 }
 
-import { createCrew } from './crew/preview.js?v=20261224.3';
+import { createCrew } from './crew/preview.js?v=20261224.4';
 let crew;
 init();
 
@@ -240,7 +240,7 @@ function setupScene() {
   renderer.outputColorSpace = THREE.SRGBColorSpace;
 
   scene = new THREE.Scene();
-  scene.fog = new THREE.Fog(0x0f1216, 22, 70);
+  // 远景雾会遮住大型飞机，保留查看器中的原始材质。
 
   perspCamera = new THREE.PerspectiveCamera(42, 1, 0.05, 500);
   perspCamera.position.set(6, 4, 7);
@@ -732,7 +732,7 @@ async function buildModel() {
         + (skipped ? ` · 未定位 ${skipped}` : '');
     } else {
       status.textContent = `外观件 ${ok}/${parts.length}`
-        + ` · 轮 ${(vehicle.modelWheels || []).reduce((n, w) => n + w.transforms.length, 0)}`
+        + ` · 轮 ${(vehicle.modelWheels || []).reduce((n, w) => n + w.transforms.length, 0) + vehicle.modelParts.filter(p => p.role === 'wheel').length}`
         + ` · 履带 ${(vehicle.modelTracks || []).length}`
         + ` · 命中盒 ${volumes}`
         + (skipped ? ` · 未定位 ${skipped}` : '');
@@ -758,38 +758,35 @@ function makePrimitivePart(part) {
 }
 
 /* 只换一个武器槽：保留其它模型、相机和视角，不重新载入整台车。 */
+let weaponRevision = 0;
 async function updateWeaponSlot(slotId) {
   const vehicle = state.vehicle;
   const slot = (vehicle.weaponSlots || []).find((s) => s.id === slotId);
   if (!slot) return;
-  const option = currentWeaponOption(vehicle, slot);
-  const activeNames = activeSlotPartNames(vehicle);
-  const entries = modelGroup.userData.parts || [];
-  const keep = [];
-  const remove = [];
-  entries.forEach((entry) => {
-    // 共享部件（例如同一门炮同时被两个选项引用）只要仍被选中就保留。
-    if (entry.part.slotId === slotId && !activeNames.has(entry.part.name)) remove.push(entry);
-    else keep.push(entry);
-  });
-  remove.forEach(({ object }) => modelGroup.remove(object));
-
-  const have = new Set(keep.map((entry) => entry.part.name));
-  const wanted = new Set(option?.parts || []);
-  const missingParts = (vehicle.modelParts || []).filter((part) =>
-    wanted.has(part.name) && !have.has(part.name) && !part.unplaced);
-
-  const loaded = await Promise.all(missingParts.map(async (part) => {
-    if (part.primitive) return { part, object: makePrimitivePart(part) };
+  // 按实例核对全部武器槽，避免同名左右件互相覆盖或快速切换后旧请求回写。
+  const serial = ++weaponRevision;
+  const token = modelToken;
+  const before = modelGroup.userData.parts || [];
+  if (!before.length) return buildModel();
+  const names = activeSlotPartNames(vehicle);
+  const form = currentModelForm(vehicle);
+  const desired = modelPartsFor(vehicle).filter(p => !p.unplaced
+    && (!form?.parts?.length || form.parts.includes(p.name))
+    && (!p.slotId || names.has(p.name)));
+  const retained = new Map(before.map(e => [e.part, e]));
+  const next = await Promise.all(desired.map(async part => {
+    if (retained.has(part)) return retained.get(part);
     const gltf = await loadGltf(part.url);
     if (!gltf) return null;
-    applyMaterials(gltf.scene, await loadMaterialSet(part));
-    return { part, object: gltf.scene.clone(true) };
+    const object = gltf.scene.clone(true);
+    applyMaterials(object, await loadMaterialSet(part));
+    return {part, object};
   }));
-  const fresh = loaded.filter(Boolean);
-  fresh.forEach(({ object }) => modelGroup.add(object));
-
-  modelGroup.userData.parts = keep.concat(fresh);
+  if (token !== modelToken || serial !== weaponRevision || state.vehicle !== vehicle) return;
+  before.forEach(e => { if (!desired.includes(e.part)) modelGroup.remove(e.object); });
+  modelGroup.userData.parts = next.filter(Boolean);
+  modelGroup.userData.parts.forEach(e => { if (!retained.has(e.part)) modelGroup.add(e.object); });
+  const activeNames = names;
   layoutParts();
 
   const status = document.getElementById('status');
@@ -798,7 +795,7 @@ async function updateWeaponSlot(slotId) {
       && (!part.slotId || activeNames.has(part.name))).length;
     const volumes = vehicle.hitBoxes.filter((b) => !b.point).length;
     status.textContent = `外观件 ${modelGroup.userData.parts.length}/${total}`
-      + ` · 轮 ${(vehicle.modelWheels || []).reduce((n, w) => n + w.transforms.length, 0)}`
+      + ` · 轮 ${(vehicle.modelWheels || []).reduce((n, w) => n + w.transforms.length, 0) + vehicle.modelParts.filter(p => p.role === 'wheel').length}`
       + ` · 履带 ${(vehicle.modelTracks || []).length}`
       + ` · 命中盒 ${volumes}`;
   }
@@ -1366,6 +1363,9 @@ function renderVehicleInfo() {
         <span class="pill">${v.armor || '—'}</span>
       </div>
       ${formPicker}${slotPicker}
+      ${v.id === 1301009 ? '<div class="owner">采用 BlackHawk_V2 六座机身。仅显示已核对的蓝图碰撞盒。</div>' : ''}
+      ${v.id === 1103011 ? '<div class="owner">车顶机枪按转台几何位置对齐，挂点尚未实机校准。</div>' : ''}
+      ${[1301007,1301008,1301010].includes(v.id) ? '<div class="owner">起落架和动力部件按骨架静态挂点展示。</div>' : ''}
       <div class="kv" style="margin-top:8px">
         <span>总耐久</span><span>${v.hp ?? '—'}</span>
         <span>护盾</span><span>${v.shield ?? 0}</span>

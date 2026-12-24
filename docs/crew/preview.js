@@ -124,7 +124,7 @@ export function createCrew(scene, focus, reset) {
       if (ticket !== revision) return;
       current.seats.forEach(s=>group.add(occupant(roy,s)));
       body.innerHTML = '<nav><button data-seat="-1">'+(fixed?'全景':'全员')+'</button>'+
-        current.seats.map((s,i)=>'<button data-seat="'+i+'" title="'+s.key+' · '+s.pose+'">'+(fixed?'操作员特写':(s.order+1)+(s.role==='Drive'?' 驾驶':' 乘员'))+'</button>').join('')+
+        current.seats.map((s,i)=>'<button data-seat="'+i+'" title="'+s.key+' · '+s.pose+'">'+(fixed?'操作员特写':(s.order+1)+(s.role==='Drive'?' 驾驶':current.bp==='BlackHawk_V2' && i<2?' 机枪':' 乘员'))+'</button>').join('')+
         '</nav><label><input type="checkbox"> '+(fixed?'操作员':'乘员')+'透视</label><small></small>';
       const through = body.querySelector('input');
       through.checked = xray;

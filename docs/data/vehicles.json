@@ -60,7 +60,8 @@
      "materials": {
       "MI_tank_M1_3": "models/TankM1/tex/T_VMGen_BaseColorMap_8bbc5bbbfb88fabc908beb823cef0d5f.jpg",
       "MI_tank_M1_5": "models/TankM1/tex/T_VMGen_BaseColorMap_a78d81eb4dc01a28b356addae5e5e89f.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -191,7 +192,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_tank_M1_Bar_02": "models/Weapons/tex/T_VMGen_BaseColorMap_1fc9709147302feee9615adf73c3ca48.jpg"
-     }
+     },
+     "min": [
+      -0.0320473276078701,
+      -0.22581297159194946,
+      -0.3345434367656708
+     ],
+     "max": [
+      5.2340874671936035,
+      0.4633517861366272,
+      0.33454352617263794
+     ]
     },
     {
      "name": "slot1_18120000021_tank_M1_Bar_03_3P",
@@ -213,11 +224,362 @@
      "_slotGenerated": true,
      "materials": {
       "MI_tank_M1_Bar_03": "models/Weapons/tex/T_VMGen_BaseColorMap_aba21715237134a8206ece3179202977.jpg"
-     }
+     },
+     "min": [
+      0.0006724739214405417,
+      -0.2300727218389511,
+      -0.32695895433425903
+     ],
+     "max": [
+      5.126112937927246,
+      0.4366515278816223,
+      0.3269587755203247
+     ]
+    },
+    {
+     "name": "bp_Carrier_Weapon_Bar1",
+     "url": "models/assembly/LightMachineGun_Bar_Ani_3P.glb",
+     "loc": [
+      -129.999998,
+      -79.0,
+      328.31882
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "LightMachineGun": "models/assembly/T_VMGen_BaseColorMap_4c610bd9bcd61c2cc9d8938d1b4caa53.webp"
+     },
+     "min": [
+      -0.43133601546287537,
+      -0.2599213421344757,
+      -0.17748147249221802
+     ],
+     "max": [
+      1.031136393547058,
+      0.2501230537891388,
+      0.5840280652046204
+     ]
+    },
+    {
+     "name": "bp_Point_Machinegun_02",
+     "url": "models/assembly/Module_Weaponpedestal_3P.glb",
+     "loc": [
+      -121.999998,
+      -79.0,
+      268.31882
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "Weaponpedestal": "models/assembly/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.webp"
+     },
+     "min": [
+      -0.289499968290329,
+      0,
+      -0.584702730178833
+     ],
+     "max": [
+      0.289499968290329,
+      0.819364607334137,
+      0.29361674189567566
+     ]
+    },
+    {
+     "name": "bp_Point_Scanning1",
+     "url": "models/assembly/Scanning_3P.glb",
+     "loc": [
+      -23.5,
+      13.0,
+      278.25516
+     ],
+     "quat": [
+      0.0,
+      -6.108651247516136e-08,
+      0.0,
+      0.9999999999999981
+     ],
+     "materials": {
+      "MI_tank_M1_2": "models/assembly/T_VMGen_BaseColorMap_4112c850ee60e0bd0cf9f3e22e0d7dde.webp"
+     },
+     "min": [
+      -0.1395181268453598,
+      -0.037569884210824966,
+      -0.13951392471790314
+     ],
+     "max": [
+      0.13951873779296875,
+      0.32411468029022217,
+      0.13952292501926422
+     ]
+    },
+    {
+     "name": "bp_Point_Scanning",
+     "url": "models/assembly/ADS_3P0.glb",
+     "loc": [
+      -193.2154,
+      98.0,
+      268.25516
+     ],
+     "quat": [
+      0.0,
+      -5.960462583845693e-08,
+      0.0,
+      0.9999999999999982
+     ],
+     "materials": {
+      "ADS": "models/assembly/T_VMGen_BaseColorMap_fd42d0ca61eb2c6b0679a704ea202439.webp"
+     },
+     "min": [
+      -0.151620015501976,
+      -3.5762786065873797e-09,
+      -0.151620015501976
+     ],
+     "max": [
+      0.15162000060081482,
+      0.5089002251625061,
+      0.15162000060081482
+     ]
+    },
+    {
+     "name": "bp_Carrier_Weapon_Bar2",
+     "url": "models/Weapons/Rebirthbeacon_Bar_Ani_3P.glb",
+     "loc": [
+      -62.0,
+      119.0,
+      295.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "Rebirthbeacon_02": "models/Weapons/tex/T_VMGen_BaseColorMap_72dfacbb1a7ae645585f98ff9afd6f3f.jpg"
+     },
+     "min": [
+      -0.17488516867160797,
+      -0.10638883709907532,
+      -0.09011001139879227
+     ],
+     "max": [
+      0.23428787291049957,
+      0.11432056874036789,
+      0.09011010825634003
+     ]
+    },
+    {
+     "name": "bp_Point_Machinegun_03",
+     "url": "models/Weapons/Rebirthbeacon_Body_01_3P.glb",
+     "loc": [
+      -62.0,
+      119.0,
+      268.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "Rebirthbeacon_01": "models/Weapons/tex/T_VMGen_BaseColorMap_8434a0d83855514e40af39765c6a1243.jpg"
+     },
+     "min": [
+      -0.13790521025657654,
+      4.76837147544984e-09,
+      -0.15225234627723694
+     ],
+     "max": [
+      0.1404678076505661,
+      0.37080708146095276,
+      0.15184587240219116
+     ]
     }
    ],
    "modelWheels": [],
-   "modelTracks": [],
+   "modelTracks": [
+    {
+     "name": "track_3P",
+     "url": "models/assembly/track_3P.glb",
+     "loc": [
+      0.0,
+      -154.0,
+      0.0
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "MI_Instance_tank_M1_4": "models/assembly/T_VMGen_BaseColorMap_f1893c876d8541cb47c1a8fa040d7952.webp"
+     },
+     "min": [
+      -0.13485747575759888,
+      -1.4305114426349519e-08,
+      -0.322121798992157
+     ],
+     "max": [
+      0.1348472684621811,
+      0.1908259391784668,
+      0.32140272855758667
+     ],
+     "points": [
+      [
+       -476.11652,
+       7.9283752,
+       133.75977
+      ],
+      [
+       -452.24274,
+       8.944107,
+       58.513084
+      ],
+      [
+       -328.5383,
+       8.401947,
+       0.13059616
+      ],
+      [
+       -248.67868,
+       8.4019165,
+       -0.7860756
+      ],
+      [
+       -169.45378,
+       8.401886,
+       -0.7860756
+      ],
+      [
+       -92.25338,
+       8.40184,
+       -2.3382912
+      ],
+      [
+       -14.112669,
+       8.40181,
+       -2.3382912
+      ],
+      [
+       67.429955,
+       8.401764,
+       -2.3382912
+      ],
+      [
+       164.7428,
+       8.401718,
+       -1.0633202
+      ],
+      [
+       290.9552,
+       5.8468933,
+       52.503094
+      ],
+      [
+       317.56747,
+       7.4933624,
+       106.87319
+      ]
+     ],
+     "size": 20.0
+    },
+    {
+     "name": "track_3P",
+     "url": "models/assembly/track_3P.glb",
+     "loc": [
+      0.0,
+      154.0,
+      0.0
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "MI_Instance_tank_M1_4": "models/assembly/T_VMGen_BaseColorMap_f1893c876d8541cb47c1a8fa040d7952.webp"
+     },
+     "min": [
+      -0.13485747575759888,
+      -1.4305114426349519e-08,
+      -0.322121798992157
+     ],
+     "max": [
+      0.1348472684621811,
+      0.1908259391784668,
+      0.32140272855758667
+     ],
+     "points": [
+      [
+       -483.68173,
+       -6.569809,
+       115.03426
+      ],
+      [
+       -440.86725,
+       -7.9645386,
+       47.483616
+      ],
+      [
+       -328.53815,
+       -8.401642,
+       0.13059616
+      ],
+      [
+       -248.67854,
+       -8.401672,
+       -0.7860756
+      ],
+      [
+       -169.45364,
+       -8.401718,
+       -0.7860756
+      ],
+      [
+       -92.25323,
+       -8.401749,
+       -2.3382912
+      ],
+      [
+       -14.112524,
+       -8.401779,
+       -2.3382912
+      ],
+      [
+       67.43009,
+       -8.401825,
+       -2.3382912
+      ],
+      [
+       164.7428,
+       -8.401871,
+       -1.0633202
+      ],
+      [
+       290.60696,
+       -14.956055,
+       52.18304
+      ],
+      [
+       317.46033,
+       -15.032394,
+       106.925446
+      ]
+     ],
+     "size": 20.0
+    }
+   ],
    "collisionMeshes": [
     {
      "name": "tank_M1_Turret_COL",
@@ -1429,7 +1791,8 @@
      "materials": {
       "MI_LAVAD_3": "models/LAVAD/tex/T_VMGen_BaseColorMap_124ef861bdefa3dda76afacb632f7520.jpg",
       "MI_LAVAD_4": "models/LAVAD/tex/T_VMGen_BaseColorMap_15ab83d44687a8d099e0c4a99819c2bc.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -1499,7 +1862,8 @@
      ],
      "materials": {
       "MI_LAVAD_3": "models/LAVAD/tex/T_VMGen_BaseColorMap_124ef861bdefa3dda76afacb632f7520.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -1810,7 +2174,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_LAVAD_1": "models/Weapons/tex/T_VMGen_BaseColorMap_12815866badc8bab84c19e9e482dcb98.jpg"
-     }
+     },
+     "min": [
+      -0.22176840901374817,
+      -0.34746551513671875,
+      -0.2914244532585144
+     ],
+     "max": [
+      2.809044122695923,
+      0.258318156003952,
+      0.29142120480537415
+     ]
     },
     {
      "name": "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
@@ -1832,7 +2206,17 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.2159467488527298,
+      -0.07047680020332336,
+      -0.037295129150152206
+     ],
+     "max": [
+      0.25028738379478455,
+      0.10208085924386978,
+      0.161519855260849
+     ]
     },
     {
      "name": "slot6_18120000024_ShrapnelLauncher_Body1_3P",
@@ -1854,7 +2238,17 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.12151147425174713,
+      0.0003820097481366247,
+      -0.11999206244945526
+     ],
+     "max": [
+      0.12116428464651108,
+      0.33109092712402344,
+      0.12268371134996414
+     ]
     },
     {
      "name": "slot6_18120000026_Rebirthbeacon_Bar_Ani_3P",
@@ -1876,7 +2270,17 @@
      "_slotGenerated": true,
      "materials": {
       "Rebirthbeacon_02": "models/Weapons/tex/T_VMGen_BaseColorMap_72dfacbb1a7ae645585f98ff9afd6f3f.jpg"
-     }
+     },
+     "min": [
+      -0.17488516867160797,
+      -0.10638883709907532,
+      -0.09011001139879227
+     ],
+     "max": [
+      0.23428787291049957,
+      0.11432056874036789,
+      0.09011010825634003
+     ]
     },
     {
      "name": "slot6_18120000026_Rebirthbeacon_Body_01_3P",
@@ -1898,7 +2302,73 @@
      "_slotGenerated": true,
      "materials": {
       "Rebirthbeacon_01": "models/Weapons/tex/T_VMGen_BaseColorMap_8434a0d83855514e40af39765c6a1243.jpg"
-     }
+     },
+     "min": [
+      -0.13790521025657654,
+      4.76837147544984e-09,
+      -0.15225234627723694
+     ],
+     "max": [
+      0.1404678076505661,
+      0.37080708146095276,
+      0.15184587240219116
+     ]
+    },
+    {
+     "name": "bp_Carrier_Weapon_Bar1",
+     "url": "models/assembly/LightMachineGun_Bar_Ani_3P.glb",
+     "loc": [
+      -228.34802,
+      0.0,
+      398.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "LightMachineGun": "models/assembly/T_VMGen_BaseColorMap_4c610bd9bcd61c2cc9d8938d1b4caa53.webp"
+     },
+     "min": [
+      -0.43133601546287537,
+      -0.2599213421344757,
+      -0.17748147249221802
+     ],
+     "max": [
+      1.031136393547058,
+      0.2501230537891388,
+      0.5840280652046204
+     ]
+    },
+    {
+     "name": "bp_Point_Machinegun_02",
+     "url": "models/assembly/Module_Weaponpedestal_3P.glb",
+     "loc": [
+      -220.34802,
+      0.0,
+      341.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "Weaponpedestal": "models/assembly/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.webp"
+     },
+     "min": [
+      -0.289499968290329,
+      0,
+      -0.584702730178833
+     ],
+     "max": [
+      0.289499968290329,
+      0.819364607334137,
+      0.29361674189567566
+     ]
     }
    ],
    "modelWheels": [],
@@ -2793,7 +3263,8 @@
      "materials": {
       "MI_LAV25_3": "models/LAV25/tex/T_VMGen_BaseColorMap_6ef04510965785a5cd12f33fc5bc2465.jpg",
       "MI_LAV25_4": "models/LAV25/tex/T_VMGen_BaseColorMap_15ab83d44687a8d099e0c4a99819c2bc.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -2863,7 +3334,8 @@
      ],
      "materials": {
       "MI_LAV25_3": "models/LAV25/tex/T_VMGen_BaseColorMap_6ef04510965785a5cd12f33fc5bc2465.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -3139,7 +3611,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_LAV25_Bar_03": "models/Weapons/tex/T_VMGen_BaseColorMap_991e5c7ead85136972f4b905d59a2592.jpg"
-     }
+     },
+     "min": [
+      -0.19791945815086365,
+      -0.21292312443256378,
+      -0.18547596037387848
+     ],
+     "max": [
+      3.223261594772339,
+      0.26113325357437134,
+      0.18880820274353027
+     ]
     },
     {
      "name": "slot1_18120000030_LAV25_Bar_02_3P",
@@ -3161,7 +3643,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_LAV25_Bar_02": "models/Weapons/tex/T_VMGen_BaseColorMap_166a57bb1bb61a13d3a198faa8822050.jpg"
-     }
+     },
+     "min": [
+      -0.21000003814697266,
+      -0.3694602847099304,
+      -0.22148646414279938
+     ],
+     "max": [
+      3.1889402866363525,
+      0.21000094711780548,
+      0.22332270443439484
+     ]
     },
     {
      "name": "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
@@ -3183,7 +3675,17 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.2159467488527298,
+      -0.07047680020332336,
+      -0.037295129150152206
+     ],
+     "max": [
+      0.25028738379478455,
+      0.10208085924386978,
+      0.161519855260849
+     ]
     },
     {
      "name": "slot6_18120000024_ShrapnelLauncher_Body1_3P",
@@ -3205,7 +3707,17 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.12151147425174713,
+      0.0003820097481366247,
+      -0.11999206244945526
+     ],
+     "max": [
+      0.12116428464651108,
+      0.33109092712402344,
+      0.12268371134996414
+     ]
     },
     {
      "name": "slot6_18120000013_ShrapnelLauncher_Bar_Ani_3P",
@@ -3227,7 +3739,17 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.2159467488527298,
+      -0.07047680020332336,
+      -0.037295129150152206
+     ],
+     "max": [
+      0.25028738379478455,
+      0.10208085924386978,
+      0.161519855260849
+     ]
     },
     {
      "name": "slot6_18120000013_ShrapnelLauncher_Body1_3P",
@@ -3249,7 +3771,101 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.12151147425174713,
+      0.0003820097481366247,
+      -0.11999206244945526
+     ],
+     "max": [
+      0.12116428464651108,
+      0.33109092712402344,
+      0.12268371134996414
+     ]
+    },
+    {
+     "name": "bp_Carrier_Weapon_Bar1",
+     "url": "models/assembly/LightMachineGun_Bar_Ani_3P.glb",
+     "loc": [
+      -230.34802,
+      0.0,
+      404.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "LightMachineGun": "models/assembly/T_VMGen_BaseColorMap_4c610bd9bcd61c2cc9d8938d1b4caa53.webp"
+     },
+     "min": [
+      -0.43133601546287537,
+      -0.2599213421344757,
+      -0.17748147249221802
+     ],
+     "max": [
+      1.031136393547058,
+      0.2501230537891388,
+      0.5840280652046204
+     ]
+    },
+    {
+     "name": "bp_Point_Machinegun_02",
+     "url": "models/assembly/Module_Weaponpedestal_3P.glb",
+     "loc": [
+      -220.34802,
+      0.0,
+      341.4032
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "Weaponpedestal": "models/assembly/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.webp"
+     },
+     "min": [
+      -0.289499968290329,
+      0,
+      -0.584702730178833
+     ],
+     "max": [
+      0.289499968290329,
+      0.819364607334137,
+      0.29361674189567566
+     ]
+    },
+    {
+     "name": "bp_Point_Scanning",
+     "url": "models/assembly/ADS_3P0.glb",
+     "loc": [
+      -177.784482,
+      -57.300056,
+      354.25516
+     ],
+     "quat": [
+      0.0,
+      -6.108651247516136e-08,
+      0.0,
+      0.9999999999999981
+     ],
+     "materials": {
+      "ADS": "models/assembly/T_VMGen_BaseColorMap_fd42d0ca61eb2c6b0679a704ea202439.webp"
+     },
+     "min": [
+      -0.151620015501976,
+      -3.5762786065873797e-09,
+      -0.151620015501976
+     ],
+     "max": [
+      0.15162000060081482,
+      0.5089002251625061,
+      0.15162000060081482
+     ]
     }
    ],
    "modelWheels": [],
@@ -4120,9 +4736,9 @@
    "modelParts": [
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -4152,7 +4768,8 @@
      "materials": {
       "MI_WheeledTank": "models/WheeledTank/tex/T_VMGen_BaseColorMap_48ff9c4e7c4c34f4d6a62706c39e18ff.jpg",
       "MI_WheeledTank_Light": "models/WheeledTank/tex/T_VMGen_BaseColorMap_194a541781e3834cdabc7e4371ff717c.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -4191,9 +4808,9 @@
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -4222,11 +4839,12 @@
      ],
      "materials": {
       "MI_WheeledTank": "models/WheeledTank/tex/T_VMGen_BaseColorMap_48ff9c4e7c4c34f4d6a62706c39e18ff.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
-      -6.064533000000001,
+      -6.064533,
       -52.000176,
       285.14285
      ],
@@ -4316,8 +4934,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.052335956242943835,
+      0.9986295347545738
      ],
      "name": "WheeledTank_Missile01_3P",
      "url": "models/WheeledTank/WheeledTank_Missile01_3P.glb",
@@ -4351,8 +4969,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.052335956242943835,
+      0.9986295347545738
      ],
      "name": "WheeledTank_Missile02_3P",
      "url": "models/WheeledTank/WheeledTank_Missile02_3P.glb",
@@ -4372,7 +4990,7 @@
     },
     {
      "loc": [
-      -6.064533000000001,
+      -6.064533,
       -52.000176,
       245.14285
      ],
@@ -4424,8 +5042,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.06104853953485687,
+      0.9981347984218669
      ],
      "name": "WheeledTank_Door_04_3P",
      "url": "models/WheeledTank/WheeledTank_Door_04_3P.glb",
@@ -4459,8 +5077,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.06104853953485687,
+      0.9981347984218669
      ],
      "name": "WheeledTank_Door_05_3P",
      "url": "models/WheeledTank/WheeledTank_Door_05_3P.glb",
@@ -4498,7 +5116,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_WheeledTank_Turret": "models/Weapons/tex/T_VMGen_BaseColorMap_917ef128961287822950f5fd535d3817.jpg"
-     }
+     },
+     "min": [
+      -0.21938848495483398,
+      -0.21797840297222137,
+      -0.2528996467590332
+     ],
+     "max": [
+      2.549896001815796,
+      0.22012607753276825,
+      0.2529021203517914
+     ]
     },
     {
      "name": "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
@@ -4520,7 +5148,17 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.2159467488527298,
+      -0.07047680020332336,
+      -0.037295129150152206
+     ],
+     "max": [
+      0.25028738379478455,
+      0.10208085924386978,
+      0.161519855260849
+     ]
     },
     {
      "name": "slot6_18120000024_ShrapnelLauncher_Body1_3P",
@@ -4542,7 +5180,17 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.12151147425174713,
+      0.0003820097481366247,
+      -0.11999206244945526
+     ],
+     "max": [
+      0.12116428464651108,
+      0.33109092712402344,
+      0.12268371134996414
+     ]
     },
     {
      "name": "slot6_18120000037_Rebirthbeacon_Bar_Ani_3P",
@@ -4564,7 +5212,17 @@
      "_slotGenerated": true,
      "materials": {
       "Rebirthbeacon_02": "models/Weapons/tex/T_VMGen_BaseColorMap_72dfacbb1a7ae645585f98ff9afd6f3f.jpg"
-     }
+     },
+     "min": [
+      -0.17488516867160797,
+      -0.10638883709907532,
+      -0.09011001139879227
+     ],
+     "max": [
+      0.23428787291049957,
+      0.11432056874036789,
+      0.09011010825634003
+     ]
     },
     {
      "name": "slot6_18120000037_Rebirthbeacon_Body_01_3P",
@@ -4586,7 +5244,130 @@
      "_slotGenerated": true,
      "materials": {
       "Rebirthbeacon_01": "models/Weapons/tex/T_VMGen_BaseColorMap_8434a0d83855514e40af39765c6a1243.jpg"
-     }
+     },
+     "min": [
+      -0.13790521025657654,
+      4.76837147544984e-09,
+      -0.15225234627723694
+     ],
+     "max": [
+      0.1404678076505661,
+      0.37080708146095276,
+      0.15184587240219116
+     ]
+    },
+    {
+     "name": "Point_Inside",
+     "url": "models/assembly/WheeledTank_Inside_3P.glb",
+     "loc": [
+      0,
+      0,
+      0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_WheeledTank": "models/assembly/T_VMGen_BaseColorMap_48ff9c4e7c4c34f4d6a62706c39e18ff.webp"
+     },
+     "min": [
+      -2.4893147945404053,
+      0.6406337022781372,
+      -1.0259056091308594
+     ],
+     "max": [
+      1.3955538272857666,
+      1.9182343482971191,
+      1.0259069204330444
+     ],
+     "role": "body"
+    },
+    {
+     "name": "bp_Carrier_Weapon_Bar1",
+     "url": "models/assembly/LightMachineGun_Bar_Ani_3P.glb",
+     "loc": [
+      -54.064533,
+      33.999824,
+      318.14285
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "LightMachineGun": "models/assembly/T_VMGen_BaseColorMap_4c610bd9bcd61c2cc9d8938d1b4caa53.webp"
+     },
+     "min": [
+      -0.43133601546287537,
+      -0.2599213421344757,
+      -0.17748147249221802
+     ],
+     "max": [
+      1.031136393547058,
+      0.2501230537891388,
+      0.5840280652046204
+     ]
+    },
+    {
+     "name": "bp_Point_Machinegun_02",
+     "url": "models/assembly/Module_Weaponpedestal_3P.glb",
+     "loc": [
+      -47.064533,
+      33.999824,
+      247.14285
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "Weaponpedestal": "models/assembly/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.webp"
+     },
+     "min": [
+      -0.289499968290329,
+      0,
+      -0.584702730178833
+     ],
+     "max": [
+      0.289499968290329,
+      0.819364607334137,
+      0.29361674189567566
+     ]
+    },
+    {
+     "name": "bp_Point_Scanning",
+     "url": "models/assembly/ADS_3P0.glb",
+     "loc": [
+      -83.436463,
+      -41.300056,
+      254.851956
+     ],
+     "quat": [
+      0.0,
+      -6.108651247516136e-08,
+      0.0,
+      0.9999999999999981
+     ],
+     "materials": {
+      "ADS": "models/assembly/T_VMGen_BaseColorMap_fd42d0ca61eb2c6b0679a704ea202439.webp"
+     },
+     "min": [
+      -0.151620015501976,
+      -3.5762786065873797e-09,
+      -0.151620015501976
+     ],
+     "max": [
+      0.15162000060081482,
+      0.5089002251625061,
+      0.15162000060081482
+     ]
     }
    ],
    "modelWheels": [
@@ -5135,7 +5916,8 @@
      "materials": {
       "MI_Tank_GTQ35_3": "models/Tank_GTQ35/tex/T_VMGen_BaseColorMap_3d6b97f890627b34d85bb40e950fd178.jpg",
       "MI_Tank_GTQ35_6": "models/Tank_GTQ35/tex/T_VMGen_BaseColorMap_b0021cf6fabb134966643a143145f9b4.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -5615,7 +6397,157 @@
      "_slotGenerated": true,
      "materials": {
       "MI_Tank_GTQ35_Bar_02": "models/Weapons/tex/T_VMGen_BaseColorMap_51124273474521e0115c3cb021565808.jpg"
-     }
+     },
+     "min": [
+      -0.03360961750149727,
+      -0.16716404259204865,
+      -0.1998075693845749
+     ],
+     "max": [
+      5.055250644683838,
+      0.35778263211250305,
+      0.1989109367132187
+     ]
+    },
+    {
+     "name": "bp_Point_Scanning1",
+     "url": "models/assembly/Tank_GTQ35_Scanning_01_3P.glb",
+     "loc": [
+      34.97,
+      58.45,
+      234.405
+     ],
+     "quat": [
+      0.0,
+      -6.108651247516136e-08,
+      0.0,
+      0.9999999999999981
+     ],
+     "materials": {
+      "MI_Tank_GTQ35_2": "models/assembly/T_VMGen_BaseColorMap_fa74a4e78ffea67a7622d4abff5a4e28.webp"
+     },
+     "min": [
+      -0.1300111711025238,
+      -0.0041459654457867146,
+      -0.12594157457351685
+     ],
+     "max": [
+      0.10215187072753906,
+      0.24060577154159546,
+      0.13364070653915405
+     ]
+    },
+    {
+     "name": "bp_Tank_GTQ_Scanning_02_Bar1",
+     "url": "models/assembly/Tank_GTQ35_Scanning_02_Bar.glb",
+     "loc": [
+      -189.98686,
+      -100.33518,
+      254.94863
+     ],
+     "quat": [
+      0.0,
+      0.25881904510252074,
+      0.0,
+      0.9659258262890683
+     ],
+     "materials": {
+      "MI_Tank_GTQ35_2": "models/assembly/T_VMGen_BaseColorMap_fa74a4e78ffea67a7622d4abff5a4e28.webp"
+     },
+     "min": [
+      -0.22236350178718567,
+      -0.059658363461494446,
+      -0.12215156108140945
+     ],
+     "max": [
+      0.17625713348388672,
+      0.08260935544967651,
+      0.12215247750282288
+     ]
+    },
+    {
+     "name": "bp_Tank_GTQ_Scanning_02_Bar",
+     "url": "models/assembly/Tank_GTQ35_Scanning_02_Bar.glb",
+     "loc": [
+      -189.98686,
+      100.34589,
+      254.956844
+     ],
+     "quat": [
+      0.0,
+      -0.25881904510252074,
+      0.0,
+      0.9659258262890683
+     ],
+     "materials": {
+      "MI_Tank_GTQ35_2": "models/assembly/T_VMGen_BaseColorMap_fa74a4e78ffea67a7622d4abff5a4e28.webp"
+     },
+     "min": [
+      -0.22236350178718567,
+      -0.059658363461494446,
+      -0.12215156108140945
+     ],
+     "max": [
+      0.17625713348388672,
+      0.08260935544967651,
+      0.12215247750282288
+     ]
+    },
+    {
+     "name": "bp_Tank_GTQ_Scanning_02_Body1",
+     "url": "models/assembly/Tank_GTQ35_Scanning_02_Body.glb",
+     "loc": [
+      -189.98686,
+      -100.33518,
+      216.81863
+     ],
+     "quat": [
+      0.0,
+      0.25881904510252074,
+      0.0,
+      0.9659258262890683
+     ],
+     "materials": {
+      "MI_Tank_GTQ35_2": "models/assembly/T_VMGen_BaseColorMap_fa74a4e78ffea67a7622d4abff5a4e28.webp"
+     },
+     "min": [
+      -0.14981597661972046,
+      -1.678466787780053e-06,
+      -0.20395667850971222
+     ],
+     "max": [
+      0.14981842041015625,
+      0.4723914861679077,
+      0.20398490130901337
+     ]
+    },
+    {
+     "name": "bp_Tank_GTQ_Scanning_02_Body",
+     "url": "models/assembly/Tank_GTQ35_Scanning_02_Body.glb",
+     "loc": [
+      -189.98686,
+      100.34589,
+      216.81863
+     ],
+     "quat": [
+      0.0,
+      -0.25881904510252074,
+      0.0,
+      0.9659258262890683
+     ],
+     "materials": {
+      "MI_Tank_GTQ35_2": "models/assembly/T_VMGen_BaseColorMap_fa74a4e78ffea67a7622d4abff5a4e28.webp"
+     },
+     "min": [
+      -0.14981597661972046,
+      -1.678466787780053e-06,
+      -0.20395667850971222
+     ],
+     "max": [
+      0.14981842041015625,
+      0.4723914861679077,
+      0.20398490130901337
+     ]
     }
    ],
    "modelWheels": [
@@ -7318,9 +8250,9 @@
    "modelParts": [
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -7350,7 +8282,8 @@
      "materials": {
       "MI_AAV7_1": "models/AAV7/tex/T_VMGen_BaseColorMap_a9ee5ad3d18a8077584f62ca4da7ca23.jpg",
       "MI_AAV7_2": "models/AAV7/tex/T_VMGen_BaseColorMap_1aee5e01b10068a0d94ec1633ce16dc8.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -7389,9 +8322,9 @@
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -7421,7 +8354,8 @@
      "materials": {
       "MI_AAV7_1": "models/AAV7/tex/T_VMGen_BaseColorMap_a9ee5ad3d18a8077584f62ca4da7ca23.jpg",
       "MI_Instance_AAV7_4": "models/AAV7/tex/T_VMGen_BaseColorMap_ba84da30155b7c9b778dc26b71fdd702.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -7437,10 +8371,10 @@
      "mount": "root",
      "unplaced": false,
      "quat": [
-      -0.501544,
-      -0.498451,
-      0.498451,
-      0.501544
+      0.5015441420117498,
+      -0.4984510744433175,
+      -0.4984510744433176,
+      0.5015441420117499
      ],
      "name": "AAV7_Back_Door",
      "url": "models/AAV7/AAV7_Back_Door.glb",
@@ -7460,7 +8394,7 @@
     },
     {
      "loc": [
-      223.01466729999999,
+      223.014667,
       -120.042112,
       312.66205
      ],
@@ -7547,8 +8481,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.022322119954413935,
+      0.999750830437635
      ],
      "name": "50mmCannon_3P",
      "url": "models/AAV7/50mmCannon_3P.glb",
@@ -7654,9 +8588,9 @@
      "unplaced": false,
      "quat": [
       0.0,
+      0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Wheel_Capstan",
      "url": "models/AAV7/Wheel_Capstan.glb",
@@ -7689,9 +8623,9 @@
      "unplaced": false,
      "quat": [
       0.0,
+      -0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Wheel_Capstan",
      "url": "models/AAV7/Wheel_Capstan.glb",
@@ -7724,9 +8658,9 @@
      "unplaced": false,
      "quat": [
       0.0,
+      0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Wheel_Inducer",
      "url": "models/AAV7/Wheel_Inducer.glb",
@@ -7759,9 +8693,9 @@
      "unplaced": false,
      "quat": [
       0.0,
+      -0.7071064726529429,
       0.0,
-      0.0,
-      1.0
+      0.7071070897200176
      ],
      "name": "Wheel_Inducer",
      "url": "models/AAV7/Wheel_Inducer.glb",
@@ -7795,8 +8729,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.022322119954413935,
+      0.999750830437635
      ],
      "name": "50mmCannon_02",
      "url": "models/AAV7/50mmCannon_02.glb",
@@ -7836,7 +8770,17 @@
      },
      "slotId": 6,
      "weaponId": 18120000012,
-     "role": "root"
+     "role": "root",
+     "min": [
+      -0.12960100173950195,
+      1.577765359174829e-16,
+      -0.13352999091148376
+     ],
+     "max": [
+      0.1187020018696785,
+      0.4536370038986206,
+      0.1656539887189865
+     ]
     },
     {
      "name": "slot5_18120000047_TOWATMissile_03_Bar_Anim_3P",
@@ -7858,7 +8802,17 @@
      "_slotGenerated": true,
      "materials": {
       "TOWATMissile": "models/Weapons/tex/T_VMGen_BaseColorMap_0451bb99964c3a3821be569920c2f700.jpg"
-     }
+     },
+     "min": [
+      -0.5381603240966797,
+      -0.10290428251028061,
+      -0.17261023819446564
+     ],
+     "max": [
+      1.037936806678772,
+      0.152841255068779,
+      0.17261020839214325
+     ]
     },
     {
      "name": "slot5_18120000047_TOWATMissile_02_Body_3P",
@@ -7880,7 +8834,17 @@
      "_slotGenerated": true,
      "materials": {
       "TOWATMissile": "models/Weapons/tex/T_VMGen_BaseColorMap_0451bb99964c3a3821be569920c2f700.jpg"
-     }
+     },
+     "min": [
+      -0.3461945354938507,
+      -2.791250608424889e-08,
+      -0.5995755791664124
+     ],
+     "max": [
+      0.3050915598869324,
+      0.9172486066818237,
+      0.35910212993621826
+     ]
     },
     {
      "name": "slot5_18120000076_TVMissileStation_Anim_3P",
@@ -7902,7 +8866,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_TVMissileStation": "models/Weapons/tex/T_VMGen_BaseColorMap_b08ee1b006c4dc509eb4e9bef4e2c998.jpg"
-     }
+     },
+     "min": [
+      -0.4390786588191986,
+      -0.29511889815330505,
+      0.008756828494369984
+     ],
+     "max": [
+      0.5042681694030762,
+      0.10527641326189041,
+      0.39305105805397034
+     ]
     },
     {
      "name": "slot5_18120000076_TVMissileStation_Body01_3P",
@@ -7924,7 +8898,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_TVMissileStation": "models/Weapons/tex/T_VMGen_BaseColorMap_b08ee1b006c4dc509eb4e9bef4e2c998.jpg"
-     }
+     },
+     "min": [
+      -0.33664244413375854,
+      -4.1381206017376826e-08,
+      -0.40457576513290405
+     ],
+     "max": [
+      0.30076920986175537,
+      0.9422943592071533,
+      0.5018541812896729
+     ]
     },
     {
      "name": "slot5_18120000075_Module_30mm_Bar_Ani_3P",
@@ -7946,7 +8930,17 @@
      "_slotGenerated": true,
      "materials": {
       "Module_30mm_03": "models/Weapons/tex/T_VMGen_BaseColorMap_4dc5a0de16176664d66023c4851a48cf.jpg"
-     }
+     },
+     "min": [
+      -0.6182782053947449,
+      -0.30342915654182434,
+      -0.5479100346565247
+     ],
+     "max": [
+      1.6536763906478882,
+      0.393127977848053,
+      0.15565191209316254
+     ]
     },
     {
      "name": "slot5_18120000075_Module_Weaponpedestal_3P",
@@ -7968,7 +8962,17 @@
      "_slotGenerated": true,
      "materials": {
       "Weaponpedestal": "models/Weapons/tex/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.jpg"
-     }
+     },
+     "min": [
+      -0.289499968290329,
+      0,
+      -0.584702730178833
+     ],
+     "max": [
+      0.289499968290329,
+      0.819364607334137,
+      0.29361674189567566
+     ]
     },
     {
      "name": "slot6_18120000026_Rebirthbeacon_Bar_Ani_3P",
@@ -7990,7 +8994,17 @@
      "_slotGenerated": true,
      "materials": {
       "Rebirthbeacon_02": "models/Weapons/tex/T_VMGen_BaseColorMap_72dfacbb1a7ae645585f98ff9afd6f3f.jpg"
-     }
+     },
+     "min": [
+      -0.17488516867160797,
+      -0.10638883709907532,
+      -0.09011001139879227
+     ],
+     "max": [
+      0.23428787291049957,
+      0.11432056874036789,
+      0.09011010825634003
+     ]
     },
     {
      "name": "slot6_18120000026_Rebirthbeacon_Body_01_3P",
@@ -8012,7 +9026,17 @@
      "_slotGenerated": true,
      "materials": {
       "Rebirthbeacon_01": "models/Weapons/tex/T_VMGen_BaseColorMap_8434a0d83855514e40af39765c6a1243.jpg"
-     }
+     },
+     "min": [
+      -0.13790521025657654,
+      4.76837147544984e-09,
+      -0.15225234627723694
+     ],
+     "max": [
+      0.1404678076505661,
+      0.37080708146095276,
+      0.15184587240219116
+     ]
     },
     {
      "name": "slot6_18120000024_ShrapnelLauncher_Bar_Ani_3P",
@@ -8034,7 +9058,17 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.2159467488527298,
+      -0.07047680020332336,
+      -0.037295129150152206
+     ],
+     "max": [
+      0.25028738379478455,
+      0.10208085924386978,
+      0.161519855260849
+     ]
     },
     {
      "name": "slot6_18120000024_ShrapnelLauncher_Body1_3P",
@@ -8056,7 +9090,45 @@
      "_slotGenerated": true,
      "materials": {
       "ShrapnelLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_a49a85325a71a03e650a73439abd0c16.jpg"
-     }
+     },
+     "min": [
+      -0.12151147425174713,
+      0.0003820097481366247,
+      -0.11999206244945526
+     ],
+     "max": [
+      0.12116428464651108,
+      0.33109092712402344,
+      0.12268371134996414
+     ]
+    },
+    {
+     "name": "bp_Point_Scanning1",
+     "url": "models/assembly/Scanning.glb",
+     "loc": [
+      346.9091,
+      -98.58163,
+      271.82794
+     ],
+     "quat": [
+      0.0,
+      -6.108650113052121e-08,
+      0.0,
+      0.9999999999999981
+     ],
+     "materials": {
+      "MI_AAV7_1": "models/assembly/T_VMGen_BaseColorMap_a9ee5ad3d18a8077584f62ca4da7ca23.webp"
+     },
+     "min": [
+      -0.2315182387828827,
+      -0.01753356121480465,
+      -0.22298233211040497
+     ],
+     "max": [
+      0.23965422809123993,
+      0.3605251908302307,
+      0.23225821554660797
+     ]
     }
    ],
    "modelWheels": [
@@ -9515,7 +10587,8 @@
      "materials": {
       "MI_CSVP4_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_8ac3840595820bd9f228aec456fb403f.jpg",
       "MI_CSVP4_Light": "models/CSVP4/tex/T_VMGen_BaseColorMap_84f25f9486ec59f60dd0ec2b74a580bf.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -9550,7 +10623,8 @@
      ],
      "materials": {
       "MI_CSVP4_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_8ac3840595820bd9f228aec456fb403f.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -9625,8 +10699,8 @@
     {
      "loc": [
       -212.47623,
-      -68.72081134,
-      117.94894599999999
+      -68.720811,
+      117.948946
      ],
      "rot": [
       0.0,
@@ -9638,8 +10712,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.37783071943376617,
+      0.9258746931697414
      ],
      "name": "CSVP4_Supporting_03",
      "url": "models/CSVP4/CSVP4_Supporting_03.glb",
@@ -9660,8 +10734,8 @@
     {
      "loc": [
       -212.4762,
-      68.72070345,
-      117.94894599999999
+      68.720703,
+      117.948946
      ],
      "rot": [
       0.0,
@@ -9673,8 +10747,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.37783071943376617,
+      0.9258746931697414
      ],
      "name": "CSVP4_Supporting_04",
      "url": "models/CSVP4/CSVP4_Supporting_04.glb",
@@ -9731,7 +10805,7 @@
      "loc": [
       -198.047887,
       -1e-06,
-      126.04235600000001
+      126.042356
      ],
      "rot": [
       0.0,
@@ -9743,8 +10817,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.21643961393810288,
+      0.9762960071199334
      ],
      "name": "CSVP4_Weapon_01_3P_A",
      "url": "models/CSVP4/CSVP4_Weapon_01_3P_A.glb",
@@ -9919,7 +10993,17 @@
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -1.0969125032424927,
+      -0.19114653766155243,
+      -1.1565420627593994
+     ],
+     "max": [
+      2.8107218742370605,
+      0.9631438255310059,
+      1.1565420627593994
+     ]
     },
     {
      "name": "CSVP4_Rocket_Supporting_03",
@@ -9930,14 +11014,24 @@
       102.168
      ],
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      1.2486620019628897e-07,
+      3.445935492351427e-07,
+      0.3406812511944119,
+      0.9401788580288729
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -0.062493130564689636,
+      -0.5832363963127136,
+      -0.14403526484966278
+     ],
+     "max": [
+      0.06293502449989319,
+      0.04066474735736847,
+      0.03687557205557823
+     ]
     },
     {
      "name": "CSVP4_Rocket_Supporting_04",
@@ -9948,86 +11042,136 @@
       102.168
      ],
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      1.2486620019628897e-07,
+      3.445935492351427e-07,
+      0.3406812511944119,
+      0.9401788580288729
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -0.062493130564689636,
+      -0.5832363963127136,
+      -0.036870572715997696
+     ],
+     "max": [
+      0.06293502449989319,
+      0.04066474735736847,
+      0.1453549563884735
+     ]
     },
     {
      "name": "CSVP4_Rocket_Supporting_05",
      "url": "models/CSVP4/CSVP4_Rocket_Supporting_05.glb",
      "loc": [
-      -129.17485,
-      -54.0,
-      60.0
+      -203.845906,
+      -56.815018,
+      70.917349
      ],
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      1.2486620019628897e-07,
+      3.445935492351427e-07,
+      0.3406812511944119,
+      0.9401788580288729
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -0.04720809683203697,
+      -0.24214337766170502,
+      -0.0537664033472538
+     ],
+     "max": [
+      0.047649383544921875,
+      0.1944316178560257,
+      0.05372421070933342
+     ]
     },
     {
      "name": "CSVP4_Rocket_Supporting_06",
      "url": "models/CSVP4/CSVP4_Rocket_Supporting_06.glb",
      "loc": [
-      -129.17485,
-      54.0,
-      60.0
+      -203.845918,
+      56.815006,
+      70.917329
      ],
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      1.2486620019628897e-07,
+      3.445935492351427e-07,
+      0.3406812511944119,
+      0.9401788580288729
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -0.04720824956893921,
+      -0.2421433925628662,
+      -0.05372421070933342
+     ],
+     "max": [
+      0.04764923080801964,
+      0.1944316178560257,
+      0.0537664033472538
+     ]
     },
     {
      "name": "CSVP4_Rocket_Supporting_07",
      "url": "models/CSVP4/CSVP4_Rocket_Supporting_07.glb",
      "loc": [
-      -129.17485,
-      0.0,
-      80.0
+      -191.362307,
+      -56.815024,
+      55.953606
      ],
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      3.3165406957067847e-07,
+      1.560187817640555e-07,
+      0.9048751640351054,
+      0.42567703427869674
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -0.24291151762008667,
+      -0.04598372429609299,
+      -0.24315349757671356
+     ],
+     "max": [
+      0.22004134953022003,
+      0.05278083682060242,
+      0.24310997128486633
+     ]
     },
     {
      "name": "CSVP4_Rocket_Supporting_08",
      "url": "models/CSVP4/CSVP4_Rocket_Supporting_08.glb",
      "loc": [
-      -129.17485,
-      0.0,
-      80.0
+      -191.362335,
+      56.815004,
+      55.953582
      ],
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      3.3165406957067847e-07,
+      1.560187817640555e-07,
+      0.9048751640351054,
+      0.42567703427869674
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -0.24291151762008667,
+      -0.04598388448357582,
+      -0.24310988187789917
+     ],
+     "max": [
+      0.22004134953022003,
+      0.05278068408370018,
+      0.24315357208251953
+     ]
     },
     {
      "name": "Rocket_Weapon_Body_3P",
@@ -10045,15 +11189,25 @@
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -0.40541791915893555,
+      -0.0041929627768695354,
+      -1.0142027139663696
+     ],
+     "max": [
+      0.49867337942123413,
+      1.443292498588562,
+      0.7768871784210205
+     ]
     },
     {
      "name": "Rocket_Weapon_Bar_3P",
      "url": "models/CSVP4/Rocket_Weapon_Bar_3P.glb",
      "loc": [
-      6.96372,
-      0.0,
-      40.59397
+      -159.33702,
+      2e-06,
+      140.94969
      ],
      "quat": [
       0.0,
@@ -10063,7 +11217,355 @@
      ],
      "materials": {
       "MI_CSVP4_Rocket": "models/CSVP4/T_VMGen_BaseColorMap_1392467ea7ac1d85906b327953031016.png"
-     }
+     },
+     "min": [
+      -0.6432827711105347,
+      -0.06487441807985306,
+      -0.6847910284996033
+     ],
+     "max": [
+      0.7671735882759094,
+      0.6743254065513611,
+      0.6847911477088928
+     ]
+    },
+    {
+     "name": "bp_CSVP4_Body_03",
+     "url": "models/CSVP4/CSVP4_Body_03.glb",
+     "loc": [
+      -94.041176,
+      0.0,
+      100.05126
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Light": "models/CSVP4/tex/T_VMGen_BaseColorMap_84f25f9486ec59f60dd0ec2b74a580bf.jpg",
+      "MI_CSVP4_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_8ac3840595820bd9f228aec456fb403f.jpg",
+      "MI_CSVP4_02": "models/CSVP4/tex/T_VMGen_BaseColorMap_b2ac113b8448913025d03a23f97674e6.jpg"
+     },
+     "min": [
+      -1.0961371660232544,
+      -0.15460821986198425,
+      -1.1565425395965576
+     ],
+     "max": [
+      2.448911428451538,
+      1.562097430229187,
+      1.1565425395965576
+     ]
+    },
+    {
+     "name": "bp_Point_Turret",
+     "url": "models/Weapons/CSVP4_Weapon_02_Body02_3P.glb",
+     "loc": [
+      0.0,
+      0.0,
+      227.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_8ac3840595820bd9f228aec456fb403f.jpg"
+     },
+     "min": [
+      -0.19757652282714844,
+      1.8119811784345075e-07,
+      -0.12009911984205246
+     ],
+     "max": [
+      0.10724575817584991,
+      0.33277636766433716,
+      0.32731327414512634
+     ]
+    },
+    {
+     "name": "bp_Point_Machinegun_01",
+     "url": "models/Weapons/CSVP4_Weapon_02_3P_A.glb",
+     "loc": [
+      -6.035634,
+      6.012691,
+      256.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_Weapon_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_77726ced4722647a2dd9cf1257c78974.jpg"
+     },
+     "min": [
+      -0.25460848212242126,
+      -0.10936596989631653,
+      -0.374379426240921
+     ],
+     "max": [
+      0.4250154495239258,
+      0.08114518970251083,
+      0.09278873354196548
+     ]
+    },
+    {
+     "name": "bp_CSVP4_Gatlin_Base04",
+     "url": "models/assembly/CSVP4_Weapon_02_Body01_3P.glb",
+     "loc": [
+      0.0,
+      0.0,
+      212.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_01": "models/assembly/T_VMGen_BaseColorMap_8ac3840595820bd9f228aec456fb403f.webp"
+     },
+     "min": [
+      -0.19634655117988586,
+      -6.347656017169356e-05,
+      -0.15066581964492798
+     ],
+     "max": [
+      0.16633296012878418,
+      0.1447836309671402,
+      0.15066610276699066
+     ]
+    },
+    {
+     "name": "bp_CSVP4_Gatlin_Base02",
+     "url": "models/CSVP4/CSVP4_Gatlin_Base02.glb",
+     "loc": [
+      -43.0,
+      -84.0,
+      130.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_8ac3840595820bd9f228aec456fb403f.jpg"
+     },
+     "min": [
+      -0.04383145645260811,
+      -0.010877885855734348,
+      -0.3119940161705017
+     ],
+     "max": [
+      0.3042738735675812,
+      0.1313564032316208,
+      0.04932013526558876
+     ]
+    },
+    {
+     "name": "bp_CSVP4_Gatlin_Base03",
+     "url": "models/CSVP4/CSVP4_Gatlin_Base01.glb",
+     "loc": [
+      -43.0,
+      84.0,
+      130.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_8ac3840595820bd9f228aec456fb403f.jpg"
+     },
+     "min": [
+      -0.04766950383782387,
+      -0.00878346897661686,
+      -0.04046225547790527
+     ],
+     "max": [
+      0.30754321813583374,
+      0.13389675319194794,
+      0.316166490316391
+     ]
+    },
+    {
+     "name": "bp_CSVP4_Gatlin_A_02_3P_Body",
+     "url": "models/CSVP4/CSVP4_Gatlin_A_02_3P_Body.glb",
+     "loc": [
+      -43.0,
+      84.0,
+      130.0
+     ],
+     "quat": [
+      0.0,
+      -0.7071070897200176,
+      0.0,
+      0.7071064726529428
+     ],
+     "materials": {
+      "MI_CSVP4_Weapon_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_77726ced4722647a2dd9cf1257c78974.jpg"
+     },
+     "min": [
+      -0.02541287988424301,
+      0.122400663793087,
+      -0.025213493034243584
+     ],
+     "max": [
+      0.02527879923582077,
+      0.3078896999359131,
+      0.0897257998585701
+     ]
+    },
+    {
+     "name": "bp_CSVP4_Gatlin_A_02_3P_Body1",
+     "url": "models/CSVP4/CSVP4_Gatlin_A_02_3P_Body.glb",
+     "loc": [
+      -43.0,
+      -84.0,
+      130.0
+     ],
+     "quat": [
+      0.0,
+      0.7071075216666495,
+      0.0,
+      0.7071060407056701
+     ],
+     "materials": {
+      "MI_CSVP4_Weapon_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_77726ced4722647a2dd9cf1257c78974.jpg"
+     },
+     "min": [
+      -0.02541287988424301,
+      0.122400663793087,
+      -0.025213493034243584
+     ],
+     "max": [
+      0.02527879923582077,
+      0.3078896999359131,
+      0.0897257998585701
+     ]
+    },
+    {
+     "name": "bp_CSVP4_Gatlin_A_02_3P",
+     "url": "models/CSVP4/CSVP4_Gatlin_A_02_3P.glb",
+     "loc": [
+      -42.860659,
+      84.312402,
+      158.200947
+     ],
+     "quat": [
+      0.0,
+      -0.7071070897200176,
+      0.0,
+      0.7071064726529428
+     ],
+     "materials": {
+      "MI_CSVP4_Weapon_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_77726ced4722647a2dd9cf1257c78974.jpg"
+     },
+     "min": [
+      -0.290776789188385,
+      -0.10942143201828003,
+      -0.26717111468315125
+     ],
+     "max": [
+      0.42523491382598877,
+      0.08108974248170853,
+      0.15212807059288025
+     ]
+    },
+    {
+     "name": "bp_CSVP4_Gatlin_A_02_3P1",
+     "url": "models/CSVP4/CSVP4_Gatlin_A_02_3P.glb",
+     "loc": [
+      -43.139342,
+      -84.312402,
+      158.200947
+     ],
+     "quat": [
+      0.0,
+      0.7071075216666495,
+      0.0,
+      0.7071060407056701
+     ],
+     "materials": {
+      "MI_CSVP4_Weapon_01": "models/CSVP4/tex/T_VMGen_BaseColorMap_77726ced4722647a2dd9cf1257c78974.jpg"
+     },
+     "min": [
+      -0.290776789188385,
+      -0.10942143201828003,
+      -0.26717111468315125
+     ],
+     "max": [
+      0.42523491382598877,
+      0.08108974248170853,
+      0.15212807059288025
+     ]
+    },
+    {
+     "name": "bp_Tank_GTQ_Scanning_02_Body1",
+     "url": "models/assembly/CSVP4_part_L.glb",
+     "loc": [
+      -145.0,
+      -78.000015,
+      166.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_02": "models/assembly/T_VMGen_BaseColorMap_b2ac113b8448913025d03a23f97674e6.webp"
+     },
+     "min": [
+      -0.12385589629411697,
+      0.018697967752814293,
+      -0.1488301008939743
+     ],
+     "max": [
+      0.12415618449449539,
+      0.3381902873516083,
+      0.11471603065729141
+     ]
+    },
+    {
+     "name": "bp_Tank_GTQ_Scanning_02_Body",
+     "url": "models/assembly/CSVP4_part_R.glb",
+     "loc": [
+      -145.0,
+      78.0,
+      166.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_CSVP4_02": "models/assembly/T_VMGen_BaseColorMap_b2ac113b8448913025d03a23f97674e6.webp"
+     },
+     "min": [
+      -0.1240374743938446,
+      0.0186973474919796,
+      -0.11471831798553467
+     ],
+     "max": [
+      0.12397461384534836,
+      0.3381896913051605,
+      0.14882783591747284
+     ]
     }
    ],
    "modelWheels": [
@@ -10329,7 +11831,19 @@
       "CSVP4_Base",
       "CSVP4_Gatlin_A_02_3P",
       "CSVP4_Gatlin_A_02_3P_Body",
-      "CSVP4_Gatlin_Base01"
+      "CSVP4_Gatlin_Base01",
+      "bp_CSVP4_Body_03",
+      "bp_Point_Turret",
+      "bp_Point_Machinegun_01",
+      "bp_CSVP4_Gatlin_Base04",
+      "bp_CSVP4_Gatlin_Base02",
+      "bp_CSVP4_Gatlin_Base03",
+      "bp_CSVP4_Gatlin_A_02_3P_Body",
+      "bp_CSVP4_Gatlin_A_02_3P_Body1",
+      "bp_CSVP4_Gatlin_A_02_3P",
+      "bp_CSVP4_Gatlin_A_02_3P1",
+      "bp_Tank_GTQ_Scanning_02_Body1",
+      "bp_Tank_GTQ_Scanning_02_Body"
      ]
     },
     {
@@ -10424,7 +11938,8 @@
      "materials": {
       "MI_tank_M1_3": "models/TankM1/tex/T_VMGen_BaseColorMap_8bbc5bbbfb88fabc908beb823cef0d5f.jpg",
       "MI_tank_M1_5": "models/TankM1/tex/T_VMGen_BaseColorMap_a78d81eb4dc01a28b356addae5e5e89f.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -10463,39 +11978,32 @@
      }
     },
     {
+     "name": "bp_main",
+     "url": "models/Weapons/tank_M1_Bar_02_3P.glb",
      "loc": [
-      54.78454000000001,
+      54.78454,
       0.0,
       215.0
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
       0.0,
       0.0,
       0.0,
       1.0
      ],
-     "name": "tank_M1_MainGun_3P_2",
-     "url": "models/TankM1/tank_M1_MainGun_3P_2.glb",
+     "materials": {
+      "MI_tank_M1_Bar_02": "models/Weapons/tex/T_VMGen_BaseColorMap_1fc9709147302feee9615adf73c3ca48.jpg"
+     },
      "min": [
-      -0.10420097410678864,
-      -0.2926463186740875,
-      -0.3289159834384918
+      -0.0320473276078701,
+      -0.22581297159194946,
+      -0.3345434367656708
      ],
      "max": [
-      5.715674877166748,
-      0.3121868968009949,
-      0.32891422510147095
-     ],
-     "materials": {
-      "MI_tank_M1_1": "models/TankM1/tex/T_VMGen_BaseColorMap_6868efa509690b930954c3a4ec77216c.jpg"
-     }
+      5.2340874671936035,
+      0.4633517861366272,
+      0.33454352617263794
+     ]
     },
     {
      "loc": [
@@ -10531,10 +12039,351 @@
      "materials": {
       "MI_Instance_tank_M1_4": "models/TankM1/tex/T_VMGen_BaseColorMap_f1893c876d8541cb47c1a8fa040d7952.jpg"
      }
+    },
+    {
+     "name": "bp_Point_Scanning1",
+     "url": "models/assembly/Scanning_3P.glb",
+     "loc": [
+      -23.5,
+      13.0,
+      278.25516
+     ],
+     "quat": [
+      0.0,
+      -6.108651247516136e-08,
+      0.0,
+      0.9999999999999981
+     ],
+     "materials": {
+      "MI_tank_M1_2": "models/assembly/T_VMGen_BaseColorMap_4112c850ee60e0bd0cf9f3e22e0d7dde.webp"
+     },
+     "min": [
+      -0.1395181268453598,
+      -0.037569884210824966,
+      -0.13951392471790314
+     ],
+     "max": [
+      0.13951873779296875,
+      0.32411468029022217,
+      0.13952292501926422
+     ]
+    },
+    {
+     "name": "bp_Point_Scanning",
+     "url": "models/assembly/ADS_3P0.glb",
+     "loc": [
+      -193.2154,
+      98.0,
+      268.25516
+     ],
+     "quat": [
+      0.0,
+      -5.960462583845693e-08,
+      0.0,
+      0.9999999999999982
+     ],
+     "materials": {
+      "ADS": "models/assembly/T_VMGen_BaseColorMap_fd42d0ca61eb2c6b0679a704ea202439.webp"
+     },
+     "min": [
+      -0.151620015501976,
+      -3.5762786065873797e-09,
+      -0.151620015501976
+     ],
+     "max": [
+      0.15162000060081482,
+      0.5089002251625061,
+      0.15162000060081482
+     ]
+    },
+    {
+     "name": "bp_Carrier_Weapon_Bar1",
+     "url": "models/AgainstBoat/Carrier_Weapon_Bar_Ani_3P.glb",
+     "loc": [
+      -121.999998,
+      -79.0,
+      330.31882
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "Carrier_Weapon_Turret01": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_271894497f33fb3a9f3dd73c6c54dc6f.jpg"
+     },
+     "min": [
+      -0.4601382315158844,
+      -0.11874557286500931,
+      -0.10993906855583191
+     ],
+     "max": [
+      1.0213412046432495,
+      0.16781608760356903,
+      0.15257848799228668
+     ]
+    },
+    {
+     "name": "bp_Carrier_Weapon_Bar2",
+     "url": "models/AAV7/40mmweaponstation_03_Anim_3P.glb",
+     "loc": [
+      -62.0,
+      119.0,
+      308.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "40mmweaponstation": "models/AAV7/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
+     },
+     "min": [
+      -0.20301634073257446,
+      -0.06525352597236633,
+      -0.0660087987780571
+     ],
+     "max": [
+      0.24607065320014954,
+      0.06300849467515945,
+      0.06614160537719727
+     ]
+    },
+    {
+     "name": "bp_Point_Machinegun_02",
+     "url": "models/AgainstBoat/Carrier_Weapon_Body_3P.glb",
+     "loc": [
+      -121.999998,
+      -79.0,
+      268.31882
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "Carrier_Weapon_Turret01": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_271894497f33fb3a9f3dd73c6c54dc6f.jpg"
+     },
+     "min": [
+      -0.5156120657920837,
+      0.0005112123908475041,
+      -0.3437713086605072
+     ],
+     "max": [
+      0.39932844042778015,
+      0.8633134365081787,
+      0.5053277611732483
+     ]
+    },
+    {
+     "name": "bp_Point_Machinegun_03",
+     "url": "models/LAV25/40mmweaponstation_02_Bady_3P.glb",
+     "loc": [
+      -62.0,
+      119.0,
+      268.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "40mmweaponstation": "models/LAV25/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
+     },
+     "min": [
+      -0.12960100173950195,
+      1.577765359174829e-16,
+      -0.13352999091148376
+     ],
+     "max": [
+      0.1187020018696785,
+      0.4536370038986206,
+      0.1656539887189865
+     ]
     }
    ],
    "modelWheels": [],
-   "modelTracks": [],
+   "modelTracks": [
+    {
+     "name": "track_3P",
+     "url": "models/assembly/track_3P.glb",
+     "loc": [
+      0.0,
+      -154.0,
+      0.0
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "MI_Instance_tank_M1_4": "models/assembly/T_VMGen_BaseColorMap_f1893c876d8541cb47c1a8fa040d7952.webp"
+     },
+     "min": [
+      -0.13485747575759888,
+      -1.4305114426349519e-08,
+      -0.322121798992157
+     ],
+     "max": [
+      0.1348472684621811,
+      0.1908259391784668,
+      0.32140272855758667
+     ],
+     "points": [
+      [
+       -476.11652,
+       7.9283752,
+       133.75977
+      ],
+      [
+       -452.24274,
+       8.944107,
+       58.513084
+      ],
+      [
+       -328.5383,
+       8.401947,
+       0.13059616
+      ],
+      [
+       -248.67868,
+       8.4019165,
+       -0.7860756
+      ],
+      [
+       -169.45378,
+       8.401886,
+       -0.7860756
+      ],
+      [
+       -92.25338,
+       8.40184,
+       -2.3382912
+      ],
+      [
+       -14.112669,
+       8.40181,
+       -2.3382912
+      ],
+      [
+       67.429955,
+       8.401764,
+       -2.3382912
+      ],
+      [
+       164.7428,
+       8.401718,
+       -1.0633202
+      ],
+      [
+       290.9552,
+       5.8468933,
+       52.503094
+      ],
+      [
+       317.56747,
+       7.4933624,
+       106.87319
+      ]
+     ],
+     "size": 20.0
+    },
+    {
+     "name": "track_3P",
+     "url": "models/assembly/track_3P.glb",
+     "loc": [
+      0.0,
+      154.0,
+      0.0
+     ],
+     "quat": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "materials": {
+      "MI_Instance_tank_M1_4": "models/assembly/T_VMGen_BaseColorMap_f1893c876d8541cb47c1a8fa040d7952.webp"
+     },
+     "min": [
+      -0.13485747575759888,
+      -1.4305114426349519e-08,
+      -0.322121798992157
+     ],
+     "max": [
+      0.1348472684621811,
+      0.1908259391784668,
+      0.32140272855758667
+     ],
+     "points": [
+      [
+       -483.68173,
+       -6.569809,
+       115.03426
+      ],
+      [
+       -440.86725,
+       -7.9645386,
+       47.483616
+      ],
+      [
+       -328.53815,
+       -8.401642,
+       0.13059616
+      ],
+      [
+       -248.67854,
+       -8.401672,
+       -0.7860756
+      ],
+      [
+       -169.45364,
+       -8.401718,
+       -0.7860756
+      ],
+      [
+       -92.25323,
+       -8.401749,
+       -2.3382912
+      ],
+      [
+       -14.112524,
+       -8.401779,
+       -2.3382912
+      ],
+      [
+       67.43009,
+       -8.401825,
+       -2.3382912
+      ],
+      [
+       164.7428,
+       -8.401871,
+       -1.0633202
+      ],
+      [
+       290.60696,
+       -14.956055,
+       52.18304
+      ],
+      [
+       317.46033,
+       -15.032394,
+       106.925446
+      ]
+     ],
+     "size": 20.0
+    }
+   ],
    "collisionMeshes": [
     {
      "name": "tank_M1_Turret_COL",
@@ -11676,7 +13525,8 @@
      "materials": {
       "MI_AAV7_1": "models/AAV7/tex/T_VMGen_BaseColorMap_a9ee5ad3d18a8077584f62ca4da7ca23.jpg",
       "MI_AAV7_2": "models/AAV7/tex/T_VMGen_BaseColorMap_1aee5e01b10068a0d94ec1633ce16dc8.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -11747,7 +13597,8 @@
      "materials": {
       "MI_AAV7_1": "models/AAV7/tex/T_VMGen_BaseColorMap_a9ee5ad3d18a8077584f62ca4da7ca23.jpg",
       "MI_Instance_AAV7_4": "models/AAV7/tex/T_VMGen_BaseColorMap_ba84da30155b7c9b778dc26b71fdd702.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -11852,41 +13703,6 @@
      ],
      "materials": {
       "MI_AAV7_3": "models/AAV7/tex/T_VMGen_BaseColorMap_0b947d4ff84e200e0352a6f7e4a52f1d.jpg"
-     }
-    },
-    {
-     "loc": [
-      -199.28987,
-      -99.13555,
-      254.35333
-     ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
-     "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
-     ],
-     "name": "50mmCannon_3P",
-     "url": "models/AAV7/50mmCannon_3P.glb",
-     "min": [
-      -0.7824233770370483,
-      0.3126314580440521,
-      -0.691955029964447
-     ],
-     "max": [
-      2.098336696624756,
-      0.8610936403274536,
-      0.8343746662139893
-     ],
-     "materials": {
-      "MI_50mmCannon": "models/AAV7/tex/T_VMGen_BaseColorMap_896fbd6dfbc05d1c4294a49eb2bab940.jpg"
      }
     },
     {
@@ -12100,39 +13916,146 @@
      }
     },
     {
+     "name": "bp_Point_Scanning1",
+     "url": "models/assembly/Scanning.glb",
+     "loc": [
+      346.9091,
+      -98.58163,
+      271.82794
+     ],
+     "quat": [
+      0.0,
+      -6.108650113052121e-08,
+      0.0,
+      0.9999999999999981
+     ],
+     "materials": {
+      "MI_AAV7_1": "models/assembly/T_VMGen_BaseColorMap_a9ee5ad3d18a8077584f62ca4da7ca23.webp"
+     },
+     "min": [
+      -0.2315182387828827,
+      -0.01753356121480465,
+      -0.22298233211040497
+     ],
+     "max": [
+      0.23965422809123993,
+      0.3605251908302307,
+      0.23225821554660797
+     ]
+    },
+    {
+     "name": "bp_Point_Scanning",
+     "url": "models/assembly/ADS_3P0.glb",
+     "loc": [
+      110.0,
+      0.0,
+      260.0
+     ],
+     "quat": [
+      0.0,
+      -6.108651247516136e-08,
+      0.0,
+      0.9999999999999981
+     ],
+     "materials": {
+      "ADS": "models/assembly/T_VMGen_BaseColorMap_fd42d0ca61eb2c6b0679a704ea202439.webp"
+     },
+     "min": [
+      -0.151620015501976,
+      -3.5762786065873797e-09,
+      -0.151620015501976
+     ],
+     "max": [
+      0.15162000060081482,
+      0.5089002251625061,
+      0.15162000060081482
+     ]
+    },
+    {
+     "name": "bp_Tank_Gun_02",
+     "url": "models/assembly/Module_Weaponpedestal_3P.glb",
      "loc": [
       -199.28987,
       -99.13555,
       254.35333
      ],
-     "rot": [
+     "quat": [
       0.0,
       0.0,
-      0.0
+      0.022322119954413935,
+      0.999750830437635
      ],
-     "mount": "root",
-     "unplaced": false,
+     "materials": {
+      "Weaponpedestal": "models/assembly/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.webp"
+     },
+     "min": [
+      -0.289499968290329,
+      0,
+      -0.584702730178833
+     ],
+     "max": [
+      0.289499968290329,
+      0.819364607334137,
+      0.29361674189567566
+     ]
+    },
+    {
+     "name": "bp_Tank_Bar_Gun_02",
+     "url": "models/Weapons/Module_30mm_Bar_Ani_3P.glb",
+     "loc": [
+      -215.133434,
+      -99.13555,
+      317.70932
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.022322119954413935,
+      0.999750830437635
+     ],
+     "materials": {
+      "Module_30mm_03": "models/Weapons/tex/T_VMGen_BaseColorMap_4dc5a0de16176664d66023c4851a48cf.jpg"
+     },
+     "min": [
+      -0.6182782053947449,
+      -0.30342915654182434,
+      -0.5479100346565247
+     ],
+     "max": [
+      1.6536763906478882,
+      0.393127977848053,
+      0.15565191209316254
+     ]
+    },
+    {
+     "name": "40mmweaponstation_02_Bady_3P",
+     "url": "models/Weapons/40mmweaponstation_02_Bady_3P.glb",
+     "loc": [
+      223.014667,
+      -120.042112,
+      272.66205
+     ],
      "quat": [
       0.0,
       0.0,
       0.0,
       1.0
      ],
-     "name": "50mmCannon_02",
-     "url": "models/AAV7/50mmCannon_02.glb",
+     "materials": {
+      "40mmweaponstation": "models/Weapons/tex/T_VMGen_BaseColorMap_537edd57fa4683a3196fa216b5865429.jpg"
+     },
+     "weaponId": 18120000012,
+     "role": "root",
      "min": [
-      -0.522268533706665,
-      -0.0005896186921745539,
-      -0.5766529440879822
+      -0.12960100173950195,
+      1.577765359174829e-16,
+      -0.13352999091148376
      ],
      "max": [
-      0.5448837876319885,
-      1.1718138456344604,
-      0.576653778553009
-     ],
-     "materials": {
-      "MI_50mmCannon": "models/AAV7/tex/T_VMGen_BaseColorMap_896fbd6dfbc05d1c4294a49eb2bab940.jpg"
-     }
+      0.1187020018696785,
+      0.4536370038986206,
+      0.1656539887189865
+     ]
     }
    ],
    "modelWheels": [
@@ -13494,7 +15417,8 @@
       "MI_ORV_02": "models/ORV/tex/T_VMGen_BaseColorMap_bdfd179b31028f9073bf3b850447f5a7.jpg",
       "MI_ORV_glass": "models/ORV/tex/T_VMGen_BaseColorMap_6810b6c0d393b13260ab18349585676e.jpg",
       "MI_Instance_ORV_tire": "models/ORV/tex/T_VMGen_BaseColorMap_53c9419483e512434aea49195520dc17.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -13634,7 +15558,8 @@
      ],
      "materials": {
       "MI_ORV_01": "models/ORV/tex/T_VMGen_BaseColorMap_06fac8239102f2e90aff644a62ed657b.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "name": "orvslot5_default_gun",
@@ -13655,7 +15580,17 @@
      "role": "gun",
      "materials": {
       "LightMachineGun": "models/Weapons/tex/T_VMGen_BaseColorMap_4c610bd9bcd61c2cc9d8938d1b4caa53.jpg"
-     }
+     },
+     "min": [
+      -0.43133601546287537,
+      -0.2599213421344757,
+      -0.17748147249221802
+     ],
+     "max": [
+      1.031136393547058,
+      0.2501230537891388,
+      0.5840280652046204
+     ]
     },
     {
      "name": "orvslot5_default_root",
@@ -13676,7 +15611,17 @@
      "role": "root",
      "materials": {
       "Weaponpedestal": "models/Weapons/tex/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.jpg"
-     }
+     },
+     "min": [
+      -0.289499968290329,
+      0,
+      -0.584702730178833
+     ],
+     "max": [
+      0.289499968290329,
+      0.819364607334137,
+      0.29361674189567566
+     ]
     },
     {
      "name": "orvslot5_hmg_gun",
@@ -13697,7 +15642,17 @@
      "role": "gun",
      "materials": {
       "Carrier_Weapon_Turret01": "models/Weapons/tex/T_VMGen_BaseColorMap_271894497f33fb3a9f3dd73c6c54dc6f.jpg"
-     }
+     },
+     "min": [
+      -0.4601382315158844,
+      -0.11874557286500931,
+      -0.10993906855583191
+     ],
+     "max": [
+      1.0213412046432495,
+      0.16781608760356903,
+      0.15257848799228668
+     ]
     },
     {
      "name": "orvslot5_hmg_root",
@@ -13718,7 +15673,17 @@
      "role": "root",
      "materials": {
       "Carrier_Weapon_Turret01": "models/Weapons/tex/T_VMGen_BaseColorMap_271894497f33fb3a9f3dd73c6c54dc6f.jpg"
-     }
+     },
+     "min": [
+      -0.5156120657920837,
+      0.0005112123908475041,
+      -0.3437713086605072
+     ],
+     "max": [
+      0.39932844042778015,
+      0.8633134365081787,
+      0.5053277611732483
+     ]
     },
     {
      "name": "orvslot5_40mm_gun",
@@ -13739,7 +15704,17 @@
      "role": "gun",
      "materials": {
       "Appearance_Base": "models/Weapons/tex/T_VMGen_BaseColorMap_81bd8b39a16f58b340a005cb801cf4a0.jpg"
-     }
+     },
+     "min": [
+      -0.3210093379020691,
+      -0.314918577671051,
+      -0.18218258023262024
+     ],
+     "max": [
+      0.9500604867935181,
+      0.17706267535686493,
+      0.5853394269943237
+     ]
     },
     {
      "name": "orvslot5_40mm_root",
@@ -13760,7 +15735,17 @@
      "role": "root",
      "materials": {
       "Weaponpedestal": "models/Weapons/tex/T_VMGen_BaseColorMap_6ee8911f69d56a5af6beae213942f2f6.jpg"
-     }
+     },
+     "min": [
+      -0.289499968290329,
+      0,
+      -0.584702730178833
+     ],
+     "max": [
+      0.289499968290329,
+      0.819364607334137,
+      0.29361674189567566
+     ]
     },
     {
      "name": "orvslot5_shotgun_gun",
@@ -13781,7 +15766,17 @@
      "role": "gun",
      "materials": {
       "20mmshotgun": "models/Weapons/tex/T_VMGen_BaseColorMap_47d5cff2e97c3fe8168564138d7189b2.jpg"
-     }
+     },
+     "min": [
+      -0.36767131090164185,
+      -0.32259058952331543,
+      -0.5031872391700745
+     ],
+     "max": [
+      1.091862440109253,
+      0.21101783215999603,
+      0.17155109345912933
+     ]
     },
     {
      "name": "orvslot5_shotgun_root",
@@ -13802,7 +15797,17 @@
      "role": "root",
      "materials": {
       "20mmshotgun": "models/Weapons/tex/T_VMGen_BaseColorMap_47d5cff2e97c3fe8168564138d7189b2.jpg"
-     }
+     },
+     "min": [
+      -0.346210241317749,
+      1.8835066839528736e-07,
+      -0.34103864431381226
+     ],
+     "max": [
+      0.3002150356769562,
+      0.7751353979110718,
+      0.6424939036369324
+     ]
     },
     {
      "name": "orvslot5_aa_gun",
@@ -13823,7 +15828,17 @@
      "role": "gun",
      "materials": {
       "20mmaagun": "models/Weapons/tex/T_VMGen_BaseColorMap_7d5cf75195008be6c5fae0f1f0867802.jpg"
-     }
+     },
+     "min": [
+      -0.2073943316936493,
+      -0.35207027196884155,
+      -0.513252854347229
+     ],
+     "max": [
+      1.3433759212493896,
+      0.2372034341096878,
+      0.5132529139518738
+     ]
     },
     {
      "name": "orvslot5_aa_root",
@@ -13844,7 +15859,48 @@
      "role": "root",
      "materials": {
       "20mmaagun": "models/Weapons/tex/T_VMGen_BaseColorMap_7d5cf75195008be6c5fae0f1f0867802.jpg"
-     }
+     },
+     "min": [
+      -0.34620997309684753,
+      -4.238756190488857e-08,
+      -0.2870759665966034
+     ],
+     "max": [
+      0.3009835481643677,
+      0.7529480457305908,
+      0.2870759963989258
+     ]
+    },
+    {
+     "name": "Root",
+     "url": "models/assembly/ORV_Inside_01_3P.glb",
+     "loc": [
+      0,
+      0,
+      0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_ORV_inside_01": "models/assembly/T_VMGen_BaseColorMap_20ddbdb9755478852bbff899b70cb87f.webp",
+      "MI_ORV_inside_02": "models/assembly/T_VMGen_BaseColorMap_cb72a4c48e6e804098a779935f410fac.webp",
+      "MI_ORV_inside_HUD": "models/assembly/T_VMGen_BaseColorMap_e2c4ce89e67d154f51607db7e1264769.webp"
+     },
+     "min": [
+      -2.6161022186279297,
+      1.2080947160720825,
+      -1.4267622232437134
+     ],
+     "max": [
+      1.712945818901062,
+      2.614583730697632,
+      1.4267622232437134
+     ],
+     "role": "body"
     }
    ],
    "modelWheels": [
@@ -14129,9 +16185,9 @@
    "modelParts": [
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -14161,7 +16217,8 @@
      "materials": {
       "MI_ATV_1": "models/ATV/tex/T_VMGen_BaseColorMap_4dd593dd6f22f750548b7212e8ceb48f.jpg",
       "MI_ATV_3": "models/ATV/tex/T_VMGen_BaseColorMap_7a94cb4bf58b2ede69d4b9c56925794a.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -14179,8 +16236,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      -0.482698635732459,
+      0.8757865191141178
      ],
      "name": "ATV_Handle_3P",
      "url": "models/ATV/ATV_Handle_3P.glb",
@@ -14201,9 +16258,9 @@
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -14232,7 +16289,8 @@
      ],
      "materials": {
       "MI_ATV_1": "models/ATV/tex/T_VMGen_BaseColorMap_4dd593dd6f22f750548b7212e8ceb48f.jpg"
-     }
+     },
+     "role": "body"
     }
    ],
    "modelWheels": [
@@ -14443,9 +16501,9 @@
    "modelParts": [
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -14476,13 +16534,14 @@
       "MI_LSOV_01": "models/LSOV/tex/T_VMGen_BaseColorMap_d880b98444f963a8183b9e11ef456896.jpg",
       "MI_Instance_LSOV_wheelhub": "models/LSOV/tex/T_VMGen_BaseColorMap_5bbbfbb1e8d4479c2268621629672e7f.jpg",
       "MI_LSOV_Glass_Ruin": "models/LSOV/tex/T_VMGen_BaseColorMap_82a0923301bcf49ea7eebf01a5b3534f.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -14511,7 +16570,8 @@
      ],
      "materials": {
       "MI_LSOV_01": "models/LSOV/tex/T_VMGen_BaseColorMap_d880b98444f963a8183b9e11ef456896.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "name": "LSOV_Inside_01_3P",
@@ -14522,15 +16582,25 @@
       0
      ],
      "quat": [
-      0,
-      0,
-      0,
-      1
+      0.0,
+      0.0,
+      0.0,
+      1.0
      ],
      "materials": {
       "MI_LSOV_02": "models/Weapons/tex/T_VMGen_BaseColorMap_decacea4de47fe0f5d85c971793ccf2c.jpg",
       "MI_LSOV_inside_HUD": "models/Weapons/tex/T_VMGen_BaseColorMap_1fed0118f39175213c4ae18570871b57.jpg"
-     }
+     },
+     "min": [
+      -0.9681769609451294,
+      0.8573325872421265,
+      -1.0512562990188599
+     ],
+     "max": [
+      1.2094703912734985,
+      1.8836917877197266,
+      1.0517644882202148
+     ]
     },
     {
      "name": "LSOV_Steering_Wheel_01_3P",
@@ -14541,15 +16611,25 @@
       154.08894
      ],
      "quat": [
-      0,
-      0,
-      0,
-      1
+      5.451038084222092e-08,
+      -5.451038084222092e-08,
+      -0.2932501612119375,
+      0.9560357435520737
      ],
      "materials": {
       "MI_LSOV_02": "models/Weapons/tex/T_VMGen_BaseColorMap_decacea4de47fe0f5d85c971793ccf2c.jpg",
       "MI_LSOV_inside_HUD": "models/Weapons/tex/T_VMGen_BaseColorMap_1fed0118f39175213c4ae18570871b57.jpg"
-     }
+     },
+     "min": [
+      -0.0697983130812645,
+      -0.21243880689144135,
+      -0.20553527772426605
+     ],
+     "max": [
+      0.033184852451086044,
+      0.19854186475276947,
+      0.2053733468055725
+     ]
     }
    ],
    "modelWheels": [
@@ -14856,9 +16936,9 @@
    "modelParts": [
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -14890,7 +16970,8 @@
       "carrier_boat_RCB90_004": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_4b0c7c2d00034e5f725fadeee2a015ba.jpg",
       "carrier_boat_RCB90_001": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_1f3d75874467be715b295b622b2a7392.jpg",
       "carrier_boat_RCB90_002": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_cb2b58cc6d3b8d480853b6b5857d0ac7.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -14906,10 +16987,10 @@
      "mount": "root",
      "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      2.1648895510248967e-17,
+      -0.7071068428932523,
+      2.1648899288694357e-17,
+      0.7071067194798374
      ],
      "name": "Turret02_3P",
      "url": "models/AgainstBoat/Turret02_3P.glb",
@@ -15126,7 +17207,8 @@
      "materials": {
       "MI_MotorBoat": "models/MotorBoat/tex/T_VMGen_BaseColorMap_9a5ed7537e328a26e65a916fde242d98.jpg",
       "MI_MotorBoat_glass": "models/MotorBoat/tex/T_VMGen_BaseColorMap_0e70633e108bd582d4382e47a81e84d0.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -15161,7 +17243,8 @@
      ],
      "materials": {
       "MI_MotorBoat": "models/MotorBoat/tex/T_VMGen_BaseColorMap_9a5ed7537e328a26e65a916fde242d98.jpg"
-     }
+     },
+     "role": "body"
     }
    ],
    "modelWheels": [],
@@ -15261,9 +17344,9 @@
    "modelParts": [
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -15295,7 +17378,8 @@
       "carrier_boat_RCB90_004": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_4b0c7c2d00034e5f725fadeee2a015ba.jpg",
       "carrier_boat_RCB90_001": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_1f3d75874467be715b295b622b2a7392.jpg",
       "carrier_boat_RCB90_002": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_cb2b58cc6d3b8d480853b6b5857d0ac7.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -15311,10 +17395,10 @@
      "mount": "root",
      "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      2.1648895510248967e-17,
+      -0.7071068428932523,
+      2.1648899288694357e-17,
+      0.7071067194798374
      ],
      "name": "Turret02_3P",
      "url": "models/AgainstBoat/Turret02_3P.glb",
@@ -15423,9 +17507,9 @@
      "unplaced": false,
      "quat": [
       0.0,
+      -6.10865238198015e-08,
       0.0,
-      0.0,
-      1.0
+      0.9999999999999981
      ],
      "name": "Turret01_3P",
      "url": "models/AgainstBoat/Turret01_3P.glb",
@@ -15463,7 +17547,17 @@
      "_slotGenerated": true,
      "materials": {
       "20mmaagun": "models/Weapons/tex/T_VMGen_BaseColorMap_7d5cf75195008be6c5fae0f1f0867802.jpg"
-     }
+     },
+     "min": [
+      -0.2073943316936493,
+      -0.35207027196884155,
+      -0.513252854347229
+     ],
+     "max": [
+      1.3433759212493896,
+      0.2372034341096878,
+      0.5132529139518738
+     ]
     },
     {
      "name": "slot2_18120000046_20mmaagun_02_body_3P",
@@ -15485,7 +17579,17 @@
      "_slotGenerated": true,
      "materials": {
       "20mmaagun": "models/Weapons/tex/T_VMGen_BaseColorMap_7d5cf75195008be6c5fae0f1f0867802.jpg"
-     }
+     },
+     "min": [
+      -0.34620997309684753,
+      -4.238756190488857e-08,
+      -0.2870759665966034
+     ],
+     "max": [
+      0.3009835481643677,
+      0.7529480457305908,
+      0.2870759963989258
+     ]
     },
     {
      "name": "slot2_18120000069_TVMissileStation_Anim_3P",
@@ -15507,7 +17611,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_TVMissileStation": "models/Weapons/tex/T_VMGen_BaseColorMap_b08ee1b006c4dc509eb4e9bef4e2c998.jpg"
-     }
+     },
+     "min": [
+      -0.4390786588191986,
+      -0.29511889815330505,
+      0.008756828494369984
+     ],
+     "max": [
+      0.5042681694030762,
+      0.10527641326189041,
+      0.39305105805397034
+     ]
     },
     {
      "name": "slot2_18120000069_TVMissileStation_Body01_3P",
@@ -15529,7 +17643,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_TVMissileStation": "models/Weapons/tex/T_VMGen_BaseColorMap_b08ee1b006c4dc509eb4e9bef4e2c998.jpg"
-     }
+     },
+     "min": [
+      -0.33664244413375854,
+      -4.1381206017376826e-08,
+      -0.40457576513290405
+     ],
+     "max": [
+      0.30076920986175537,
+      0.9422943592071533,
+      0.5018541812896729
+     ]
     }
    ],
    "modelWheels": [],
@@ -15664,9 +17788,9 @@
    "modelParts": [
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
      "rot": [
       0.0,
@@ -15696,7 +17820,8 @@
      "materials": {
       "MI_AH-64E": "models/AH_64E/tex/T_VMGen_BaseColorMap_6f641d4f7c3ee61f2085ec9682a511da.jpg",
       "MI_AH-64E_glass_3P": "models/AH_64E/tex/T_VMGen_BaseColorMap_31f420706f77c51dfb9322081e9a5037.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -15752,7 +17877,7 @@
       0.0,
       1.0
      ],
-     "name": "AH_64E_Rocket_Body_01_3P",
+     "name": "AH_64E_Rocket_Body_01_3P_L",
      "url": "models/AH_64E/AH_64E_Rocket_Body_01_3P.glb",
      "min": [
       -0.24464133381843567,
@@ -15791,7 +17916,7 @@
       0.0,
       1.0
      ],
-     "name": "AH_64E_Rocket_Body_01_3P",
+     "name": "AH_64E_Rocket_Body_01_3P_R",
      "url": "models/AH_64E/AH_64E_Rocket_Body_01_3P.glb",
      "min": [
       -0.24464133381843567,
@@ -15806,11 +17931,14 @@
      "materials": {
       "MI_AH-64E_weapon2": "models/AH_64E/tex/T_VMGen_BaseColorMap_fd5ff617829e71aca85f8a1b754ae6c6.jpg",
       "MI_AH-64E_missile": "models/AH_64E/tex/T_VMGen_BaseColorMap_6eb299ecc3153ad4bba910b56791f5a9.jpg"
-     }
+     },
+     "slotId": 2,
+     "weaponId": 18120000019,
+     "role": "gun"
     },
     {
      "loc": [
-      -0.9999695,
+      -0.999969,
       0.0,
       398.0
      ],
@@ -15822,10 +17950,10 @@
      "mount": "root",
      "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      2.2276131171380767e-07,
+      -6.638804067556142e-14,
+      -2.980232077320894e-07,
+      0.9999999999999308
      ],
      "name": "AH_64E_Propeller_01_3P",
      "url": "models/AH_64E/AH_64E_Propeller_01_3P.glb",
@@ -15862,7 +17990,7 @@
       0.0,
       1.0
      ],
-     "name": "AH_64E_Rocket_Body_02_3P",
+     "name": "AH_64E_Rocket_Body_02_3P_L",
      "url": "models/AH_64E/AH_64E_Rocket_Body_02_3P.glb",
      "min": [
       -0.0036485004238784313,
@@ -15900,7 +18028,7 @@
       0.0,
       1.0
      ],
-     "name": "AH_64E_Rocket_Body_02_3P",
+     "name": "AH_64E_Rocket_Body_02_3P_R",
      "url": "models/AH_64E/AH_64E_Rocket_Body_02_3P.glb",
      "min": [
       -0.0036485004238784313,
@@ -15914,13 +18042,16 @@
      ],
      "materials": {
       "MI_AH-64E_weapon2": "models/AH_64E/tex/T_VMGen_BaseColorMap_fd5ff617829e71aca85f8a1b754ae6c6.jpg"
-     }
+     },
+     "slotId": 1,
+     "weaponId": 18120000017,
+     "role": "gun"
     },
     {
      "loc": [
-      244.78052,
+      247.220884,
       0.0,
-      87.30577
+      87.412319
      ],
      "rot": [
       0.0,
@@ -15932,8 +18063,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.04361943705987637,
+      0.999048219412146
      ],
      "name": "AH_64E_Machine_body_02_3P",
      "url": "models/AH_64E/AH_64E_Machine_body_02_3P.glb",
@@ -15967,8 +18098,8 @@
      "quat": [
       0.0,
       0.0,
-      0.0,
-      1.0
+      0.04361943705987637,
+      0.999048219412146
      ],
      "name": "AH_64E_Machine_body_01_3P",
      "url": "models/AH_64E/AH_64E_Machine_body_01_3P.glb",
@@ -15987,12 +18118,12 @@
      }
     },
     {
-     "name": "slot1_18120000027_RocketLauncher_3P",
+     "name": "slot1_18120000027_RocketLauncher_3P_R",
      "url": "models/Weapons/RocketLauncher_3P.glb",
      "loc": [
-      -88.72,
-      -241.85,
-      116.240005
+      5.279999,
+      241.85,
+      137.24
      ],
      "quat": [
       0.0,
@@ -16006,15 +18137,25 @@
      "_slotGenerated": true,
      "materials": {
       "RocketLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_81aeb0db7f2486e71beae6c2fbd1b4a0.jpg"
-     }
+     },
+     "min": [
+      -0.8862913250923157,
+      -0.3888220489025116,
+      -0.4078314006328583
+     ],
+     "max": [
+      0.9705514907836914,
+      0.020125502720475197,
+      0.407831609249115
+     ]
     },
     {
-     "name": "slot1_18120000028_AH_64E_Rocket_03_3P",
+     "name": "slot1_18120000028_AH_64E_Rocket_03_3P_L",
      "url": "models/Weapons/AH_64E_Rocket_03_3P.glb",
      "loc": [
-      -88.72,
+      -64.0,
       -241.85,
-      116.240005
+      120.0
      ],
      "quat": [
       0.0,
@@ -16028,15 +18169,25 @@
      "_slotGenerated": true,
      "materials": {
       "LittleBird_weapon2": "models/Weapons/tex/T_VMGen_BaseColorMap_b46457cbba6391a88146285d87e4bdd9.jpg"
-     }
+     },
+     "min": [
+      -0.0026129530742764473,
+      -0.15302371978759766,
+      -0.15030761063098907
+     ],
+     "max": [
+      1.7201107740402222,
+      0.2073182314634323,
+      0.15041610598564148
+     ]
     },
     {
-     "name": "slot2_18120000038_AAmissile_3P",
+     "name": "slot2_18120000038_AAmissile_3P_L",
      "url": "models/Weapons/AAmissile_3P.glb",
      "loc": [
-      -29.720001,
+      10.0,
       -161.85,
-      107.240005
+      128.0
      ],
      "quat": [
       0.0,
@@ -16050,15 +18201,25 @@
      "_slotGenerated": true,
      "materials": {
       "AAmissile": "models/Weapons/tex/T_VMGen_BaseColorMap_6798b1899bc5f1c46087189ddaf5f241.jpg"
-     }
+     },
+     "min": [
+      -1.5429695844650269,
+      -0.19369380176067352,
+      -0.19369380176067352
+     ],
+     "max": [
+      1.5429695844650269,
+      0.19369380176067352,
+      0.1936938315629959
+     ]
     },
     {
-     "name": "slot2_18120000070_AH_64E_Rocket05_3P",
+     "name": "slot2_18120000070_AH_64E_Rocket05_3P_R",
      "url": "models/Weapons/AH_64E_Rocket05_3P.glb",
      "loc": [
-      -29.720001,
-      -161.85,
-      107.240005
+      21.279999,
+      161.85,
+      135.24
      ],
      "quat": [
       0.0,
@@ -16072,7 +18233,176 @@
      "_slotGenerated": true,
      "materials": {
       "MI_HelicopterTOW": "models/Weapons/tex/T_VMGen_BaseColorMap_cd9c9c5d32851fa7cc3a45943566e15f.jpg"
-     }
+     },
+     "min": [
+      -1.3798673152923584,
+      -0.4530549645423889,
+      -0.3396218717098236
+     ],
+     "max": [
+      0.826208233833313,
+      0.032751090824604034,
+      0.33962181210517883
+     ]
+    },
+    {
+     "name": "slot1_18120000027_RocketLauncher_3P_L",
+     "url": "models/Weapons/RocketLauncher_3P.glb",
+     "loc": [
+      5.279999,
+      -241.8501,
+      137.24
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000027,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "RocketLauncher": "models/Weapons/tex/T_VMGen_BaseColorMap_81aeb0db7f2486e71beae6c2fbd1b4a0.jpg"
+     },
+     "min": [
+      -0.8862913250923157,
+      -0.3888220489025116,
+      -0.4078314006328583
+     ],
+     "max": [
+      0.9705514907836914,
+      0.020125502720475197,
+      0.407831609249115
+     ]
+    },
+    {
+     "name": "slot1_18120000028_AH_64E_Rocket_03_3P_R",
+     "url": "models/Weapons/AH_64E_Rocket_03_3P.glb",
+     "loc": [
+      -64.0,
+      241.85,
+      120.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000028,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "LittleBird_weapon2": "models/Weapons/tex/T_VMGen_BaseColorMap_b46457cbba6391a88146285d87e4bdd9.jpg"
+     },
+     "min": [
+      -0.0026129530742764473,
+      -0.15302371978759766,
+      -0.15030761063098907
+     ],
+     "max": [
+      1.7201107740402222,
+      0.2073182314634323,
+      0.15041610598564148
+     ]
+    },
+    {
+     "name": "slot2_18120000038_AAmissile_3P_R",
+     "url": "models/Weapons/AAmissile_3P.glb",
+     "loc": [
+      10.0,
+      161.85,
+      128.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000038,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "AAmissile": "models/Weapons/tex/T_VMGen_BaseColorMap_6798b1899bc5f1c46087189ddaf5f241.jpg"
+     },
+     "min": [
+      -1.5429695844650269,
+      -0.19369380176067352,
+      -0.19369380176067352
+     ],
+     "max": [
+      1.5429695844650269,
+      0.19369380176067352,
+      0.1936938315629959
+     ]
+    },
+    {
+     "name": "slot2_18120000070_AH_64E_Rocket05_3P_L",
+     "url": "models/Weapons/AH_64E_Rocket05_3P.glb",
+     "loc": [
+      21.279999,
+      -161.85,
+      135.24
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000070,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "MI_HelicopterTOW": "models/Weapons/tex/T_VMGen_BaseColorMap_cd9c9c5d32851fa7cc3a45943566e15f.jpg"
+     },
+     "min": [
+      -1.3798673152923584,
+      -0.4530549645423889,
+      -0.3396218717098236
+     ],
+     "max": [
+      0.826208233833313,
+      0.032751090824604034,
+      0.33962181210517883
+     ]
+    },
+    {
+     "name": "inside",
+     "url": "models/assembly/AH_64E_Inside_01_1P.glb",
+     "loc": [
+      208.0,
+      0.0,
+      215.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      1.7881392114860124e-07,
+      0.999999999999984
+     ],
+     "materials": {
+      "MI_AH-64E_inside": "models/assembly/T_VMGen_BaseColorMap_c5bbfd59199bd6e37d9eb7468b8cc13b.webp",
+      "MI_AH-64E_glass": "models/assembly/T_VMGen_BaseColorMap_31f420706f77c51dfb9322081e9a5037.webp",
+      "MI_AH-64E_Screen_1P": "models/assembly/T_VMGen_BaseColorMap_80dec8ebc10a427e8229c0bd45aaa475.webp"
+     },
+     "min": [
+      -1.3297020196914673,
+      -0.6673094034194946,
+      -0.6043142080307007
+     ],
+     "max": [
+      2.0490639209747314,
+      1.007651686668396,
+      0.6190832257270813
+     ],
+     "role": "body"
     }
    ],
    "modelWheels": [],
@@ -16269,7 +18599,8 @@
        "label": "反步兵火箭弹",
        "default": true,
        "parts": [
-        "AH_64E_Rocket_Body_02_3P"
+        "AH_64E_Rocket_Body_02_3P_L",
+        "AH_64E_Rocket_Body_02_3P_R"
        ]
       },
       {
@@ -16277,7 +18608,8 @@
        "label": "智能火箭弹",
        "default": false,
        "parts": [
-        "slot1_18120000027_RocketLauncher_3P"
+        "slot1_18120000027_RocketLauncher_3P_R",
+        "slot1_18120000027_RocketLauncher_3P_L"
        ]
       },
       {
@@ -16285,7 +18617,8 @@
        "label": "反载具火箭弹",
        "default": false,
        "parts": [
-        "slot1_18120000028_AH_64E_Rocket_03_3P"
+        "slot1_18120000028_AH_64E_Rocket_03_3P_L",
+        "slot1_18120000028_AH_64E_Rocket_03_3P_R"
        ]
       }
      ]
@@ -16300,7 +18633,8 @@
        "label": "空对地导弹",
        "default": true,
        "parts": [
-        "AH_64E_Rocket_Body_01_3P"
+        "AH_64E_Rocket_Body_01_3P_L",
+        "AH_64E_Rocket_Body_01_3P_R"
        ]
       },
       {
@@ -16308,7 +18642,8 @@
        "label": "空对空导弹",
        "default": false,
        "parts": [
-        "slot2_18120000038_AAmissile_3P"
+        "slot2_18120000038_AAmissile_3P_L",
+        "slot2_18120000038_AAmissile_3P_R"
        ]
       },
       {
@@ -16316,7 +18651,8 @@
        "label": "线控导弹",
        "default": false,
        "parts": [
-        "slot2_18120000070_AH_64E_Rocket05_3P"
+        "slot2_18120000070_AH_64E_Rocket05_3P_R",
+        "slot2_18120000070_AH_64E_Rocket05_3P_L"
        ]
       }
      ]
@@ -16381,13 +18717,14 @@
      "materials": {
       "LittleBird_01": "models/LittleBird/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg",
       "LittleBird_weapon1": "models/LittleBird/tex/T_VMGen_BaseColorMap_8bbd319e250eed525a20b021ce2391bb.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
       -429.0,
       -15.4790535,
-      273.0456
+      147.0456
      ],
      "rot": [
       0.0,
@@ -16397,10 +18734,10 @@
      "mount": "root",
      "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      -0.08715600789753654,
+      0,
+      0,
+      0.9961946748941015
      ],
      "name": "LittleBird_propeller02_3P",
      "url": "models/LittleBird/LittleBird_propeller02_3P.glb",
@@ -16422,7 +18759,7 @@
      "loc": [
       50.0,
       153.0,
-      177.0
+      51.0
      ],
      "rot": [
       0.0,
@@ -16437,7 +18774,7 @@
       0.0,
       1.0
      ],
-     "name": "LittleBird_weapon02_3P",
+     "name": "LittleBird_weapon02_3P_R",
      "url": "models/LittleBird/LittleBird_weapon02_3P.glb",
      "min": [
       -1.0029757022857666,
@@ -16460,7 +18797,7 @@
      "loc": [
       50.0,
       -153.0,
-      177.0
+      51.0
      ],
      "rot": [
       0.0,
@@ -16475,7 +18812,7 @@
       0.0,
       1.0
      ],
-     "name": "LittleBird_weapon02_3P",
+     "name": "LittleBird_weapon02_3P_L",
      "url": "models/LittleBird/LittleBird_weapon02_3P.glb",
      "min": [
       -1.0029757022857666,
@@ -16489,13 +18826,16 @@
      ],
      "materials": {
       "LittleBird_weapon2": "models/LittleBird/tex/T_VMGen_BaseColorMap_b46457cbba6391a88146285d87e4bdd9.jpg"
-     }
+     },
+     "slotId": 2,
+     "weaponId": 18120000043,
+     "role": "gun"
     },
     {
      "loc": [
       40.0,
       0.0,
-      350.0
+      224.0
      ],
      "rot": [
       0.0,
@@ -16530,7 +18870,7 @@
      "loc": [
       57.28,
       0.0,
-      175.24
+      49.24
      ],
      "rot": [
       0.0,
@@ -16569,7 +18909,7 @@
      "loc": [
       57.28,
       0.0,
-      175.24
+      49.24
      ],
      "rot": [
       0.0,
@@ -16610,7 +18950,7 @@
      "loc": [
       57.28,
       0.0,
-      175.24
+      49.24
      ],
      "quat": [
       0.0,
@@ -16625,15 +18965,25 @@
      "materials": {
       "LittleBird_weapon4": "models/Weapons/tex/T_VMGen_BaseColorMap_c500311b6d0c60277a1443707889cf0b.jpg",
       "LittleBird_01": "models/Weapons/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
-     }
+     },
+     "min": [
+      -0.7859999999999999,
+      -0.08800000000000001,
+      -1.1179999999999999
+     ],
+     "max": [
+      1.021,
+      0.72,
+      -0.799
+     ]
     },
     {
      "name": "slot2_18120000044_LittleBird_Weapon01_3P",
      "url": "models/Weapons/LittleBird_Weapon01_3P.glb",
      "loc": [
-      50.0,
+      75,
       153.0,
-      177.0
+      51.0
      ],
      "quat": [
       0.0,
@@ -16648,7 +18998,17 @@
      "materials": {
       "LittleBird_weapon1": "models/Weapons/tex/T_VMGen_BaseColorMap_8bbd319e250eed525a20b021ce2391bb.jpg",
       "MI_AH-64E_missile": "models/Weapons/tex/T_VMGen_BaseColorMap_6eb299ecc3153ad4bba910b56791f5a9.jpg"
-     }
+     },
+     "min": [
+      -0.512,
+      -0.242,
+      -0.282
+     ],
+     "max": [
+      1.05,
+      0.138,
+      0.28
+     ]
     },
     {
      "name": "LittleBird_Scanning_Body_01_3P",
@@ -16656,35 +19016,55 @@
      "loc": [
       209.22945,
       0.0,
-      177.44376
+      51.44376
      ],
      "quat": [
+      0.043623598323374466,
       0,
       0,
-      0,
-      1
+      0.9990480377185678
      ],
      "materials": {
       "LittleBird_01": "models/Weapons/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
-     }
+     },
+     "min": [
+      -0.1681939661502838,
+      -0.3077775835990906,
+      -0.17487579584121704
+     ],
+     "max": [
+      0.16869014501571655,
+      0.051084671169519424,
+      0.176003560423851
+     ]
     },
     {
      "name": "LittleBird_Scanning_Body_02_3P",
      "url": "models/Weapons/LittleBird_Scanning_Body_02_3P.glb",
      "loc": [
       209.22945,
-      0.0,
-      153.44376
+      2.0919393745531325,
+      27.535104879872595
      ],
      "quat": [
+      0.043623598323374466,
       0,
       0,
-      0,
-      1
+      0.9990480377185678
      ],
      "materials": {
       "LittleBird_01": "models/Weapons/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
-     }
+     },
+     "min": [
+      -0.14928960800170898,
+      -0.16695909202098846,
+      -0.13209408521652222
+     ],
+     "max": [
+      0.14977078139781952,
+      0.17119495570659637,
+      0.14577257633209229
+     ]
     },
     {
      "name": "LittleBird_1P",
@@ -16705,20 +19085,83 @@
       "LittleBird_inside_02": "models/Weapons/tex/T_VMGen_BaseColorMap_1b86fd260cd36118fb1e13565f8ef28e.jpg",
       "LittleBird_01_glass": "models/Weapons/tex/T_VMGen_BaseColorMap_b8a892e9cd188a861d00501212adfd59.jpg"
      },
-     "role": "body"
+     "role": "body",
+     "min": [
+      -0.834837794303894,
+      -0.8808867931365967,
+      -0.7481473088264465
+     ],
+     "max": [
+      0.928830087184906,
+      0.5662966966629028,
+      0.7481473088264465
+     ]
     },
     {
-     "name": "LittleBird_Mast",
-     "primitive": "cylinder",
-     "radius": 0.05,
-     "height": 0.8,
+     "name": "LittleBird_Weapon04R_3P",
+     "url": "models/assembly/LittleBird_Weapon04R_3P.glb",
      "loc": [
-      40.0,
+      57.28,
       0.0,
-      310.0
+      49.24
      ],
-     "role": "body",
-     "color": 4937059
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 1,
+     "weaponId": 18120000042,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "LittleBird_weapon4": "models/Weapons/tex/T_VMGen_BaseColorMap_c500311b6d0c60277a1443707889cf0b.jpg",
+      "LittleBird_01": "models/Weapons/tex/T_VMGen_BaseColorMap_9a58047ea14c8be1fb76efa74747f24a.jpg"
+     },
+     "min": [
+      -0.7859481573104858,
+      -0.08814670145511627,
+      0.7989707589149475
+     ],
+     "max": [
+      1.020979642868042,
+      0.7199499607086182,
+      1.1181888580322266
+     ]
+    },
+    {
+     "name": "slot2_18120000044_LittleBird_Weapon01_3P_L",
+     "url": "models/Weapons/LittleBird_Weapon01_3P.glb",
+     "loc": [
+      75,
+      -153.0,
+      51.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "slotId": 2,
+     "weaponId": 18120000044,
+     "role": "gun",
+     "_slotGenerated": true,
+     "materials": {
+      "LittleBird_weapon1": "models/Weapons/tex/T_VMGen_BaseColorMap_8bbd319e250eed525a20b021ce2391bb.jpg",
+      "MI_AH-64E_missile": "models/Weapons/tex/T_VMGen_BaseColorMap_6eb299ecc3153ad4bba910b56791f5a9.jpg"
+     },
+     "min": [
+      -0.512,
+      -0.242,
+      -0.282
+     ],
+     "max": [
+      1.05,
+      0.138,
+      0.28
+     ]
     }
    ],
    "modelWheels": [],
@@ -16755,7 +19198,7 @@
       "loc": [
        65.0,
        1.0,
-       245.0
+       119.0
       ],
       "quat": [
        0.0,
@@ -16777,7 +19220,7 @@
       "loc": [
        -445.85547,
        16.0,
-       378.53812
+       252.53812
       ],
       "quat": [
        0.0,
@@ -16796,7 +19239,7 @@
       "loc": [
        -413.99667,
        15.0,
-       330.30255
+       204.30255
       ],
       "quat": [
        0.0,
@@ -16815,7 +19258,7 @@
       "loc": [
        -10.0,
        0.0,
-       347.0
+       221.0
       ],
       "quat": [
        0.0,
@@ -16834,7 +19277,7 @@
       "loc": [
        47.0,
        0.0,
-       195.0
+       69.0
       ],
       "quat": [
        0.0,
@@ -16853,7 +19296,7 @@
       "loc": [
        15.0,
        0.0,
-       250.0
+       124.0
       ],
       "quat": [
        0.0,
@@ -16887,7 +19330,8 @@
        "label": "20mm双联机炮",
        "default": false,
        "parts": [
-        "slot1_18120000042_LittleBird_Weapon04_3P"
+        "slot1_18120000042_LittleBird_Weapon04_3P",
+        "LittleBird_Weapon04R_3P"
        ]
       }
      ]
@@ -16902,7 +19346,8 @@
        "label": "反步兵火箭弹",
        "default": true,
        "parts": [
-        "LittleBird_weapon02_3P"
+        "LittleBird_weapon02_3P_R",
+        "LittleBird_weapon02_3P_L"
        ]
       },
       {
@@ -16910,7 +19355,8 @@
        "label": "空对地导弹",
        "default": false,
        "parts": [
-        "slot2_18120000044_LittleBird_Weapon01_3P"
+        "slot2_18120000044_LittleBird_Weapon01_3P",
+        "slot2_18120000044_LittleBird_Weapon01_3P_L"
        ]
       }
      ]
@@ -16975,7 +19421,8 @@
      "materials": {
       "MI_F35N": "models/F35N/tex/T_VMGen_BaseColorMap_1235b2dbe82622075e5fd66cf5cb4e45.jpg",
       "MI_F35N_glass": "models/F35N/tex/T_VMGen_BaseColorMap_73cb983ca88ef04e33c74fc6422d49ea.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -17012,7 +19459,8 @@
       "MI_F35N": "models/F35N/tex/T_VMGen_BaseColorMap_1235b2dbe82622075e5fd66cf5cb4e45.jpg",
       "MI_F35N_glass": "models/F35N/tex/T_VMGen_BaseColorMap_73cb983ca88ef04e33c74fc6422d49ea.jpg",
       "MI_F35N_inside": "models/F35N/tex/T_VMGen_BaseColorMap_f4ed29120783195726d61f8ae884e485.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -17053,22 +19501,22 @@
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      -558.2623,
+      0,
+      199.9802
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Engine_01",
+     "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      8.900013554338483e-10,
+      1.1743653217331459e-07,
+      6.592270564204959e-08,
+      0.9999999999999909
      ],
      "name": "Nozzle_3P_PC",
      "url": "models/F35N/Nozzle_3P_PC.glb",
@@ -17088,22 +19536,22 @@
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      404.1486,
+      0,
+      26.3837
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_01",
+     "unplaced": false,
      "quat": [
       0.0,
+      0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "F35N_Wheel_01",
      "url": "models/F35N/F35N_Wheel_01.glb",
@@ -17119,26 +19567,27 @@
      ],
      "materials": {
       "MI_F35N": "models/F35N/tex/T_VMGen_BaseColorMap_1235b2dbe82622075e5fd66cf5cb4e45.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      -240.9007,
+      -221.6657,
+      35.3251
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_02",
+     "unplaced": false,
      "quat": [
       0.0,
+      0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "F35N_Wheel_02",
      "url": "models/F35N/F35N_Wheel_02.glb",
@@ -17154,26 +19603,27 @@
      ],
      "materials": {
       "MI_F35N": "models/F35N/tex/T_VMGen_BaseColorMap_1235b2dbe82622075e5fd66cf5cb4e45.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      -240.9006,
+      221.77,
+      35.3251
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_03",
+     "unplaced": false,
      "quat": [
       0.0,
+      -0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "F35N_Wheel_02",
      "url": "models/F35N/F35N_Wheel_02.glb",
@@ -17189,7 +19639,8 @@
      ],
      "materials": {
       "MI_F35N": "models/F35N/tex/T_VMGen_BaseColorMap_1235b2dbe82622075e5fd66cf5cb4e45.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
@@ -17848,7 +20299,8 @@
       "MI_Tiltrotor_04": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.jpg",
       "MI_Tiltrotor_03": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f56c59761d80ab60a673e3f831a501b5.jpg",
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -17885,26 +20337,27 @@
       "MI_Tiltrotor_03": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f56c59761d80ab60a673e3f831a501b5.jpg",
       "MI_Tiltrotor_04": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.jpg",
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      497.588,
+      0.5013,
+      29.3649
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_01",
+     "unplaced": false,
      "quat": [
       0.0,
+      0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Tiltrotor_Wheel_01",
      "url": "models/Tiltrotor/Tiltrotor_Wheel_01.glb",
@@ -17920,26 +20373,27 @@
      ],
      "materials": {
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      -147.868,
+      -182.07,
+      39.87
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_002",
+     "unplaced": false,
      "quat": [
       0.0,
+      0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Tiltrotor_Wheel_02",
      "url": "models/Tiltrotor/Tiltrotor_Wheel_02.glb",
@@ -17955,26 +20409,27 @@
      ],
      "materials": {
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      -147.868,
+      181.814,
+      39.87
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_003",
+     "unplaced": false,
      "quat": [
       0.0,
+      -0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Tiltrotor_Wheel_02",
      "url": "models/Tiltrotor/Tiltrotor_Wheel_02.glb",
@@ -17990,7 +20445,8 @@
      ],
      "materials": {
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
@@ -18228,7 +20684,17 @@
      "_slotGenerated": true,
      "materials": {
       "MI_50mmCannon": "models/Weapons/tex/T_VMGen_BaseColorMap_49c9d21b5afcaa668cbd56e10232bc12.jpg"
-     }
+     },
+     "min": [
+      -0.18524445593357086,
+      -0.17568665742874146,
+      -0.19447879493236542
+     ],
+     "max": [
+      2.3392136096954346,
+      0.15350252389907837,
+      0.1944788545370102
+     ]
     },
     {
      "name": "slot13_18120000085_Tiltrotor_weappon3_Body_02",
@@ -18250,7 +20716,162 @@
      "_slotGenerated": true,
      "materials": {
       "MI_50mmCannon": "models/Weapons/tex/T_VMGen_BaseColorMap_49c9d21b5afcaa668cbd56e10232bc12.jpg"
-     }
+     },
+     "min": [
+      -0.39456477761268616,
+      -0.5373585224151611,
+      -0.3924929201602936
+     ],
+     "max": [
+      0.35609307885169983,
+      1.4095126205040315e-17,
+      0.3924616575241089
+     ]
+    },
+    {
+     "name": "CockpitMeshComp3P",
+     "url": "models/assembly/Tiltrotor_inside_3P.glb",
+     "loc": [
+      439.2925,
+      0.727058,
+      178.80489
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_Tiltrotor_01": "models/assembly/T_VMGen_BaseColorMap_1c1fdd4da604b395e7757453de4e535e.webp"
+     },
+     "min": [
+      -0.9111365079879761,
+      -0.25245222449302673,
+      -1.2860679626464844
+     ],
+     "max": [
+      1.4744542837142944,
+      1.76718270778656,
+      1.2715246677398682
+     ],
+     "role": "body"
+    },
+    {
+     "name": "Tiltrotor_Engine_L",
+     "url": "models/assembly/Tiltrotor_Engine_L.glb",
+     "loc": [
+      46.6442,
+      -665.697,
+      433.624
+     ],
+     "quat": [
+      -3.4924594938383e-10,
+      -5.820766e-11,
+      -2.7105055977550214e-20,
+      1
+     ],
+     "materials": {
+      "MI_Tiltrotor_04": "models/assembly/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.webp"
+     },
+     "min": [
+      -3.1441023349761963,
+      -1.0020462274551392,
+      -1.1982067823410034
+     ],
+     "max": [
+      1.7063764333724976,
+      0.8795242309570312,
+      0.11126891523599625
+     ],
+     "mount": "Point_Engine_01"
+    },
+    {
+     "name": "Tiltrotor_Engine_R",
+     "url": "models/assembly/Tiltrotor_Engine_R.glb",
+     "loc": [
+      46.6442,
+      665.697,
+      433.624
+     ],
+     "quat": [
+      -3.4924594938383e-10,
+      -5.820766e-11,
+      -2.7105055977550214e-20,
+      1
+     ],
+     "materials": {
+      "MI_Tiltrotor_04": "models/assembly/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.webp"
+     },
+     "min": [
+      -3.1440978050231934,
+      -1.002046823501587,
+      -0.11126770079135895
+     ],
+     "max": [
+      1.70638108253479,
+      0.879522979259491,
+      1.198207974433899
+     ],
+     "mount": "Point_Engine_002"
+    },
+    {
+     "name": "Tiltrotor_Left",
+     "url": "models/assembly/Tiltrotor_Left.glb",
+     "loc": [
+      217.218,
+      -719.0009,
+      469.867
+     ],
+     "quat": [
+      2.506161699682121e-16,
+      -2.7739587e-11,
+      -2.8057960992439053e-20,
+      1
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/assembly/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.webp"
+     },
+     "min": [
+      -0.03082473762333393,
+      -2.65621018409729,
+      -5.533752918243408
+     ],
+     "max": [
+      1.4332199096679688,
+      5.838474750518799,
+      5.354336261749268
+     ],
+     "mount": "Point_Blade_001"
+    },
+    {
+     "name": "Tiltrotor_LRight",
+     "url": "models/assembly/Tiltrotor_LRight.glb",
+     "loc": [
+      217.218,
+      719.001,
+      469.867
+     ],
+     "quat": [
+      2.506161699682121e-16,
+      -2.7739587e-11,
+      -2.8057960992439053e-20,
+      1
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/assembly/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.webp"
+     },
+     "min": [
+      -0.054404616355895996,
+      -2.656215190887451,
+      -5.35344123840332
+     ],
+     "max": [
+      1.4096397161483765,
+      5.8384690284729,
+      5.5346479415893555
+     ],
+     "mount": "Point_Blade_02"
     }
    ],
    "modelWheels": [],
@@ -18820,256 +21441,355 @@
    "pointRate": 1.0,
    "explodeRate": 1.0,
    "lowHpRatio": 0.3,
-   "mesh": "Models/Vehicles/Heli_Blackhawk2035_02/Appearance_Base/heli_Blackhawk_02_Body_3P",
+   "mesh": "Models/Vehicles/BlackHawk1993_V2/Appearance_Base/Blackhawk_1993_V2_Body_3P",
    "models": [
-    "../out/models/DeltaForce/Content/Models/Vehicles/Heli_Blackhawk2035_02/Appearance_Base/heli_Blackhawk_02_Body_3P.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/Heli_Blackhawk2035_02/Appearance_Base/heli_Blackhawk_02_Body_3P_LOD1.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/Heli_Blackhawk2035_02/Appearance_Base/heli_Blackhawk_02_Body_3P_LOD2.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/Heli_Blackhawk2035_02/Appearance_Base/heli_Blackhawk_02_Body_3P_LOD3.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/Heli_Blackhawk2035_02/Appearance_Base/heli_Blackhawk_02_Body_3P_LOD4.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/Heli_Blackhawk2035_02/Appearance_Base/heli_Blackhawk_02_Body_3P_LOD5.glb"
+    "models/assembly/Blackhawk_1993_V2_Body_3P.glb",
+    "models/assembly/HMG_M134_3P_A.glb",
+    "models/assembly/HMG_M134_3P_A.glb",
+    "models/assembly/Blackhawk1993_V2_TailRotor_3P.glb",
+    "models/assembly/Blackhawk1993_V2_LeftDoor_3P.glb",
+    "models/assembly/Blackhawk1993_V2_RightDoor_3P.glb",
+    "models/assembly/HMG_M134_3P_Body.glb",
+    "models/assembly/HMG_M134_3P_Body.glb",
+    "models/assembly/HMG_M134_3P_Part_01.glb",
+    "models/assembly/HMG_M134_3P_Part_01.glb",
+    "models/assembly/Blackhawk1993_V2_MainRotor_3P.glb"
    ],
-   "folder": "Heli_Blackhawk2035_02",
+   "folder": "BlackHawk1993_V2",
    "modelParts": [
     {
+     "name": "Body",
+     "url": "models/assembly/Blackhawk_1993_V2_Body_3P.glb",
      "loc": [
       0.0,
       0.0,
       0.0
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
       0.0,
       0.0,
       0.0,
       1.0
      ],
-     "name": "heli_Blackhawk_02_Body_3P",
-     "url": "models/Heli_Blackhawk2035_02/heli_Blackhawk_02_Body_3P.glb",
+     "materials": {
+      "BlackHawk1993_V2_Body_01": "models/assembly/TruckDump_Metal_C.webp",
+      "BlackHawk1993_V2_Frame": "models/assembly/T_VMGen_BaseColorMap_5e20f3f9c8d5a0093770e4fa5930b25b.webp",
+      "BlackHawk1993_V2_Interior_01": "models/assembly/TruckDump_Metal_C.webp",
+      "BlackHawk1993_V2_Interior_03": "models/assembly/T_VMGen_BaseColorMap_6de3ddccf1b12be97e26fdb9622c662c.webp",
+      "BlackHawk1993_V2_decal": "models/assembly/T_VMGen_BaseColorMap_d72a928835471ab6a20be6c4be6bbd84.webp",
+      "BlackHawk1993_V2_Dashboard": "models/assembly/T_VMGen_BaseColorMap_a6e7819ecd7740a4026febb6cff12511.webp",
+      "BlackHawk1993_V2_glass": "models/assembly/T_VMGen_BaseColorMap_374dd57e3579c3f6bed16fd6da8ff8da.webp",
+      "BlackHawk1993_V2_Chair": "models/assembly/T_VMGen_BaseColorMap_bfe59c15cf9892d85481010d6f29d508.webp"
+     },
      "min": [
-      -10.888850212097168,
-      -0.0024090574588626623,
-      -1.670283317565918
+      -8.942262649536133,
+      -0.0008973631192930043,
+      -2.2390573024749756
      ],
      "max": [
-      4.794687271118164,
-      3.574735403060913,
-      1.670285940170288
+      7.426721572875977,
+      4.794497489929199,
+      2.238767385482788
      ],
-     "materials": {
-      "carrier_heli_Blackhawk_01": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_04f3048e083f8e09948a231e1d09bb90.jpg",
-      "carrier_heli_Blackhawk_02": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_c6ba23669ac597404c203c71eb5cdbd0.jpg",
-      "carrier_heli_Blackhawk_inside02": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_4af9445bb4184680c00728d4da37e788.jpg",
-      "carrier_heli_Blackhawk_inside01": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_f478591309cc38b48a2dd90f9f0ff7c6.jpg",
-      "carrier_heli_Blackhawk_Glass": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_fc41810f4e1bfaba1f603449fb3dbc97.jpg",
-      "carrier_heli_Blackhawk_wheels": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_cca9b07e65d610a26bfc1da41bcc2f47.jpg"
-     }
+     "role": "body"
     },
     {
+     "name": "CSVP4_Gatlin_A_02_3P1",
+     "url": "models/assembly/HMG_M134_3P_A.glb",
      "loc": [
-      -941.0,
-      -39.0,
-      293.0
+      370.413264,
+      -163.751726,
+      187.29401000000001
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
       0.0,
+      0.7372781916768638,
       0.0,
-      0.0,
-      1.0
-     ],
-     "name": "AH_64E_Propeller_02_3P",
-     "url": "models/Heli_Blackhawk2035_02/AH_64E_Propeller_02_3P.glb",
-     "min": [
-      -1.3279131650924683,
-      -1.4664987325668335,
-      -0.44227123260498047
-     ],
-     "max": [
-      1.3430205583572388,
-      1.4494030475616455,
-      0.23274143040180206
+      0.6755892746911348
      ],
      "materials": {
-      "MI_AH-64E": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_6f641d4f7c3ee61f2085ec9682a511da.jpg"
-     }
+      "Rec_HMG_M134_049_01": "models/assembly/T_VMGen_BaseColorMap_ca17f875f97f6a77b9ca7ccef3d56f78.webp",
+      "Rec_HMG_M134_049_02": "models/assembly/T_VMGen_BaseColorMap_8569ed749f3a49c703290c12b41aaa58.webp"
+     },
+     "min": [
+      -0.4190344214439392,
+      -0.30647993087768555,
+      -0.3710179030895233
+     ],
+     "max": [
+      0.5982837677001953,
+      0.16399703919887543,
+      0.1501111537218094
+     ]
     },
     {
+     "name": "CSVP4_Gatlin_A_02_3P",
+     "url": "models/assembly/HMG_M134_3P_A.glb",
      "loc": [
-      0.0,
-      0.0,
-      320.0
+      375.39603,
+      163.977914,
+      186.90661
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
       0.0,
+      -0.7071070897200176,
       0.0,
-      0.0,
-      1.0
-     ],
-     "name": "heli_Blackhawk_01_Front_Propeller01_3P",
-     "url": "models/Heli_Blackhawk2035_02/heli_Blackhawk_01_Front_Propeller01_3P.glb",
-     "min": [
-      -7.978747844696045,
-      0.15496520698070526,
-      -7.978747844696045
-     ],
-     "max": [
-      7.978747844696045,
-      0.8753302097320557,
-      7.978747844696045
+      0.7071064726529428
      ],
      "materials": {
-      "carrier_heli_Blackhawk_wheels": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_cca9b07e65d610a26bfc1da41bcc2f47.jpg"
-     }
+      "Rec_HMG_M134_049_01": "models/assembly/T_VMGen_BaseColorMap_ca17f875f97f6a77b9ca7ccef3d56f78.webp",
+      "Rec_HMG_M134_049_02": "models/assembly/T_VMGen_BaseColorMap_8569ed749f3a49c703290c12b41aaa58.webp"
+     },
+     "min": [
+      -0.4190344214439392,
+      -0.30647993087768555,
+      -0.3710179030895233
+     ],
+     "max": [
+      0.5982837677001953,
+      0.16399703919887543,
+      0.1501111537218094
+     ]
     },
     {
+     "name": "BackPropeller",
+     "url": "models/assembly/Blackhawk1993_V2_TailRotor_3P.glb",
      "loc": [
-      0.0,
-      0.0,
-      320.0
+      -805.4491,
+      23.70304,
+      378.0732
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
-     ],
-     "name": "heli_Blackhawk_01_Front_Propeller_3P",
-     "url": "models/Heli_Blackhawk2035_02/heli_Blackhawk_01_Front_Propeller_3P.glb",
-     "min": [
-      -0.8204196095466614,
-      -3.5734639213654224e-17,
-      -0.8204196095466614
-     ],
-     "max": [
-      0.8204196691513062,
-      1.2064309120178223,
-      0.8204196095466614
+      -0.11525770453100254,
+      0.00015783254661079515,
+      -0.0013601094140442802,
+      0.9933346801242335
      ],
      "materials": {
-      "carrier_heli_Blackhawk_wheels": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_cca9b07e65d610a26bfc1da41bcc2f47.jpg"
-     }
+      "BlackHawk1993_V2_Proller": "models/assembly/T_VMGen_BaseColorMap_b1c584324ada920168f57ccdf1f4f879.webp"
+     },
+     "min": [
+      -1.7288645505905151,
+      -1.7288649082183838,
+      -0.09466436505317688
+     ],
+     "max": [
+      1.7288646697998047,
+      1.7288646697998047,
+      0.3417086601257324
+     ]
     },
     {
+     "name": "Blackhawk1993_V2_LeftDoor_3P",
+     "url": "models/assembly/Blackhawk1993_V2_LeftDoor_3P.glb",
      "loc": [
-      235.95486,
-      0.0,
-      31.313384999999997
+      58.46476,
+      -128.559,
+      164.27474999999998
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
       0.0,
       0.0,
       0.0,
       1.0
      ],
-     "name": "30mmCannon_Bar_3P",
-     "url": "models/Heli_Blackhawk2035_02/30mmCannon_Bar_3P.glb",
+     "materials": {
+      "BlackHawk1993_V2_glass": "models/assembly/T_VMGen_BaseColorMap_374dd57e3579c3f6bed16fd6da8ff8da.webp",
+      "BlackHawk1993_V2_decal": "models/assembly/T_VMGen_BaseColorMap_d72a928835471ab6a20be6c4be6bbd84.webp",
+      "BlackHawk1993_V2_Frame": "models/assembly/T_VMGen_BaseColorMap_5e20f3f9c8d5a0093770e4fa5930b25b.webp",
+      "BlackHawk1993_V2_Interior_01": "models/assembly/TruckDump_Metal_C.webp",
+      "BlackHawk1993_V2_Body_01": "models/assembly/TruckDump_Metal_C.webp"
+     },
      "min": [
-      -0.21982839703559875,
-      -0.1900421530008316,
-      -0.1370798796415329
+      -1.1064586639404297,
+      -0.913557767868042,
+      -0.17723648250102997
      ],
      "max": [
-      1.6624088287353516,
-      0.10495547950267792,
-      0.13686802983283997
-     ],
-     "materials": {
-      "30mmCannon": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_cee1559bff0e177f961901d9f40dd209.jpg"
-     }
+      0.9585572481155396,
+      0.7530749440193176,
+      0.17800864577293396
+     ]
     },
     {
+     "name": "Blackhawk1993_V2_RightDoor_3P",
+     "url": "models/assembly/Blackhawk1993_V2_RightDoor_3P.glb",
      "loc": [
-      235.95486,
-      0.0,
-      59.313385
+      58.45633,
+      128.55891,
+      164.27474999999998
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
       0.0,
       0.0,
       0.0,
       1.0
      ],
-     "name": "30mmCannon_3P",
-     "url": "models/Heli_Blackhawk2035_02/30mmCannon_3P.glb",
+     "materials": {
+      "BlackHawk1993_V2_glass": "models/assembly/T_VMGen_BaseColorMap_374dd57e3579c3f6bed16fd6da8ff8da.webp",
+      "BlackHawk1993_V2_decal": "models/assembly/T_VMGen_BaseColorMap_d72a928835471ab6a20be6c4be6bbd84.webp",
+      "BlackHawk1993_V2_Frame": "models/assembly/T_VMGen_BaseColorMap_5e20f3f9c8d5a0093770e4fa5930b25b.webp",
+      "BlackHawk1993_V2_Interior_01": "models/assembly/TruckDump_Metal_C.webp",
+      "BlackHawk1993_V2_Body_01": "models/assembly/TruckDump_Metal_C.webp"
+     },
      "min": [
-      -0.22986944019794464,
-      -0.44257861375808716,
-      -0.18792569637298584
+      -1.1064585447311401,
+      -0.913557767868042,
+      -0.1772363930940628
      ],
      "max": [
-      0.25665783882141113,
-      0.026181701570749283,
-      0.1877138316631317
+      0.9585574269294739,
+      0.7530747652053833,
+      0.17800872027873993
+     ]
+    },
+    {
+     "name": "CSVP4_Gatlin_A_02_3P_Body1",
+     "url": "models/assembly/HMG_M134_3P_Body.glb",
+     "loc": [
+      373.1136,
+      -161.342,
+      141.1744
+     ],
+     "quat": [
+      0.0,
+      0.7372781916768638,
+      0.0,
+      0.6755892746911348
      ],
      "materials": {
-      "30mmCannon": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_cee1559bff0e177f961901d9f40dd209.jpg"
-     }
+      "Rec_HMG_M134_049_02": "models/assembly/T_VMGen_BaseColorMap_8569ed749f3a49c703290c12b41aaa58.webp"
+     },
+     "min": [
+      -0.044986266642808914,
+      0.0915650948882103,
+      -0.03858548402786255
+     ],
+     "max": [
+      0.06920768320560455,
+      0.49449002742767334,
+      0.11870650947093964
+     ],
+     "role": "body"
+    },
+    {
+     "name": "CSVP4_Gatlin_A_02_3P_Body",
+     "url": "models/assembly/HMG_M134_3P_Body.glb",
+     "loc": [
+      372.916,
+      161.342,
+      140.787
+     ],
+     "quat": [
+      0.0,
+      -0.7071070897200176,
+      0.0,
+      0.7071064726529428
+     ],
+     "materials": {
+      "Rec_HMG_M134_049_02": "models/assembly/T_VMGen_BaseColorMap_8569ed749f3a49c703290c12b41aaa58.webp"
+     },
+     "min": [
+      -0.044986266642808914,
+      0.0915650948882103,
+      -0.03858548402786255
+     ],
+     "max": [
+      0.06920768320560455,
+      0.49449002742767334,
+      0.11870650947093964
+     ],
+     "role": "body"
+    },
+    {
+     "name": "CSVP4_Gatlin_Base01",
+     "url": "models/assembly/HMG_M134_3P_Part_01.glb",
+     "loc": [
+      372.916,
+      161.342,
+      140.787
+     ],
+     "quat": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ],
+     "materials": {
+      "Rec_HMG_M134_049_02": "models/assembly/T_VMGen_BaseColorMap_8569ed749f3a49c703290c12b41aaa58.webp"
+     },
+     "min": [
+      -0.652745246887207,
+      -0.0030269622802734375,
+      -0.31825244426727295
+     ],
+     "max": [
+      0.10074172914028168,
+      0.09075607359409332,
+      0.2427135407924652
+     ]
+    },
+    {
+     "name": "CSVP4_Gatlin_Base02",
+     "url": "models/assembly/HMG_M134_3P_Part_01.glb",
+     "loc": [
+      373.1136,
+      -161.342,
+      141.1744
+     ],
+     "quat": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ],
+     "materials": {
+      "Rec_HMG_M134_049_02": "models/assembly/T_VMGen_BaseColorMap_8569ed749f3a49c703290c12b41aaa58.webp"
+     },
+     "min": [
+      -0.652745246887207,
+      -0.0030269622802734375,
+      -0.31825244426727295
+     ],
+     "max": [
+      0.10074172914028168,
+      0.09075607359409332,
+      0.2427135407924652
+     ]
+    },
+    {
+     "name": "Propeller",
+     "url": "models/assembly/Blackhawk1993_V2_MainRotor_3P.glb",
+     "loc": [
+      213.76125,
+      -0.079339,
+      317.0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "BlackHawk1993_V2_Proller": "models/assembly/T_VMGen_BaseColorMap_b1c584324ada920168f57ccdf1f4f879.webp",
+      "BlackHawk1993_V2_Body_01": "models/assembly/TruckDump_Metal_C.webp"
+     },
+     "min": [
+      -8.056941986083984,
+      -0.40075621008872986,
+      -8.056941032409668
+     ],
+     "max": [
+      8.0569429397583,
+      0.7475506663322449,
+      8.056941986083984
+     ]
     }
    ],
    "modelWheels": [],
    "modelTracks": [],
-   "collisionMeshes": [
-    {
-     "name": "Blackhawk_Y_COL",
-     "url": "models/Heli_Blackhawk2035_02/Blackhawk_Y_COL.glb",
-     "min": [
-      -11.612714767456055,
-      0.017015952616930008,
-      -7.978747844696045
-     ],
-     "max": [
-      7.978747844696045,
-      4.340548515319824,
-      7.978747844696045
-     ],
-     "materials": {
-      "carrier_heli_Blackhawk_01": "models/Heli_Blackhawk2035_02/tex/T_VMGen_BaseColorMap_04f3048e083f8e09948a231e1d09bb90.jpg"
-     },
-     "partIndex": 0,
-     "iou": 0.137
-    }
-   ],
+   "collisionMeshes": [],
    "collisionLayers": {
     "impact": [
      {
@@ -19081,7 +21801,7 @@
       "loc": [
        250.0,
        1.0,
-       250.0
+       150.0
       ],
       "quat": [
        0.0,
@@ -19103,7 +21823,7 @@
       "loc": [
        -739.44464,
        0.0,
-       368.48508
+       268.48508
       ],
       "quat": [
        0.0,
@@ -19122,7 +21842,7 @@
       "loc": [
        -748.44464,
        0.0,
-       274.48508
+       174.48507999999998
       ],
       "quat": [
        0.0,
@@ -19141,7 +21861,7 @@
       "loc": [
        174.55536,
        0.0,
-       274.48508
+       174.48507999999998
       ],
       "quat": [
        0.0,
@@ -19216,7 +21936,8 @@
       "MI_Tiltrotor_04": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.jpg",
       "MI_Tiltrotor_03": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f56c59761d80ab60a673e3f831a501b5.jpg",
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
@@ -19253,26 +21974,27 @@
       "MI_Tiltrotor_03": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f56c59761d80ab60a673e3f831a501b5.jpg",
       "MI_Tiltrotor_04": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.jpg",
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "body"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      497.588,
+      0.5013,
+      29.3649
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_01",
+     "unplaced": false,
      "quat": [
       0.0,
+      0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Tiltrotor_Wheel_01",
      "url": "models/Tiltrotor/Tiltrotor_Wheel_01.glb",
@@ -19288,26 +22010,27 @@
      ],
      "materials": {
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      -147.868,
+      -182.07,
+      39.87
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_002",
+     "unplaced": false,
      "quat": [
       0.0,
+      0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Tiltrotor_Wheel_02",
      "url": "models/Tiltrotor/Tiltrotor_Wheel_02.glb",
@@ -19323,26 +22046,27 @@
      ],
      "materials": {
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      -147.868,
+      181.814,
+      39.87
      ],
      "rot": [
       0.0,
       0.0,
       0.0
      ],
-     "mount": "root",
-     "unplaced": true,
+     "mount": "Point_Wheel_003",
+     "unplaced": false,
      "quat": [
       0.0,
+      -0.7071067811865475,
       0.0,
-      0.0,
-      1.0
+      0.7071067811865476
      ],
      "name": "Tiltrotor_Wheel_02",
      "url": "models/Tiltrotor/Tiltrotor_Wheel_02.glb",
@@ -19358,7 +22082,8 @@
      ],
      "materials": {
       "MI_Tiltrotor_05": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.jpg"
-     }
+     },
+     "role": "wheel"
     },
     {
      "loc": [
@@ -19569,6 +22294,151 @@
      "materials": {
       "MI_Tiltrotor_02": "models/Tiltrotor/tex/T_VMGen_BaseColorMap_f162d38e6e1dbbd918bb312e942682fd.jpg"
      }
+    },
+    {
+     "name": "CockpitMeshComp3P",
+     "url": "models/assembly/Tiltrotor_inside_3P.glb",
+     "loc": [
+      439.2925,
+      0.727058,
+      178.80489
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_Tiltrotor_01": "models/assembly/T_VMGen_BaseColorMap_1c1fdd4da604b395e7757453de4e535e.webp"
+     },
+     "min": [
+      -0.9111365079879761,
+      -0.25245222449302673,
+      -1.2860679626464844
+     ],
+     "max": [
+      1.4744542837142944,
+      1.76718270778656,
+      1.2715246677398682
+     ],
+     "role": "body"
+    },
+    {
+     "name": "Tiltrotor_Engine_L",
+     "url": "models/assembly/Tiltrotor_Engine_L.glb",
+     "loc": [
+      46.6442,
+      -665.697,
+      433.624
+     ],
+     "quat": [
+      -3.4924594938383e-10,
+      -5.820766e-11,
+      -2.7105055977550214e-20,
+      1
+     ],
+     "materials": {
+      "MI_Tiltrotor_04": "models/assembly/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.webp"
+     },
+     "min": [
+      -3.1441023349761963,
+      -1.0020462274551392,
+      -1.1982067823410034
+     ],
+     "max": [
+      1.7063764333724976,
+      0.8795242309570312,
+      0.11126891523599625
+     ],
+     "mount": "Point_Engine_01"
+    },
+    {
+     "name": "Tiltrotor_Engine_R",
+     "url": "models/assembly/Tiltrotor_Engine_R.glb",
+     "loc": [
+      46.6442,
+      665.697,
+      433.624
+     ],
+     "quat": [
+      -3.4924594938383e-10,
+      -5.820766e-11,
+      -2.7105055977550214e-20,
+      1
+     ],
+     "materials": {
+      "MI_Tiltrotor_04": "models/assembly/T_VMGen_BaseColorMap_d862953a4b0ed711d7f1d4a741dff3c0.webp"
+     },
+     "min": [
+      -3.1440978050231934,
+      -1.002046823501587,
+      -0.11126770079135895
+     ],
+     "max": [
+      1.70638108253479,
+      0.879522979259491,
+      1.198207974433899
+     ],
+     "mount": "Point_Engine_002"
+    },
+    {
+     "name": "Tiltrotor_Left",
+     "url": "models/assembly/Tiltrotor_Left.glb",
+     "loc": [
+      217.218,
+      -719.0009,
+      469.867
+     ],
+     "quat": [
+      2.506161699682121e-16,
+      -2.7739587e-11,
+      -2.8057960992439053e-20,
+      1
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/assembly/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.webp"
+     },
+     "min": [
+      -0.03082473762333393,
+      -2.65621018409729,
+      -5.533752918243408
+     ],
+     "max": [
+      1.4332199096679688,
+      5.838474750518799,
+      5.354336261749268
+     ],
+     "mount": "Point_Blade_001"
+    },
+    {
+     "name": "Tiltrotor_LRight",
+     "url": "models/assembly/Tiltrotor_LRight.glb",
+     "loc": [
+      217.218,
+      719.001,
+      469.867
+     ],
+     "quat": [
+      2.506161699682121e-16,
+      -2.7739587e-11,
+      -2.8057960992439053e-20,
+      1
+     ],
+     "materials": {
+      "MI_Tiltrotor_05": "models/assembly/T_VMGen_BaseColorMap_92d1936e658ba52dd4ce1ea3afe91816.webp"
+     },
+     "min": [
+      -0.054404616355895996,
+      -2.656215190887451,
+      -5.35344123840332
+     ],
+     "max": [
+      1.4096397161483765,
+      5.8384690284729,
+      5.5346479415893555
+     ],
+     "mount": "Point_Blade_02"
     }
    ],
    "modelWheels": [],
@@ -20115,88 +22985,401 @@
    "explodeRate": 1.0,
    "lowHpRatio": null,
    "mesh": "Models/Vehicles/Humvee/Appearance_Base/Humvee_3P",
-   "models": [],
+   "models": [
+    "models/assembly/Humvee_Body_3P.glb",
+    "models/assembly/Humvee_BackLeftDoor_3P.glb",
+    "models/assembly/Humvee_Wheel_3P.glb",
+    "models/assembly/Humvee_BackRightDoor_3P.glb",
+    "models/assembly/Humvee_Wheel_3P.glb",
+    "models/assembly/Humvee_FrontLeftDoor_3P.glb",
+    "models/assembly/Humvee_Wheel_3P.glb",
+    "models/assembly/Humvee_FrontRightDoor_3P.glb",
+    "models/assembly/Humvee_Wheel_3P.glb",
+    "models/assembly/Humvee_Steeringwheel_3P.glb",
+    "models/assembly/Humvee_Turntable_3P.glb",
+    "models/assembly/Humvee_3P.glb",
+    "models/assembly/M2HB_Humvee_3PMesh.glb"
+   ],
    "folder": "Humvee",
    "modelParts": [
     {
+     "name": "Bodycontrol",
+     "url": "models/assembly/Humvee_Body_3P.glb",
      "loc": [
-      0.0,
-      0.0,
-      0.0
+      0,
+      0,
+      0
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
       0.0,
       0.0,
       0.0,
       1.0
      ],
-     "name": "SM_Military_Vehicle_Humvee_01",
-     "url": "models/Humvee/SM_Military_Vehicle_Humvee_01.glb",
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_body": "models/assembly/T_VMGen_BaseColorMap_61856fa35fafff1437c3873d1cca845c.webp",
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_glass": "models/assembly/T_VMGen_BaseColorMap_97830602f27ca788f4a7da72ff941f48.webp",
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_interior": "models/assembly/T_VMGen_BaseColorMap_240ede1485b01e1643d31e1b7c43e2e0.webp"
+     },
      "min": [
-      -2.6226420402526855,
-      0.012017600238323212,
-      -1.5873163938522339
+      -2.2395107746124268,
+      0.46157553791999817,
+      -1.3227638006210327
      ],
      "max": [
-      2.8786609172821045,
-      4.374965667724609,
-      1.5873154401779175
+      2.3988840579986572,
+      2.0933496952056885,
+      1.3227630853652954
      ],
-     "materials": {
-      "MI_Military_Vehicle_Humvee_01a_HD": "models/Humvee/tex/T_Military_Vehicle_Humvee_01a_C_HD.png",
-      "MI_Military_Vehicle_Humvee_01b_HD": "models/Humvee/tex/T_Military_Vehicle_Humvee_01b_C_HD.png",
-      "MI_Military_Vehicle_Humvee_01c_HD": "models/Humvee/tex/T_Military_Vehicle_Humvee_01c_C_HD.png",
-      "MI_Military_Vehicle_Humvee_01d_HD": "models/Humvee/tex/T_Military_Vehicle_Humvee_01d_C_HD.png"
-     }
+     "role": "body"
     },
     {
+     "name": "Point_BackLeft_Door",
+     "url": "models/assembly/Humvee_BackLeftDoor_3P.glb",
      "loc": [
-      30.0,
-      0.0,
-      130.0
+      4.5295944,
+      -107.15125,
+      96.93149
      ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
      "quat": [
       0.0,
       0.0,
       0.0,
       1.0
      ],
-     "scale": [
-      0.8,
-      0.8,
-      0.8
-     ],
-     "name": "M2HB_1P",
-     "url": "models/Humvee/M2HB_1P.glb",
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_door": "models/assembly/T_VMGen_BaseColorMap_d76e6ea26325ddc9d6a22480c742182f.webp",
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_glass": "models/assembly/T_VMGen_BaseColorMap_97830602f27ca788f4a7da72ff941f48.webp"
+     },
      "min": [
-      -0.3058567941188812,
-      0.009709792211651802,
-      0.4612978994846344
+      -0.9155230522155762,
+      -0.3289117217063904,
+      -0.01165237370878458
      ],
      "max": [
-      0.4208716154098511,
-      1.5220972299575806,
-      2.2230353355407715
+      0.01094380859285593,
+      0.7319297790527344,
+      0.07411849498748779
+     ]
+    },
+    {
+     "name": "Point_BackLeft_Wheel",
+     "url": "models/assembly/Humvee_Wheel_3P.glb",
+     "loc": [
+      -144.11765,
+      -93.94811,
+      47.56267
+     ],
+     "quat": [
+      3.4980603617783027e-25,
+      0.7071064726529429,
+      -3.498057309146098e-25,
+      0.7071070897200176
      ],
      "materials": {
-      "M2HB_A": "models/Humvee/tex/T_VMGen_BaseColorMap_1a95e1356b364868572b77358431b57c.png",
-      "M2HB_B": "models/Humvee/tex/T_VMGen_BaseColorMap_8c9aaffdae8ffc4bbb8c6f829822feb9.png",
-      "M2HB_C": "models/Humvee/tex/T_VMGen_BaseColorMap_373ad6232cac1d0b252ce0c679aae184.png"
-     }
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_wheel": "models/assembly/T_VMGen_BaseColorMap_40ae48d35c7bfeedd627eac977229e59.webp"
+     },
+     "min": [
+      -0.20717215538024902,
+      -0.46332401037216187,
+      -0.46335113048553467
+     ],
+     "max": [
+      0.10929068922996521,
+      0.46331942081451416,
+      0.4632923901081085
+     ],
+     "role": "wheel"
+    },
+    {
+     "name": "Point_BackRight_Door",
+     "url": "models/assembly/Humvee_BackRightDoor_3P.glb",
+     "loc": [
+      4.5782027,
+      107.15063,
+      96.88834
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_door": "models/assembly/T_VMGen_BaseColorMap_d76e6ea26325ddc9d6a22480c742182f.webp",
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_glass": "models/assembly/T_VMGen_BaseColorMap_97830602f27ca788f4a7da72ff941f48.webp"
+     },
+     "min": [
+      -0.9160089492797852,
+      -0.328479140996933,
+      -0.07411346584558487
+     ],
+     "max": [
+      0.010457844473421574,
+      0.7323622107505798,
+      0.011658172123134136
+     ]
+    },
+    {
+     "name": "Point_BackRight_Wheel",
+     "url": "models/assembly/Humvee_Wheel_3P.glb",
+     "loc": [
+      -144.11874,
+      93.94703,
+      47.56289
+     ],
+     "quat": [
+      1.8161880024188713e-24,
+      -0.707107274840035,
+      1.8161905382974798e-24,
+      0.7071062875327154
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_wheel": "models/assembly/T_VMGen_BaseColorMap_40ae48d35c7bfeedd627eac977229e59.webp"
+     },
+     "min": [
+      -0.20717215538024902,
+      -0.46332401037216187,
+      -0.46335113048553467
+     ],
+     "max": [
+      0.10929068922996521,
+      0.46331942081451416,
+      0.4632923901081085
+     ],
+     "role": "wheel"
+    },
+    {
+     "name": "Point_FrontLeft_Door",
+     "url": "models/assembly/Humvee_FrontLeftDoor_3P.glb",
+     "loc": [
+      92.72405,
+      -107.40283,
+      97.57504
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_door": "models/assembly/T_VMGen_BaseColorMap_d76e6ea26325ddc9d6a22480c742182f.webp",
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_glass": "models/assembly/T_VMGen_BaseColorMap_97830602f27ca788f4a7da72ff941f48.webp"
+     },
+     "min": [
+      -0.8657460808753967,
+      -0.3351706564426422,
+      -0.006415557581931353
+     ],
+     "max": [
+      0.01029235776513815,
+      0.7234519720077515,
+      0.0751897394657135
+     ]
+    },
+    {
+     "name": "Point_FrontLeft_Wheel",
+     "url": "models/assembly/Humvee_Wheel_3P.glb",
+     "loc": [
+      181.18782,
+      -93.94813,
+      47.56295
+     ],
+     "quat": [
+      1.4004046562471093e-24,
+      0.7071064726529429,
+      -1.4004034341640372e-24,
+      0.7071070897200176
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_wheel": "models/assembly/T_VMGen_BaseColorMap_40ae48d35c7bfeedd627eac977229e59.webp"
+     },
+     "min": [
+      -0.20717215538024902,
+      -0.46332401037216187,
+      -0.46335113048553467
+     ],
+     "max": [
+      0.10929068922996521,
+      0.46331942081451416,
+      0.4632923901081085
+     ],
+     "role": "wheel"
+    },
+    {
+     "name": "Point_FrontRight_Door",
+     "url": "models/assembly/Humvee_FrontRightDoor_3P.glb",
+     "loc": [
+      92.72277,
+      107.126976,
+      97.57496
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_door": "models/assembly/T_VMGen_BaseColorMap_d76e6ea26325ddc9d6a22480c742182f.webp",
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_glass": "models/assembly/T_VMGen_BaseColorMap_97830602f27ca788f4a7da72ff941f48.webp"
+     },
+     "min": [
+      -0.8657331466674805,
+      -0.3351686894893646,
+      -0.07243316620588303
+     ],
+     "max": [
+      0.010305175557732582,
+      0.7234538197517395,
+      0.009173584170639515
+     ]
+    },
+    {
+     "name": "Point_FrontRight_Wheel",
+     "url": "models/assembly/Humvee_Wheel_3P.glb",
+     "loc": [
+      181.18399,
+      93.947014,
+      47.56269
+     ],
+     "quat": [
+      2.765603357897441e-24,
+      -0.707107398253353,
+      2.765608184790093e-24,
+      0.7071061641192036
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_wheel": "models/assembly/T_VMGen_BaseColorMap_40ae48d35c7bfeedd627eac977229e59.webp"
+     },
+     "min": [
+      -0.20717215538024902,
+      -0.46332401037216187,
+      -0.46335113048553467
+     ],
+     "max": [
+      0.10929068922996521,
+      0.46331942081451416,
+      0.4632923901081085
+     ],
+     "role": "wheel"
+    },
+    {
+     "name": "Point_Steeringwheel",
+     "url": "models/assembly/Humvee_Steeringwheel_3P.glb",
+     "loc": [
+      64.81662,
+      -71.866875,
+      117.90539
+     ],
+     "quat": [
+      -9.858121386313337e-10,
+      7.385073553611053e-09,
+      -0.13231349725432195,
+      0.9912079188769279
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_interior": "models/assembly/T_VMGen_BaseColorMap_240ede1485b01e1643d31e1b7c43e2e0.webp"
+     },
+     "min": [
+      -0.0014847945421934128,
+      -0.16343368589878082,
+      -0.16378647089004517
+     ],
+     "max": [
+      0.32561397552490234,
+      0.16314437985420227,
+      0.16279751062393188
+     ]
+    },
+    {
+     "name": "Point_Turntable",
+     "url": "models/assembly/Humvee_Turntable_3P.glb",
+     "loc": [
+      2.2839966,
+      0.100830145,
+      183.86243
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_door": "models/assembly/T_VMGen_BaseColorMap_d76e6ea26325ddc9d6a22480c742182f.webp",
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_glass": "models/assembly/T_VMGen_BaseColorMap_97830602f27ca788f4a7da72ff941f48.webp"
+     },
+     "min": [
+      -0.5922084450721741,
+      -0.08740661293268204,
+      -0.8140867948532104
+     ],
+     "max": [
+      1.0593607425689697,
+      0.7136566042900085,
+      0.5948776602745056
+     ]
+    },
+    {
+     "name": "VehicleMesh",
+     "url": "models/assembly/Humvee_3P.glb",
+     "loc": [
+      0,
+      0,
+      0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_Mobility_Multipurpose_Wheeled_Vehicle_Humvee_body": "models/assembly/T_VMGen_BaseColorMap_61856fa35fafff1437c3873d1cca845c.webp"
+     },
+     "min": [
+      -1.7886353731155396,
+      0.29103392362594604,
+      -0.7961827516555786
+     ],
+     "max": [
+      2.191762924194336,
+      0.799120306968689,
+      0.7961821556091309
+     ],
+     "role": "body"
+    },
+    {
+     "name": "M2HB_Humvee_3PMesh",
+     "url": "models/assembly/M2HB_Humvee_3PMesh.glb",
+     "loc": [
+      -28,
+      -3,
+      121
+     ],
+     "quat": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ],
+     "materials": {
+      "M2HB_A": "models/assembly/T_VMGen_BaseColorMap_1a95e1356b364868572b77358431b57c.webp",
+      "M2HB_B": "models/assembly/T_VMGen_BaseColorMap_8c9aaffdae8ffc4bbb8c6f829822feb9.webp",
+      "M2HB_C": "models/assembly/T_VMGen_BaseColorMap_373ad6232cac1d0b252ce0c679aae184.webp"
+     },
+     "min": [
+      -0.18580906093120575,
+      1.1131094694137573,
+      0.4613015651702881
+     ],
+     "max": [
+      0.4216536581516266,
+      1.5220959186553955,
+      2.223038673400879
+     ]
     }
    ],
    "modelWheels": [],

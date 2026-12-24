@@ -57,7 +57,7 @@
      ]
     },
     {
-     "role": "other",
+     "role": "body",
      "name": "M_HS_BOSS03_C601_Base",
      "url": "models/RCV_AI/M_HS_BOSS03_C601_Base.glb",
      "loc": [
@@ -417,56 +417,24 @@
    "pointRate": 1.0,
    "explodeRate": 1.0,
    "lowHpRatio": 0.3,
-   "mesh": "Models/Vehicles/AgainstBoat/Appearance_Base/AgainstBoat_Body_3P",
+   "mesh": "Models/Vehicles/RCB_SOL/Appearance_Base/RCB_SOL_01",
    "models": [
-    "../out/models/DeltaForce/Content/Models/Vehicles/AgainstBoat/Appearance_Base/AgainstBoat_Body_3P.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/AgainstBoat/Appearance_Base/AgainstBoat_Body_3P_LOD1.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/AgainstBoat/Appearance_Base/AgainstBoat_Body_3P_LOD2.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/AgainstBoat/Appearance_Base/AgainstBoat_Body_3P_LOD3.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/AgainstBoat/Appearance_Base/AgainstBoat_Body_3P_LOD4.glb",
-    "../out/models/DeltaForce/Content/Models/Vehicles/AgainstBoat/Appearance_Base/AgainstBoat_Body_3P_LOD5.glb"
+    "models/AgainstBoat/Turret02_3P.glb",
+    "models/AgainstBoat/TOWATMissile_03_Bar_Anim_3P.glb",
+    "models/AgainstBoat/TOWATMissile_02_Body_3P.glb",
+    "models/AgainstBoat/Turret01_3P.glb",
+    "models/assembly/RCB_SOL_01.glb",
+    "models/assembly/RCB_SOL_02.glb",
+    "models/assembly/RCB_SOL_Glass_01.glb",
+    "models/assembly/RCB_SOL_Glass_02.glb",
+    "models/assembly/RCB_SOL_Glass_03.glb",
+    "models/assembly/RCB_SOL_Glass_04.glb",
+    "models/assembly/RCB_SOL_Glass_05.glb",
+    "models/assembly/RCB_SOL_Glass_06.glb",
+    "models/assembly/RCB_SOL_Glass_07.glb"
    ],
-   "folder": "AgainstBoat",
+   "folder": "RCB_SOL",
    "modelParts": [
-    {
-     "role": "body",
-     "loc": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "rot": [
-      0.0,
-      0.0,
-      0.0
-     ],
-     "mount": "root",
-     "unplaced": false,
-     "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
-     ],
-     "name": "AgainstBoat_Body_3P",
-     "url": "models/AgainstBoat/AgainstBoat_Body_3P.glb",
-     "min": [
-      -7.282952785491943,
-      0.03000442497432232,
-      -1.8249567747116089
-     ],
-     "max": [
-      7.754463195800781,
-      4.937134742736816,
-      1.7058591842651367
-     ],
-     "materials": {
-      "carrier_boat_RCB90_003": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_ff49cf95be5ecf7cb0ea679a62ce0496.jpg",
-      "carrier_boat_RCB90_004": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_4b0c7c2d00034e5f725fadeee2a015ba.jpg",
-      "carrier_boat_RCB90_001": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_1f3d75874467be715b295b622b2a7392.jpg",
-      "carrier_boat_RCB90_002": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_cb2b58cc6d3b8d480853b6b5857d0ac7.jpg"
-     }
-    },
     {
      "role": "turret",
      "loc": [
@@ -482,10 +450,10 @@
      "mount": "root",
      "unplaced": false,
      "quat": [
-      0.0,
-      0.0,
-      0.0,
-      1.0
+      2.1648895510248967e-17,
+      -0.7071068428932523,
+      2.1648899288694357e-17,
+      0.7071067194798374
      ],
      "name": "Turret02_3P",
      "url": "models/AgainstBoat/Turret02_3P.glb",
@@ -591,9 +559,9 @@
      "unplaced": false,
      "quat": [
       0.0,
+      -6.10865238198015e-08,
       0.0,
-      0.0,
-      1.0
+      0.9999999999999981
      ],
      "name": "Turret01_3P",
      "url": "models/AgainstBoat/Turret01_3P.glb",
@@ -610,6 +578,262 @@
      "materials": {
       "carrier_boat_RCB90_001": "models/AgainstBoat/tex/T_VMGen_BaseColorMap_1f3d75874467be715b295b622b2a7392.jpg"
      }
+    },
+    {
+     "name": "Point_Bodycontrol",
+     "url": "models/assembly/RCB_SOL_01.glb",
+     "loc": [
+      0,
+      0,
+      0
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "carrier_boat_RCB90_001": "models/assembly/T_VMGen_BaseColorMap_1f3d75874467be715b295b622b2a7392.webp",
+      "carrier_boat_RCB90_002": "models/assembly/T_VMGen_BaseColorMap_cb2b58cc6d3b8d480853b6b5857d0ac7.webp",
+      "carrier_boat_RCB90_003": "models/assembly/T_VMGen_BaseColorMap_ff49cf95be5ecf7cb0ea679a62ce0496.webp",
+      "carrier_boat_RCB90_004": "models/assembly/T_VMGen_BaseColorMap_4b0c7c2d00034e5f725fadeee2a015ba.webp"
+     },
+     "min": [
+      -7.282953262329102,
+      0.03000442497432232,
+      -1.851768136024475
+     ],
+     "max": [
+      7.754464149475098,
+      4.937134742736816,
+      1.8517658710479736
+     ],
+     "role": "body"
+    },
+    {
+     "name": "RCB_SOL_02",
+     "url": "models/assembly/RCB_SOL_02.glb",
+     "loc": [
+      214.2195,
+      -0.244415,
+      215.96356
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_RCB_SOL_02": "models/assembly/T_VMGen_BaseColorMap_b90f5eb70302ea10ea07458c1d6de721.webp"
+     },
+     "min": [
+      -1.4808754920959473,
+      -0.9773198366165161,
+      -1.1267560720443726
+     ],
+     "max": [
+      1.4894981384277344,
+      0.9773198962211609,
+      1.1316441297531128
+     ]
+    },
+    {
+     "name": "RCB_SOL_Glass_01",
+     "url": "models/assembly/RCB_SOL_Glass_01.glb",
+     "loc": [
+      144.95331,
+      90.262955,
+      302.6031
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_RCB_SOL_Glass": "models/assembly/T_VMGen_BaseColorMap_05db4b11575a2e00f44acb6ab10c40e8.webp"
+     },
+     "min": [
+      -0.20807784795761108,
+      -0.08769622445106506,
+      -0.019132766872644424
+     ],
+     "max": [
+      0.20807784795761108,
+      0.08769652992486954,
+      0.019132690504193306
+     ]
+    },
+    {
+     "name": "RCB_SOL_Glass_02",
+     "url": "models/assembly/RCB_SOL_Glass_02.glb",
+     "loc": [
+      214.11528,
+      92.79773,
+      291.84766
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_RCB_SOL_Glass": "models/assembly/T_VMGen_BaseColorMap_05db4b11575a2e00f44acb6ab10c40e8.webp"
+     },
+     "min": [
+      -0.45277753472328186,
+      -0.18577940762043,
+      -0.03792160004377365
+     ],
+     "max": [
+      0.45277753472328186,
+      0.18577940762043,
+      0.03792152181267738
+     ]
+    },
+    {
+     "name": "RCB_SOL_Glass_03",
+     "url": "models/assembly/RCB_SOL_Glass_03.glb",
+     "loc": [
+      306.94543,
+      66.597664,
+      286.6352
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_RCB_SOL_Glass_01": "models/assembly/T_VMGen_BaseColorMap_05db4b11575a2e00f44acb6ab10c40e8.webp"
+     },
+     "min": [
+      -0.47756680846214294,
+      -0.16618132591247559,
+      -0.26572996377944946
+     ],
+     "max": [
+      0.47756680846214294,
+      0.1661810278892517,
+      0.26572996377944946
+     ]
+    },
+    {
+     "name": "RCB_SOL_Glass_04",
+     "url": "models/assembly/RCB_SOL_Glass_04.glb",
+     "loc": [
+      336.57104,
+      -0.002594,
+      286.20746
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_RCB_SOL_Glass_01": "models/assembly/T_VMGen_BaseColorMap_05db4b11575a2e00f44acb6ab10c40e8.webp"
+     },
+     "min": [
+      -0.2021954357624054,
+      -0.17441833019256592,
+      -0.3677082061767578
+     ],
+     "max": [
+      0.20219573378562927,
+      0.174418643116951,
+      0.3677082061767578
+     ]
+    },
+    {
+     "name": "RCB_SOL_Glass_05",
+     "url": "models/assembly/RCB_SOL_Glass_05.glb",
+     "loc": [
+      306.79895,
+      -66.750015,
+      286.78522
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_RCB_SOL_Glass_01": "models/assembly/T_VMGen_BaseColorMap_05db4b11575a2e00f44acb6ab10c40e8.webp"
+     },
+     "min": [
+      -0.47464752197265625,
+      -0.16719603538513184,
+      -0.26673102378845215
+     ],
+     "max": [
+      0.47464719414711,
+      0.16719573736190796,
+      0.26673102378845215
+     ]
+    },
+    {
+     "name": "RCB_SOL_Glass_06",
+     "url": "models/assembly/RCB_SOL_Glass_06.glb",
+     "loc": [
+      214.11528,
+      -92.797714,
+      291.84766
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_RCB_SOL_Glass": "models/assembly/T_VMGen_BaseColorMap_05db4b11575a2e00f44acb6ab10c40e8.webp"
+     },
+     "min": [
+      -0.45277753472328186,
+      -0.18577940762043,
+      -0.03792152181267738
+     ],
+     "max": [
+      0.45277753472328186,
+      0.18577940762043,
+      0.03792160004377365
+     ]
+    },
+    {
+     "name": "RCB_SOL_Glass_07",
+     "url": "models/assembly/RCB_SOL_Glass_07.glb",
+     "loc": [
+      144.95331,
+      -90.26294,
+      302.6031
+     ],
+     "quat": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "materials": {
+      "MI_RCB_SOL_Glass": "models/assembly/T_VMGen_BaseColorMap_05db4b11575a2e00f44acb6ab10c40e8.webp"
+     },
+     "min": [
+      -0.20807784795761108,
+      -0.08769622445106506,
+      -0.019132690504193306
+     ],
+     "max": [
+      0.20807784795761108,
+      0.08769652992486954,
+      0.019132766872644424
+     ]
     }
    ],
    "modelWheels": [],
@@ -867,7 +1091,7 @@
      }
     },
     {
-     "role": "other",
+     "role": "body",
      "loc": [
       0.0,
       0.0,
