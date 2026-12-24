@@ -6,3 +6,14 @@
 #crew button {cursor:pointer;border:1px solid var(--line);border-radius:5px;background:#151c26;color:var(--text);padding:5px 9px;font:inherit}
 #crew button:hover,#crew button[aria-pressed=true] {border-color:var(--accent);color:#9ed4ff;background:#203953}
 #crew small {display:block;color:#a8b9ca;font-size:12px;margin-top:6px}
+
+#crew nav[hidden]{display:none}
+#crew nav{align-items:center;justify-content:space-between}
+#crew table{width:100%;margin:8px 0 4px;border-collapse:collapse;table-layout:fixed;font-size:12px}
+#crew th,#crew td{text-align:center;padding:5px 1px;border-bottom:1px solid var(--line);white-space:nowrap}
+#crew thead{color:#a8b9ca;background:#151c26}
+#crew tbody tr{cursor:pointer}
+#crew tbody tr:hover,#crew tr:has([aria-pressed=true]){background:#203953}
+#crew tbody button{width:100%;padding:1px;background:none;border-color:transparent;color:#9ed4ff}
+#crew td.exposed{color:#ffc578}
+#crew .seatHint{color:#a8b9ca;font-size:12px}

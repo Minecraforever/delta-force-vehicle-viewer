@@ -94,7 +94,7 @@ export function createCrew(scene, focus, reset) {
     note.textContent = lines.join(' · ');
     note.title = current.bp + '\n' + shown.map(s=>s.key+' / '+s.pose).join('\n');
   }
-  async function select(vehicle) {
+  async function select(vehicle, initialSeat = -1) {
     const ticket = ++revision;
     clear();
     focused = false;
@@ -117,15 +117,36 @@ export function createCrew(scene, focus, reset) {
         if (focused || fixed) reset();
         select(vehicle);
       };
-      if (!enabled) return;
-      body.textContent = '正在加载蜂医模型…';
+      const rows = current.seats.map((s,i) => {
+        const role = s.role==='Drive' ? '驾驶' : current.bp==='BlackHawk_V2' && i<2 ? '机枪' : '乘员';
+        const name = fixed ? '操作员' : (s.order+1)+' '+role;
+        const damage = s.ignoreDamage == null ? '未知' : s.ignoreDamage ? '否' : '是';
+        const visible = fixed || s.hidden == null ? '未知' : s.hidden ? '隐藏' : '显示';
+        return `<tr><th scope="row"><button data-seat="${i}" title="${s.key} · ${s.pose}">${name}</button></th>
+          <td class="${damage==='是'?'exposed':''}">${damage}</td><td>${visible}</td></tr>`;
+      }).join('');
+      body.innerHTML = `<table aria-label="座位属性"><thead><tr><th>座位</th><th>可受伤</th><th>第三人称</th></tr></thead>
+        <tbody>${rows}</tbody></table>
+        <div class="seatHint">${fixed?'操作位缺少座位属性配置。':'按座位配置显示，特殊技能伤害待实测。'}</div>
+        <nav><button data-seat="-1">${fixed?'全景':'全员'}</button><label><input type="checkbox"> ${fixed?'操作员':'乘员'}透视</label></nav><small></small>`;
+      body.querySelectorAll('tbody tr').forEach(tr => {
+        tr.onclick = e => { if (!e.target.closest('button')) tr.querySelector('button').click(); };
+      });
+      if (!enabled) {
+        body.querySelector('nav').hidden = true;
+        body.querySelectorAll('tbody button').forEach(b => b.onclick = () => {
+          enabled = true;
+          select(vehicle, +b.dataset.seat);
+        });
+        return;
+      }
+      body.querySelector('small').textContent = '正在加载蜂医模型…';
+      body.querySelectorAll('button,input').forEach(el => el.disabled = true);
       assets ??= loadRoy().catch(e=>{assets=null;throw e;});
       const roy = await assets;
       if (ticket !== revision) return;
       current.seats.forEach(s=>group.add(occupant(roy,s)));
-      body.innerHTML = '<nav><button data-seat="-1">'+(fixed?'全景':'全员')+'</button>'+
-        current.seats.map((s,i)=>'<button data-seat="'+i+'" title="'+s.key+' · '+s.pose+'">'+(fixed?'操作员特写':(s.order+1)+(s.role==='Drive'?' 驾驶':current.bp==='BlackHawk_V2' && i<2?' 机枪':' 乘员'))+'</button>').join('')+
-        '</nav><label><input type="checkbox"> '+(fixed?'操作员':'乘员')+'透视</label><small></small>';
+      body.querySelectorAll('button,input').forEach(el => el.disabled = false);
       const through = body.querySelector('input');
       through.checked = xray;
       through.onchange = () => { xray = through.checked; update(); };
@@ -140,6 +161,7 @@ export function createCrew(scene, focus, reset) {
       });
       update();
       if (fixed) reset();
+      if (initialSeat >= 0) body.querySelector(`[data-seat="${initialSeat}"]`).click();
     } catch (error) {
       if (ticket !== revision) return;
       clear();

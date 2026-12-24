@@ -80,7 +80,7 @@ const texLoader = new THREE.TextureLoader();
 const textureCache = new Map();
 
 /* 构建版本：改动后 +1，拼到请求上，避免浏览器 / 内嵌 WebView 缓存旧模型包与旧数据 */
-const APP_BUILD = '20261224.4';
+const APP_BUILD = '20261224.5';
 const bust = (u) => (/\?/.test(u) ? u + '&v=' : u + '?v=') + APP_BUILD;
 
 /* ---------------------------- MFPK 打包加载 ---------------------------- */
@@ -128,7 +128,7 @@ async function mfpkFor(url) {
   return pkgName ? getMfpk(pkgName) : null;
 }
 
-import { createCrew } from './crew/preview.js?v=20261224.4';
+import { createCrew } from './crew/preview.js?v=20261224.5';
 let crew;
 init();
 
