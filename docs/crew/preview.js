@@ -1,7 +1,7 @@
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
-const asset = file => new URL(file, import.meta.url).href;
+const asset = file => new URL(file, import.meta.url).href + (file.endsWith('.json') ? new URL(import.meta.url).search : '');
 async function read(file) {
   const response = await fetch(asset(file));
   if (!response.ok) throw Error(file);
@@ -82,7 +82,7 @@ export function createCrew(scene, focus, reset) {
     const row = seats[selected];
     const note = panel.querySelector('small');
     const shown = row ? [row] : seats;
-    const lines = [row ? (row.borrow ? '借用动作' : '同车型动作') : '第三人称待机姿势'];
+    const lines = [current.note || (row ? (row.borrow ? '借用动作' : '同车型动作') : '第三人称待机姿势')];
     if (row?.borrow) {
       const source = {WheeledTank:'FSV 轮式突击炮',LSOV:'轻型战术车',MotorBoat:'摩托艇',Player:'黑鹰'};
       lines.push(source[row.pose.split('_')[0]]);
@@ -105,21 +105,16 @@ export function createCrew(scene, focus, reset) {
       const data = await config;
       if (ticket !== revision) return;
       current = data[vehicle.id];
-      if (!current) {
-        if (vehicle.id === 1103011) {
-          panel.hidden = false;
-          panel.textContent = '乘员预览 · 巡线悍马未找到座位配置';
-        }
-        return;
-      }
+      if (!current) return;
+      const fixed = current.seats[0]?.role === 'Operate';
       panel.hidden = false;
-      panel.innerHTML = '<label><input type="checkbox"> 蜂医 · 乘员预览</label><span>'+current.seats.length+' 座</span><div></div>';
+      panel.innerHTML = '<label><input type="checkbox"> 蜂医 · '+(fixed?'操作员预览':'乘员预览')+'</label><span>'+(fixed?'1 个操作位':current.seats.length+' 座')+'</span><div></div>';
       const toggle = panel.querySelector('input');
       const body = panel.querySelector('div');
       toggle.checked = enabled;
       toggle.onchange = () => {
         enabled = toggle.checked;
-        if (focused) reset();
+        if (focused || fixed) reset();
         select(vehicle);
       };
       if (!enabled) return;
@@ -128,9 +123,9 @@ export function createCrew(scene, focus, reset) {
       const roy = await assets;
       if (ticket !== revision) return;
       current.seats.forEach(s=>group.add(occupant(roy,s)));
-      body.innerHTML = '<nav><button data-seat="-1">全员</button>'+
-        current.seats.map((s,i)=>'<button data-seat="'+i+'" title="'+s.key+' · '+s.pose+'">'+(s.order+1)+(s.role==='Drive'?' 驾驶':' 乘员')+'</button>').join('')+
-        '</nav><label><input type="checkbox"> 乘员透视</label><small></small>';
+      body.innerHTML = '<nav><button data-seat="-1">'+(fixed?'全景':'全员')+'</button>'+
+        current.seats.map((s,i)=>'<button data-seat="'+i+'" title="'+s.key+' · '+s.pose+'">'+(fixed?'操作员特写':(s.order+1)+(s.role==='Drive'?' 驾驶':' 乘员'))+'</button>').join('')+
+        '</nav><label><input type="checkbox"> '+(fixed?'操作员':'乘员')+'透视</label><small></small>';
       const through = body.querySelector('input');
       through.checked = xray;
       through.onchange = () => { xray = through.checked; update(); };
@@ -144,6 +139,7 @@ export function createCrew(scene, focus, reset) {
         focus(hips.getWorldPosition(new T.Vector3()).add(new T.Vector3(0,0.17,0)));
       });
       update();
+      if (fixed) reset();
     } catch (error) {
       if (ticket !== revision) return;
       clear();
@@ -153,7 +149,19 @@ export function createCrew(scene, focus, reset) {
       console.error(error);
     }
   }
-  return {select, draw(renderer,camera) {
+  return {select, includeOperator(box) {
+    if (!enabled || current?.seats[0]?.role !== 'Operate') return;
+    const actor = group.children[0];
+    if (!actor) return;
+    actor.updateMatrixWorld(true);
+    const point = new T.Vector3();
+    actor.traverse(node => {
+      if (!node.isBone || !/^(Head|Hips|LeftFoot|RightFoot|LeftHand|RightHand)$/.test(node.name)) return;
+      point.setFromMatrixPosition(node.matrixWorld);
+      box.expandByPoint(point.clone().addScalar(0.23));
+      box.expandByPoint(point.clone().subScalar(0.23));
+    });
+  }, draw(renderer,camera) {
     if (group.parent !== overlay) return;
     const auto = renderer.autoClear;
     renderer.autoClear = false;

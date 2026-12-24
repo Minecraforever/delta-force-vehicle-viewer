@@ -80,7 +80,7 @@ const texLoader = new THREE.TextureLoader();
 const textureCache = new Map();
 
 /* 构建版本：改动后 +1，拼到请求上，避免浏览器 / 内嵌 WebView 缓存旧模型包与旧数据 */
-const APP_BUILD = '20261224.2';
+const APP_BUILD = '20261224.3';
 const bust = (u) => (/\?/.test(u) ? u + '&v=' : u + '?v=') + APP_BUILD;
 
 /* ---------------------------- MFPK 打包加载 ---------------------------- */
@@ -128,7 +128,7 @@ async function mfpkFor(url) {
   return pkgName ? getMfpk(pkgName) : null;
 }
 
-import { createCrew } from './crew/preview.js?v=20261224.2';
+import { createCrew } from './crew/preview.js?v=20261224.3';
 let crew;
 init();
 
@@ -1039,6 +1039,7 @@ function applyBoxAlpha() {
 
 function computeBounds(vehicle) {
   const box = new THREE.Box3();
+  crew?.includeOperator(box);
   let has = false;
   (modelGroup.userData.parts || []).forEach(({ part }) => {
     if (!part.min || !part.max) return;
@@ -1354,6 +1355,7 @@ function renderVehicleInfo() {
   const activePartCount = allParts.filter((p) => !p.unplaced
     && (!p.slotId || activeNames.has(p.name))
     && (!formPartNames || formPartNames.has(p.name))).length;
+  const crewPanel = document.getElementById('crew');
   document.getElementById('vehicleInfo').innerHTML = `
     <div class="card">
       <h3>${v.name}</h3>
@@ -1404,6 +1406,7 @@ function renderVehicleInfo() {
       <div class="owner" style="margin-top:6px">爆反是独立耐久：命中时先扣爆反，打穿后溢出部分才伤车体；
       爆炸伤害只按 ×${plates[0]?.radiusScaling ?? 0.5} 打到爆反上；前后车体没有爆反覆盖。</div>
     </div>` : ''}`;
+  document.querySelector('#vehicleInfo > .card').after(crewPanel);
   document.querySelectorAll('#vehicleInfo .chip[data-form]').forEach((btn) => {
     btn.addEventListener('click', async () => {
       state.modelForms[v.id] = btn.dataset.form;
