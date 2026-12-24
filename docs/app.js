@@ -80,7 +80,7 @@ const texLoader = new THREE.TextureLoader();
 const textureCache = new Map();
 
 /* 构建版本：改动后 +1，拼到请求上，避免浏览器 / 内嵌 WebView 缓存旧模型包与旧数据 */
-const APP_BUILD = '20261222.1';
+const APP_BUILD = '20261224.1';
 const bust = (u) => (/\?/.test(u) ? u + '&v=' : u + '?v=') + APP_BUILD;
 
 /* ---------------------------- MFPK 打包加载 ---------------------------- */
@@ -248,7 +248,7 @@ function setupScene() {
   controls = new OrbitControls(activeCamera, canvas);
   controls.enableDamping = true;
   controls.dampingFactor = 0.08;
-  controls.maxPolarAngle = Math.PI * 0.495;
+  controls.maxPolarAngle = Math.PI;
 
   scene.add(new THREE.HemisphereLight(0xdfe9ff, 0x2a3038, 1.6));
   const key = new THREE.DirectionalLight(0xffffff, 2.0);
@@ -419,7 +419,7 @@ function applyView() {
   if (state.view === '3d') {
     activeCamera = perspCamera;
     controls.object = perspCamera;
-    controls.maxPolarAngle = Math.PI * 0.495;
+    controls.maxPolarAngle = Math.PI;
     perspCamera.up.set(0, 1, 0);
     fitCamera();
     return;
